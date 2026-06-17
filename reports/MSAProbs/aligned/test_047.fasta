@@ -1,0 +1,72 @@
+>104759_0:003bc9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104759_0","organism_name":"Porites lobata","pub_gene_id":"PLOB_00034838"}
+----ATGGCTTCCTTGGC-AGGAT------TCCA-----GT-ATACACCTGAAA---A--
+TGTGCAAA---GAC-TGGA-AAA-GGCTCTGCACA--CCATGCAA-----G---AA----
+AG-GGGCATGGAAT-C----------------------AGACC----------C-TCGTT
+-----ATGCACAGCTG--ATGTCATT-------AATGAGA-GCAAAACC--ACCAAA---
+-------TATTGAC
+>104759_0:009e90 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104759_0","organism_name":"Porites lobata","pub_gene_id":"PLOB_00034622"}
+----ATGCCTAACCGAGA-AGAA------------GA-GGTGT-CGACCAGCAGCGAA--
+AGTTCAACGCCAGAA-------------C----------AGTCTG-----GA--G-----
+--ATGAA------G-TTG---A-AGAATCCGCTCCA-AAATCCAA-A---GGCC-GGAAG
+G------CTGCTGCAGG-TTATCAACCCACTCCAA----AGGGAT-ATG--AAGA-----
+----------GAAA
+>104759_0:00a2c5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104759_0","organism_name":"Porites lobata","pub_gene_id":"PLOB_00040399"}
+CATCAGGACT-ACTGTGA-AGAAT------GTGAAGAGGGTGG-GGACTTGTTAC-----
+TGTGTGACACCTGTA-------------C--------ACTGTCTT-----TT--C-----
+-ACTTGC------G-TTG---TCTGGATCCCCCACT-TGATG-AA-C---CTCC-TCAGG
+G------AAGATGGA-G-TTGTCCTGTCTGTCAGG----TCAG-----------------
+----------ATTT
+>104777_0:000170 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104777_0","organism_name":"Brachionus calyciflorus","pub_gene_id":"OXX778_LOCUS362","description":"P-loop containing nucleoside triphosphate hydrolase"}
+----ATGGACAAAA-TTC-TTGAA------AAAA-----TCGAAAA---ACTAA------
+-----------AAC-ATCT-TACG-GACCCAAAAGCCAAAAAAAA-----T---TC----
+-TAATGC--ACAAA-ATG---AATTA-AATACATCGAAAGACAATAATC-GTCA-TCGAA
+--------TGACACAGG-AAGATGAG-------GA----T-GAAG-AAT-----T-----
+----------GATG
+>104777_0:002fb7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104777_0","organism_name":"Brachionus calyciflorus","pub_gene_id":"OXX778_LOCUS12251","description":"P-loop containing nucleoside triphosphate hydrolase"}
+----ATGATTA-GAGTATTGGAT-------ATTT-TA-GAAGA-CTATTTGATTCAAATG
+AGATCTACTTATGAACGTT-TAGACGGTC--------GAATTCGTGG----C--GA----
+----AGC----------------------TCGTCAA-GAAGCTAT-T---GATC-AATCA
+---------GACTCTGATTCATCATCAACTTCCGA----T-GAAA---------A-----
+----------TAAA
+>104778_0:001742 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104778_0","organism_name":"Seison nebaliae","pub_gene_id":"SNEBB_007410","description":"hypothetical protein"}
+----ATGGATGAGG-AGA-AGACA------TCGT-----GTGTTAA---TGAAG---A--
+AG-----T---TTC-TGAT-GAAGAATTCGATTCGATTCTAACAG-----G---AA----
+AGAAGTTTAAGAAT-GTG---AATGA-T--------------TTAGAGAAAGAG-GCGAA
+-----TTTCGAAGCAA--ATGTTTTA-------GA----A-GAAG-AAC--GTCG-----
+----------TGAA
+>104778_0:00251e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104778_0","organism_name":"Seison nebaliae","pub_gene_id":"SNEBB_001549","description":"hypothetical protein"}
+----ATGGGAACGA-GAC-A------------------------GAA--CGA--------
+-G-----A---TTG-AACC-TGCTC-----TTTCGAATATGTGTG-----ATAAGG----
+ATAATTTTCAGAGT-ATGATCTCTTT-C-----------TCTAACTCGG---AG-GAGAA
+-----AT-GTTGTGAA--TCATCTGA-------AA------CATC-ATGGAAAAGTGAAA
+ATTTAAGTTTTAAT
+>104778_0:00277e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104778_0","organism_name":"Seison nebaliae","pub_gene_id":"SNEBB_009550","description":"hypothetical protein"}
+----ATGGAAATGA-GAA-AAACT------ACGA-----G-GAGGAA--CGT--------
+-C-----A---TTC-TTTC-ATCTT-----GTTCGGATATGTCTG-----ACGAAG----
+AGAATTATCCAAAG-AAGAGAACTTT-T-----------TCCAAATCGG---AG-GAGAA
+-----AC-GTGCAGAA--TTATCATC-------AT------CATC-ATC--ATCGTC---
+-------ATCATCA
+>104782_0:00101d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104782_0","organism_name":"Adineta vaga","pub_gene_id":"I4U23_002916","description":"hypothetical protein"}
+----ATGGATGATG-AAA-TTAAC------AAAT-----ACGATAA---TTTAA------
+-------A---ATC-TGGTTTACAAGTTCGAAACGGCGAGAACAA-----A---GC----
+-ATCGCCTTTGAAA-ATG---ACTGA-T---------GAGCCTAAACGAAAACG-ACAAA
+A----AAGTGAAACAA--ATGCAATT-------CA-----------ATC--ATCA-----
+--------GCTGAT
+>104782_0:002cc6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104782_0","organism_name":"Adineta vaga","pub_gene_id":"I4U23_013045","description":"hypothetical protein"}
+----ATGAGTGACACAGA-AGAAC------CTAT-----G-GATAC---AGCAA---A--
+TG-----A---TAA-AAAT-GACTCGGAAAATACAACACCAACAA-----A---ACGTGC
+AGCAGTCATC---------------A-A---------AAGACAAAAAGAAAAAC-TCGAA
+GAAAAAAAAGATGCCG--ATGAATTA-------GA----A-GAAG-AAC-----T-----
+----------TGGA
+>104782_0:003cab {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104782_0","organism_name":"Adineta vaga","pub_gene_id":"I4U23_013912","description":"hypothetical protein"}
+----ATGATGAATC-AAA-CGACATTATCTTCAC--------AACAA--CCA--------
+-C-----A---AAC-AGTT-TACATGTCAAATTCTGGTGTGACAG-----A---TT----
+CGAATCTTTCAAAT-TCTTCATCATC-A------------CC---TATG---ACAATGAA
+-----TT-CTACTCAA--TTAAATTT-------AT-------TTA-ATC--ATCAAA---
+---------TTCAT
+>1049336_0:002a9b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1049336_0","organism_name":"Ephemera danica","pub_gene_id":"B566_EDAN018355","description":"hypothetical protein"}
+----ATGGCTT-C-----------------------G-GACGA-CCC--------TGAAG
+AGG-AGACTTATGC-CGGT-GAGGAGGAC--------GATGTCGAGGGAGGT--GA----
+-TGAAGA------GGTGG---A-AGG---GGGAGGA-GCAGCTGG-A---GGTC-AGCCT
+G------ATGACGAGGAGAATTCTCCAGAGTCGGA----A-GAAG-GTC--CACA-----
+----------GCCC

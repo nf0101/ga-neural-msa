@@ -1,0 +1,60 @@
+>10149_0:003f25 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10149_0","organism_name":"Hydrochoerus hydrochaeris","pub_gene_id":"SMARCA5"}
+---ATGT--CG---A---CCGCGGCCGA-G-CCTCCGCCGCCCCCG-----CCTCCCGAG
+AGCGCGCCTTCCAAGCCCGCCGC---------------CTCGGCCG----G-CGGCG--C
+GAACTCCAGCGGCAACAAAGGCGGCTCCGA-GGGTGCC-GC-GGCCCCAGCGGTTCCCAC
+T--GCAGC--CGGCGCC
+>10149_0:004b6b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10149_0","organism_name":"Hydrochoerus hydrochaeris","pub_gene_id":"ENSHHDG00010026273.1"}
+---ATGCGTT-------TC-AACATACC-AACTGGGACCAA-TTTA-----CC-CCC-T-
+GTCACTTTCAACTCTCAAACTCCTTATATTCCTTTCAATTTGGGAGCCTTGTCAGCAAT-
+-----------------------GAGTAATCAGCAGCTGGAGGACCTCATT--AATCAAG
+GGAGAGAAAAAGTTGTG
+>10160_0:002352 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10160_0","organism_name":"Octodon degus","pub_gene_id":"101568693","description":"probable global transcription activator SNF2L1 isoform X1"}
+---ATGG--AGCGGGACACCGCTGCAGTGG-CAGCCACCGTGGCAG-----CCTC-CG--
+-ATGCGACCGCCACAATCGTGCT---------------CATAGAGGACGAG-CAGCC--A
+GG--GCCGTCCACCTCTAGGGAGGAGGGAGCGGCCGAC-GC-GGCCACCGA---AGCCAC
+A--GTGAC--CA---CG
+>10160_0:004591 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10160_0","organism_name":"Octodon degus","pub_gene_id":"101577416","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+---ATGT--CG---A---CCGCGGCGGA-G-CCTCCACCGCCCCCA-----CCTCCCGAG
+AGCGCGCCTTCCAAGCCCGCCGC---------------CCCGGCCA----G-CGGCG--C
+GAGCTCCAGCAGCAACAAAGGCGGCTTCGA-GGGCGCC-GC-GGCCCCGGCGGTTCCTGC
+T--GCATC--CGGCGCC
+>10166_0:000147 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10166_0","organism_name":"Ctenodactylus gundi","pub_gene_id":"GCA_004027205.1:g328.t1"}
+---ATGG--AGCCGGCCACCTCCGCGGCGG-CAGCCACCGTGGCAG-----C----AG--
+-ATGCGACCGCCCCGGCCGCGGT---------------CGTAGCGGACGAG-CAGCC--G
+GG--GCCGTCCACCTCTAAGGAGGAGGGAGCGGCCGCC-GT-GGCCAGCGA---AGCCGC
+G--GCGAC--CGCGGAG
+>10166_0:0039c6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10166_0","organism_name":"Ctenodactylus gundi","pub_gene_id":"GCA_004027205.1:g14791.t1"}
+---ATGT--CG---T---CCGCAGCCGA-G-CCTCCGCCACCCCCG-----CCTCCCGAG
+AGCGCGCCTTCCAAGCCTGCATC---------------CTCGGCCGCC-GC-CGGCG--G
+GAGCACCAGCAGCAACAAAGGCGGCCCGGA-GGGCGGC-GC-GGCCTCGGCGGCTTCCTC
+T--GTGGC--CG---GC
+>10169_0:000f00 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10169_0","organism_name":"Thryonomys swinderianus","pub_gene_id":"GCA_041154305.1:g3841.t1"}
+---ATGT--CG---A---CCGCGGCCGA-G-CCTCCGCCGCCCCCG-----CCCCCCGAG
+AGCGCGCCTTCCAAGTCCGCGGC---------------CTTGGCTG----G-CGGCG--G
+GAGCTCCAGCAGCAACAAAGGCGGCCCTGA-CGGCGCC-GC-GGCCCCGGCAGTTCCCGC
+T--GCAGC--CGGCGCC
+>10169_0:0038d5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10169_0","organism_name":"Thryonomys swinderianus","pub_gene_id":"GCA_041154305.1:g14550.t1"}
+---ATGG--AGCAGGACACCGCCGCAGTGG-CAGCCACCGTGGCAG-----CTGC-CG--
+-ATGCAGCCGCCACAATCGTGGC---------------TGTGGAGGACGAG-CAGCC--G
+GG--GCCGTCCACCTCCAGGGAGGAGGGAGCGGCCGAC-GC-GGCCACCGA---AACCCC
+C--GCGAG--CG---CG
+>10181_0:0030b4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10181_0","organism_name":"Heterocephalus glaber","pub_gene_id":"101720942","description":"probable global transcription activator SNF2L1 isoform X1"}
+---ATGG--AGCCGGACACCGCCGCAGTGG-CAGCCACCGTGGCAG-----CTGC-CG--
+-ACGCGACCGCCACAATCGTGGT---------------CATAGAGGACGAG-CAGCC--G
+GG--CCCGTCCACCTCTAAGGAGGAGGGAGCAGCCGCC-GC-GGCCACCGA---AGCCAC
+C--GCGAC--CA---CG
+>10181_0:0040f1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10181_0","organism_name":"Heterocephalus glaber","pub_gene_id":"101715085","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+---ATGG--CG---A---GCGCGGCCGA-G-CCGCCGCCGCCCCCG-----CCTCCCGAG
+AGTGCGGCCTCCAAGCCCGCGGC---------------CTCGGCCG----G-CGGCG--G
+TAGCTCCGGCTGCAACAAAGGCGGCCCCGA-CGGCGTC-GC-GGCCCTGGCCGTTCCCGC
+A--GCAGC--CGGCGCC
+>10195_0:000ec9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10195_0","organism_name":"Brachionus plicatilis","pub_gene_id":"BpHYR1_032867","description":"chromodomain-helicase-DNA-binding"}
+TTCAATCAGAGTCAGT-TC-AACATAAA-G-CCGCAGCCGGCTGTG-----GCGCCCGTG
+TTCGCGCCCATCTTGCCCAAGCC------------------AGATGCCAGCTCGGCG---
+-----CAG-----AACG-GGGCCGAGAACGCGGCCGCTCAATCGCCC------AAAAAAG
+TGCGCGCCATCAAGCCC
+>10195_0:00142e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10195_0","organism_name":"Brachionus plicatilis","pub_gene_id":"BpHYR1_020713","description":"chromatin-remodeling complex ATPase chain Iswi"}
+---ATGCTGAGCATGA-TCCGACA--------CGGAGCCAACTATGTTTTTTCGTCAAAG
+GACTCGGACATAACAGACAAGGA---------------AATAGACGACATATTGGCTGAG
+GG--ACAG-----AAGC-GAACCGAGGAAATGA---AAAAAAAGCTG------GAACAAT
+TGGGCGAAA---GTCAA

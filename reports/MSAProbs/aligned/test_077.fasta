@@ -1,0 +1,72 @@
+>1163369_0:001634 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163369_0","organism_name":"Schistosoma turkestanicum","pub_gene_id":"STRK1_LOCUS5408"}
+ATGGAT------------------TCAGCTCAAG---AA-----------------CCT-
+-AA------CTCAGGGG-GGC-ATGCA----------AATAAT-GTTCAGGGAGCACTTC
+AACAGCTTGAT-T-TGC-TGGTAGAA-----A----AGGCGGAGC--TCTATGCCC----
+--AGGTGAAA---CTAA-TCGGT-TCTGGAACCA---------AAGATA---TG------
+---------------ACT--A-GTCCATCA
+>1163369_0:0027e9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163369_0","organism_name":"Schistosoma turkestanicum","pub_gene_id":"STRK1_LOCUS10236"}
+TTG------------------TCATCG-AATTGGACAAA-----------------CCA-
+-AACCTGT--TCT---T-GTT-ATTCGTTTAATTACAAAT----G-----AATCAGTTGA
+TGA--AAAT--AT-T--------TTA---CAACGATCTCAAACAAAACGTTGGTTAGAAC
+GTTTACTTCT---GA------AT-CATCGTATAT----------C--------G------
+---------------AATGTGAATCCT-TC
+>1163369_0:0027ea {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163369_0","organism_name":"Schistosoma turkestanicum","pub_gene_id":"STRK1_LOCUS10237"}
+AAA------------------TC-TCA-AAATGGTTTAG-----------------TTA-
+-ACTCAGC--AAC---A-ACT-AATTATTTAAATATAAAA----C-----AAGAGGAAGA
+TGA--AGA---AT-C--------TAT---CATTG-TATCAAATAATTCAGAATTTGTAAT
+GTTATCAAAT---AT------TA-GTTTAAATAATG------GTT--------T------
+---------------TATGATATTACG--A
+>1167272_0:0016af {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1167272_0","organism_name":"Cerceris rybyensis","pub_gene_id":"ENSCRYG00005004386.1"}
+GT------------------GAT-TGCAATATGG---CG-----------------GCG-
+-A--CTGATGTT----G-TGC-GTTCGTG-AATGTCAGAGTGTGG-----TACCGGAAGA
+TGA--GGAATTAT-TGG-CAG-AGAG---TAA----TGCCAGTGTAGCACCT--------
+-AC---AACA----CG--GT-----TTGAATCCTCGCCTCATTATATTA---AA------
+---------------TCT--G---G-TGAG
+>116960_0:001327 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116960_0","organism_name":"Ursus arctos horribilis","pub_gene_id":"SMARCA5"}
+ATGTCG------------------TCCGCGGCCG---AG-----------------CCTC
+CGC------CACC--CCCGCC-T-CCC----------GAGAGC-G-----CGCCTTCCAA
+GCC--CGCAGCCT-CGG-CCG-CCAG-----C----AGCGTGAGCAACAGCAGCAAC---
+AAAGGCGGCC----CG--GAGGGCGTCGCGGCCCAG------GCGGCTC---CC------
+---------------TCT--G-CGGCTAGC
+>116960_0:0035eb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116960_0","organism_name":"Ursus arctos horribilis","pub_gene_id":"SMARCA1"}
+ATGGAGCC-----------GGAC-TCCGCTGCAG---TG-----------------GCA-
+-GC------CACG--GT-GGC-A-GCC----------GCTAAT-G-----CGACCGCCAC
+AAT--CGTGGTCA-TAG-AGGACGAG-----C----AGCCGGGGC--CATCCACCTC---
+TAAGGAGGAG----GGA-GCGGCCGCCGCGGCCA---------CCGAAG---CC------
+---------------ACA--G-TGGCCACG
+>117165_0:0002a5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R15440","description":"EP400 protein"}
+ATGA-TCCTGAGTTTGGTTCGGCAACAAGA-AT----CTCT----AAAGGATGTTGTTA-
+-AC-------A-G-GGC-TCT-C-------------------T-T--------CGT----
+------GTTGCCAGCTGC------AGTTGCTGCT--CCCC----------CATGTTT---
+GTATGTAGCAAATCCTCCCCCTT-CCTATAGTCACA------GACTGAA---AC------
+----------------------TCCTTAAG
+>117165_0:000c9c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R09956","description":"SMCA4 protein"}
+AAATTTAATGTCCTTT---TAACTACTTAC-GAG---TACATAATAAAGGACAAACATA-
+-TC-------C-T-TGC-TAAGA-------------------T-T--------CG-----
+------GTGGAAAT--ACATG-ATAGTAGATGAG--GGC--------CATCGAATGA---
+AGAACCATCA-CTGCAA-GC-TG-ACTCAGGTCTTG------A----AT---AC------
+----------------------TCACTA-T
+>117165_0:000c9d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R09955","description":"SMCA2 protein"}
+ATGCGTCG-----------TGAC-ACCACACTGG---AG-----------------ACA-
+-GCACTGAACTCC--AA-AGC-CTACAAA------CGAAGCA-AG-----CGCCAGACTT
+TGA--GGGAGGCC-CGT-ATG-ACAG---AAA----AGCTTGAGAAACAGCAGAAGA---
+TAG---AACA----GG--AG-----AGGAAGCGAAG------GCAGAAG---CA------
+---------------TC-----------AG
+>117165_0:000c9e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R15616","description":"SMCA2 protein"}
+----------------G--GCACAACCAAA-TC----AGAG----GATCGA-----GCT-
+-GC-------TCT-------------------------------G-----TTGAAG----
+------AAG------------------TTCAATG--AACCTGGATCACAGTACTTTA---
+TCTTCTTGCT-GAGTAC-AAGGG-CTGGAGGCCTAG------GCTTAAATCTCCAGGCTG
+CTGACACTGTTATAATCTTTGATAGCGA-C
+>117165_0:000e2f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R04399","description":"CHD3 protein"}
+TT------------CGA--GGGCTACAAAT-ACG---AGCG----GATCGATGGCGGCA-
+-TC-------ACG-GGC-GCC-C-------------------T-G-----CGGCAG----
+------GAGGCCATCGAC------CGCTTCAACG--CGCCGGGGGCGCAGCAGTTTT---
+GTTTCCTGCT-GTCCAC-GCGGG-CCGGGGGCCTCG------GCATCAA---CC------
+----------------------TGGCGACG
+>117165_0:0015c5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R06295","description":"CHD5 protein"}
+TA------------TGA--AGGCTACAAGT-ATG---AGCG----GATCGACGGGGGCA-
+-TC-------ACC-GGT-GGC-C-------------------T-G-----CGCCAG----
+------GAGGCCATTGAC------AGGTTCAACG--CTCCTGGGGCTCAGCAGTTCT---
+GCTTTCTCCT-CTCCAC-TCGTG-CCGGTGGTCTGG------GCATAAA---CC------
+----------------------TTGCTACG

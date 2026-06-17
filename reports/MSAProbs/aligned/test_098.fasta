@@ -1,0 +1,60 @@
+>1323400_0:001f67 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323400_0","organism_name":"Molorchus minor","pub_gene_id":"NQ317_012604","description":"hypothetical protein"}
+ATGGTCGGCCA------GC---TGT-----CCGAC-AACG----TGGATCCTTACAATTT
+CAACGCCAG------CAGCC-TGTACAACAGGGATAGCGATGCTGAG--CAGTTGGTGT-
+GGAC----GT-----TG---------------C-----AGGTTTT------GGA------
+GGTGACTGCGTCCAGTTTGCA--CAAGTCGTTGTTGCCCG--------AC
+>1323400_0:003e1d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323400_0","organism_name":"Molorchus minor","pub_gene_id":"NQ317_000256","description":"hypothetical protein"}
+ATG-----GACACTCTCGG---TGA-----ATC-T-TCCCTACGAAACTTCGC-----C-
+GTTGAC--A----CACCTAC-TG--AATCAG--TATA---------T--CAATTTGAAG-
+GGGAAGATTATCGTGAAAAACAAAA-AAACATC--GGTCTCAGTAC---CT-GG------
+ATCGAA--CCACCG-A-AACG-----CG------AACGT--------AAA
+>1323400_0:003e1e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323400_0","organism_name":"Molorchus minor","pub_gene_id":"NQ317_000257","description":"hypothetical protein"}
+ATG-----CAA------CG---TGAATGG-TA--T-ACAAAA-GTTTTGATGA-----A-
+GGATATCGA----T---ATC-GTAAACGGTG--CCGGCAAAGTAGAA--AAGA-TGCGAC
+TGCA----AA-----ATATCCTCATGCAGTTGC---GTAAATGCAC---CA-ATCACCCT
+TACCTC----TTCGAT-GGCG-----CA-------GAA---------CCT
+>1323400_0:003e20 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323400_0","organism_name":"Molorchus minor","pub_gene_id":"NQ317_000258","description":"hypothetical protein"}
+CTG-----AAA------T----TGA-----A---A-ACCA----TGTCTAAAC-CAGATG
+AAACAACAG------ACACC-GTTGAAACAG--CCGACGCCGGTGAA--CATTCGGCGA-
+AGAC----TT-----TGATACTAAAGTTGAGTC-----CGATAGGGGCAAAAGA------
+TTTGATTTTCTTCTTA-AGCAGACT-GAGA--------T---------TT
+>1323832_0:0007ff {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R01057","description":"SMCA2 protein"}
+ATG-----CGT------CG---TGA-----CAC-A-ACACTA-GAGACAGCAC-----T-
+AAACTCCAA----AGCCTAC-AA--GAGAAG--CAAGCGCCAG---A--CTCTGAGGGA-
+GGCCCGTATGACA-GAAAAGCTTGAGAAACAGC--AGAAGATAGAA---CA-AG------
+AGAGGA----AACGTA-GACA-----GA------AACAC--------CAG
+>1323832_0:000a16 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R12817","description":"SMCA2 protein"}
+ATG-----CGT------CG---TGA-----TAC-A-ACACTG-GAGACAGCGC-----T-
+GAACTCCAA----AGCCTAC-AA--ACGAAG--CAAACGCCAG---A--CTTTGAGGGA-
+GGCCCGTATGACA-GAAAAGCTTGAGAAACAGC--AGAAGATAGAA---CA-GG------
+AGAGGA----AGCGTA-GGCA-----GA------AGCAT--------CAG
+>1323832_0:000ed5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R04787","description":"SMCA4 protein"}
+ATG-----AGG------CG---AGA-----CAC-G-GCCTTG-GAAACGGCCC-----T-
+GAACGCCAA----GGCGTAC-AA--GCGCAG--CAAGCGGCAG---T--CCCTGCGCGA-
+GGCTCGCATCACC-GAGAAGCTGGAGAAGCAGC--AGAAGATTGAG---CA-AG------
+AACGGA----AACGCA-GGCA-----GA------AGCAC--------CAG
+>1323832_0:00141d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R11951","description":"SMCA5 regulator"}
+CAA-----CAG------C------A-----AAC-AGACAGAG-CAAACAGATT-----T-
+GAGTATCTGTTGAAGCAGAC-T---GAGCTG--TTTGCTCATT---T--CA-----TTC-
+AGCCTGCTGCTCA-GAAA-ACTCCAACTTCACCTTTGAAAATGAAG---CC-TG------
+GACGTC----CACGAA-TAAA-----GA------AGGATG-----AGAAA
+>1323832_0:0016cc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R06139","description":"CHD2 protein"}
+ATA-----CGT------GAATATGAGTGGATC--C-ACTCTC--AGTCTAAA--AGGTTG
+AAATTCAAT------GCACT---TATCACAA--CATACGAGATCCTC--CTCAAGGATA-
+AGGC----T------------------------------GTTTTGGG----AAG------
+TATTAACTGGGCCTTT--CTA--GGCGTGGATGAAGCCCATCGGTTGAAA
+>1323832_0:001844 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R15563","description":"EP400 protein"}
+CTT-----TTAAA----AC---TGG-----TA--T-TCCCTT-GTTCTGATGC-----T-
+TTTCAC-AG----GGCTCTCTTC--GTATTG--CCAGCTGCAG---T--TGCTGCT----
+CCCCCATGTTTGT-ATGTAGCAAATCCCCCCCC--TTCATATAGTC---AC-AG------
+ATTGAA--ACTCCTTA-AGCA-----CA------GCCTT--------AAG
+>1323832_0:001ee2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R03712","description":"SMCA1 protein"}
+CAG-----AAA------AA---TGA-----TC--C-ACCG----TTTCAACTC-------
+AAACT---T------CCTCC-AA--AGGCAG--CTAG-ACCTGAGAAAGAAGTTGACCC-
+AGAA----TA-----TGAAGAGAAGATGAAAGC-----AGATCGAGCAAAAAGG------
+TTTGAATTCCTCCTGA-AGCAGACA-GAACTTTTTGCAC---------AT
+>1323832_0:002188 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R11039","description":"CHD1 protein"}
+ATA-----AGA------ACTCATGAATGGATG--C-ATCCAC--AGACCAAG--CGATTA
+AAATTTAAT------ATACT---TCTAACAA--CTTATGAAATTTTG--CTGAAGGATA-
+AGTC----A------------------------------TTCCTTGG----TGG------
+TCTGAATTGGGTATTT--ATA--GGAGTTGATGAAGCTCATCGGTTAAAA

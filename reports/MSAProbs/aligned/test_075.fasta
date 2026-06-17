@@ -1,0 +1,72 @@
+>1160851_0:001ecb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R15947","description":"SMCA2 protein"}
+--CAAC--GG-ACATTGTATTT------ATATTATT--TCAGTTCACA-TCTT-TAT-TA
+TAC-AGT-A---T---TTTTAATTTT-----TTTTTC--AG----GCA------------
+-------CAACAAA-----AT-CAGAGGATCGAGCTGC-TCTG------T---TGAAGA-
+--AGTTCAATG---A--AC-C--TGGATC--A-CAGTACTT-TATCTTC-T----TAC-T
+G
+>1160851_0:001ed1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R02469","description":"SMCA4 protein"}
+--AAATT-TA-ATGTTCT---T----TTAACTACTT--AC-GAGTACA-TAAT-AAA-G-
+GAC-AAACA---T-ATCCTTGCT--A-----AGATTCGGTG----GAA------------
+-------GTACATG-----AT-AGTA----------GATGA-AGGCCATCGAATGAAGAA
+CC--ATCACTG---C--AAGC--TG--AC--T-CAGGTCTTGAATA--C-----TCACTA
+T
+>1160851_0:0025e5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R00088","description":"ATRX regulator"}
+--CCTG--AC-TTCGTGG---------TGTGTGATG--AA-GGACACA-TTTT-GAA-A-
+AATGAAGCG---T-CTGCTGTCT--C-----TAAGGCAATG----AATTCAATTCGGTCT
+--AGGAGAAGAATA-----AT-TCTG-------------ACAGGAACACCAC-TGCAGAA
+TAATCTTATTG---A--ATAT--CA--CT--G-C--------------------ATGG-T
+T
+>1160851_0:00288d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R02721","description":"SMCA1 protein"}
+--CTGA--GC-ATGATGGAATGGATTGAGCCTCCAAAAAGAGAACGCA-AAGCCAAT-TA
+TGC-AGT-G---G---A-----TGCT-----TATTTC--AGAGAAGCC------------
+-------CTACGT------GT-CAGT----------GAACCAA------A---AGTCCC-
+---A---AAGG---C--TC-CACG--ACC--TCCAAAACAACCAAATATTCAG-GATT-T
+T
+>1160851_0:00288e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R15438","description":"SMCA1 protein"}
+--ACTC--GC-TTGCTGGATATTTTGGAAGATTATT--GCATGTGGCG-TGGG-TATGAG
+TAC-TGC-A---G---AC-----TTG-----ATGGGC--AG----ACA------------
+-------CCACATG-----------AGGAAAGAGAGGAAGCAA------T---TGACAC-
+---ATTTAATG---C--TC-C--CA-ACA--G-CAGTAAATTCATTTTT-ATG-CTGA-G
+T
+>1160894_0:000402 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R14673","description":"SMCA4 protein"}
+--ATGCGGCGGGACACGG-C-G-CTGGAGACAGCGC--TC-A-ACGCC-AAG--------
+-GC-CTACAAGCG-CAGCAAGCG-GCAGTCGTTACGCG-AG----GCC-------CGGAT
+CACGGA-GAAG-----------CTGG------A---GAAGCAG------C---A------
+-------GAAG---A--TC-G--AG-CAGGAG-CGGAAG-CGCCGGCAG-AAG-CACC-A
+G
+>1160894_0:000403 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R15764","description":"SMCA4 protein"}
+--ATTCCAGGGACCACGA-AGG-CAGAGGACCGCGG--GA-TGTTGCTGAAG--------
+-AC-GTTCAA-TG-AGCCAGGCT-CC-----GAGTATT-TC----ATC-------TTCCT
+GCTG-A-GCACACG-----GG-CCGG----------GGGGCTA------G---G------
+-------CCTCAACC--TC-C--AG-TCG--G-CCGA---CACCGTTAT-CATCTTCG-A
+C
+>1160894_0:00060f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R01193","description":"ATRX regulator"}
+--CCTG--AC-TTCGTGG---------TGTGTGATG--AA-GGACACA-TACT-GAA-A-
+AATGAAGCA---T-CTGCTGTCT--C-----TAAGGCAATG----AATTCTATTCGGTCT
+--AGGAGAAGAATA-----AT-TCTG-------------ACAGGAACACCAC-TGCAGAA
+TAATCTTATAG---A--ATAT--CA--CT--G-C--------------------ATGG-T
+T
+>1160894_0:001110 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R13032","description":"SMCA5 regulator"}
+CCCTGC--GC-C-GCCGGCCTGGCCGGGGGCGACATCAAGAT--GGAG-GAGTCTTT-T-
+-GA-----T---G---A-----TGCA-------TCTC--TG----GCA------------
+-------AAACAAAAAGAAAT-CCAG----------GAAACAGATCCTAC---ATATGA-
+---A---GAGA---A--AA-TGCAA-ACA--GACAGAGCAAACAGATTT-GAG-TATC-T
+G
+>1160894_0:0018f4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R12434","description":"SMCA1 protein"}
+--CAGGG-GC-TTGGTAA--------GACTCTGCAA--AC-AATAGCT-TTAT-TA----
+GGC-TATCT---GAAGCATTACCGAA-----ACATTCCTGG----GCC------------
+-------ACACATG-----GT-CCTG----------GTTCCAAAATCAACTT-TGCACAA
+CTGGATGAATG---A--ATTC--AA--GC--G-CTGGGT-TCCATC--C-----TTAC-G
+T
+>1160894_0:0018fd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R12438","description":"SMCA1 protein"}
+--CTGA--GC-ATGATGGAATGGATTGAGCCTCCGAAAAGAGAACGCA-AAGCCAAT-TA
+TGC-AGT-G---G---A-----TGCT-----TATTTC--AGAGAAGCC------------
+-------CTCCGT------GT-CAGT----------GAACCAA------A---AGTCCC-
+---A---AAGG---C--TC-CACG--ACC--TCCAAAACAACCAAATATCCAG-GATT-T
+T
+>1160894_0:002a64 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R02306","description":"CHD2 protein"}
+--ATAC--GAGAATATGA-ATG-GATCCATTCTCAG--TC-TAAAAG-ATTG--------
+-AA-ATTCAA-TG-CACTTATCA-CA-----ACATACG-AG----ATC-------CTTCT
+GAAGGA-TAAGACT-----GTTCTGG----------GAAGCAT------T---A------
+-------ACTGGGCCTTTC-T--AG-GCGTGG-ACGA---AGCC--CAT-CG-GTTGA-A
+A

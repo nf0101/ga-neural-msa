@@ -1,0 +1,72 @@
+>118154_0:006fe5 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00282210","description":"Astrotactin-1/2 N-terminal domain-containing protein"}
+---------------------------------ATGGTTTGCAGA------T--------
+--GG-CGGGGTGG---C--G-GGCG--GGAGGCGA--------GGCC--CA--GTGACTG
+CGCT-GTCTCGAT--CGAGTCATCGCCCC-GGGCGGTCCTGCCTGTGCC-------CGTG
+TGT-------ACGCGCGGCT-TA----ATTAGCCG-CCG-TTACAGATTTAACGACTTGT
+T------AATT
+>175774_0:001c7f {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"175774_0","organism_name":"Bagarius yarrelli","pub_gene_id":"Baya_5783","description":"Astrotactin-2"}
+---------------------------------ATGT-----GGA-C--G-T--------
+--GTCTTTGGATGT-TA--G-AGGA-GAA-GATGT--------GGACGTGT-----C---
+---T-TTGGA-TGTTAGAGGAGAAGATGT-GGACG----TGTCTTTGGA-------TGTT
+AGAGGAGAAGATG-TGGGCG-TGTTTAGTTGCTAG--AG---GAAGAGATGTGGGCGTGT
+C-TTT--AGAT
+>230148_0:003000 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"230148_0","organism_name":"Liparis tanakae","pub_gene_id":"EYF80_012445","description":"Astrotactin-1"}
+---------------------------------ATGG-----AGGTA--G-AGGAGGA--
+--GTGTGTGGAGTCTCA--ACAGTG-GGC-GAAGT--------CTAAGTGC-----C---
+---CTCCGGG-TTTGAGC--C--CCATGAAGGATG------GGACTGGG-------TGCT
+ACGACCA-CCACA-TCGGCA-TCGACTGCTCCGAC--GG---CTTCAACGGAGGGTG---
+C-GA---GCAG
+>35005_0:003b27 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"35005_0","organism_name":"Thamnophis elegans","pub_gene_id":"116519365","description":"LOW QUALITY PROTEIN: astrotactin-2"}
+---------------------------------ATGA-----G-A-A--G-T--------
+--GGTGTTGGATT---C--G-GTC---AC-ACCAA--------GGGCAACT-----CCGG
+TTCA-GAAGC-AGA-CGATGAGACTCAGT-TGACG----TG-CTACACC-------GACC
+AGTATCGCAGTCG-CCGACGCAGCAAAGGTTCCCT--CA---AAAGCCCGGTGAACAAGA
+C-GGC--TCTC
+>35019_0:003b6d {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"35019_0","organism_name":"Thamnophis sirtalis","pub_gene_id":"106552739","description":"astrotactin-2-like"}
+---------------------------------GA----AGCAGT----TTT--------
+--GT-TGTGAGTG---A--G-GGCA--GC-TACTT--------GGACATCT--CCGACTG
+-GCT-GAATCCTG--CAAAGC-TCTCCCT-GTACTATCAAATCAATGCCACCTCACCATG
+GGT-------CCGTGA-TCT-TT----GTGGGCAG-AGAACAACGGATG---CGT-GCGA
+A------CATC
+>470340_0:003b79 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"470340_0","organism_name":"Lerista edwardsae","pub_gene_id":"lerEdw1_006672","description":"hypothetical protein"}
+------------TGTCCCCCTGGTCTCAGCCCTATGA-----AAG----A-C--------
+--AGCACTGGCTG---CTAT-GACC--GC-CACAT--------TGGTGT-----GGACTG
+TTCA-GATGG-TT--TCAATGGTGGATGT-GAGCAGCTTTGTCTCCAGC-------AGAT
+GGT-------CC-CTTTGCC-AG----AAGACCCA-GCT--TTATAC-------------
+--------AAT
+>470340_0:003ede {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"470340_0","organism_name":"Lerista edwardsae","pub_gene_id":"lerEdw1_008691","description":"hypothetical protein"}
+ATGGACCCATTGTGCCCCGAGGACCTGAGGCCCATGA-----AGG----A-T--------
+--GGCACCGGTTG---CTAC-GACT--AC-TCCAA--------GGGCAT-----CGACTG
+TTCG-GATGG-CT--TCAACGGCGGCTGT-GAGCAGCTGTGTCTCCAAC-------AGAC
+CCT-------CC-CGCTCCC-GC----TGGAACC--------------------------
+----------C
+>482537_0:003984 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"482537_0","organism_name":"Galeopterus variegatus","pub_gene_id":"103602267","description":"astrotactin-2-like"}
+---------------------------------ATGC-----TGTCC--A-C--------
+--GTACTTTGAAAC-CA--TCAATGACCT-GCTGTCTTCCTTTGGGCCAGTTCGCGACTG
+CTCT---CGG-A---ATAATGGGGGCTGC-ACTCGCAA----CTTCAAG-------TGCG
+TGT-------CT-GACCGCC-AG----GTGGACTC-----CTCAGGAT--GT--GTGTGC
+C---C--CGAG
+>495550_0:0043c6 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"495550_0","organism_name":"Anabarilius grahami","pub_gene_id":"DPX16_7131","description":"Astrotactin-2"}
+---------------------------------ATGA-----AGG----A-T--------
+--GGTTCAGGTTG---CTAT-GACT--AC-TCGCT--------GGGTAC-----AGACTG
+TACG-GACGG-GT--TCAATGGAGGCTGC-GAGCAGTTGTGTCTTCAGC-------AGCT
+GGT-------TC-CTCTTCC-TG----ATGACCCC-ACT--TCCAGCAATGTGCTTATGT
+TCTGCGGGTGT
+>61616_0:0063b5 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"61616_0","organism_name":"Pelobates cultripes","pub_gene_id":"PECUL_23A040231","description":"Hypothetical predicted protein"}
+---------------------------------ATGA-----AGG----A-T--------
+--GGAAGTGGTTG---TTTT-GATT--AT-TCCAG--------AGGAAT-----TGACTG
+TTCA-GATGG-AT--CCAATGGTGGCTGT-GAACAACTTTGCTTGCAAC-------AAAT
+AGT-------TC-CTCTCCC-AG----AAGAACCACACG---AGAGTGCTATATACATGT
+ACTGTGGGTGT
+>75743_0:0001a1 {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"75743_0","organism_name":"Scyliorhinus torazame","pub_gene_id":"scyTo_0000418","description":"Astrotactin-2"}
+---------------------------------ATGT-----TGACCTTG-AAGACAGGT
+GAGACCTTGGAAAG-GG--GCAGAAGGAA-GGAGT--------ATGAGTGC-----C---
+---CTCTGGG-ACTCAGC--C--CGATGAAGGATG------GCTCTGGC-------TGTT
+ACGACAG-ACACA-TTGGCA-TTGACTGTTCAGAT--GG---GATGAATGGTGGTTG---
+----------T
+>7955_0:0063ef {"pub_og_id":"1000362at33208","og_name":"Astrotactin-1","level_taxid":33208,"organism_taxid":"7955_0","organism_name":"Danio rerio","pub_gene_id":"101884186","description":"astrotactin-2-like"}
+---------------------------------ATGA-----AGG----A-T--------
+--GGCTCGGGCTG---CTAT-GATT--AC-TCTCT--------GGGAAC-----CGACTG
+TACT-GACGG-AT--TTAATGGAGGCTGC-GAGCAACTCTGTCTACAGC-------AGCT
+CGT-------TC-CTCTTCC-TG----AAGACCCA-ACA--TCCAGCAATGTGCTCATGT
+TCTGCGGGTGT

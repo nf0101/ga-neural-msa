@@ -1,0 +1,60 @@
+>10117_0:004d22 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10117_0","organism_name":"Rattus rattus","pub_gene_id":"116886102","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG---TCGTCC-------ACGGCT-GA-GC---CTCC-----GCCGCCCCCG--CCTCC
+CGA-GAGCGCGCC--TTCC---AA-GCCC-TCGG--CGGC---GGGCGCCG--------G
+C-GGGAGCAGCAGCGGCAACAAAGGCGGCCC-GGAGGGCGGTGCGG-C-GCC---GGCGG
+CTCCGA------G--------CGCCACGGGC----GCG
+>10117_0:005198 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10117_0","organism_name":"Rattus rattus","pub_gene_id":"116888353","description":"LOW QUALITY PROTEIN: probable global transcription activator SNF2L1"}
+ATGGAGCCGGACAC----GGCCACA-GAGGC---AGCC-----ACCGTGGCAG--CCTCG
+GAT-GCCAGAGCCACAATCG--TG-GTCC-T-GG--AGGA----TGAGCAG--------C
+C-CGGGCCGTCCACCTTTA---A---------AGAGGAGGGAGCGG-CTGCT---GCCGC
+CACCGA------AG---C---CACCACGGCC----ACT
+>10117_0:00527c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10117_0","organism_name":"Rattus rattus","pub_gene_id":"116888538","description":"transcriptional regulator ATRX-like"}
+ATG-AGTA---ATC----AGCAGCT-GGAGG---ATCTTATTAATCAAGGAAGAGAAAAA
+GTT-GTAGAAGCAACGAACAG-TGTGACA-TCAGTGAGGA----T--TCAG--------C
+CTCTTGAAGACATCATTTC---C---------ACTGTATGGAAAGA-AAACAT-GAATCT
+CTCTGA------GG---------------CC----CAA
+>10129_0:004e68 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10129_0","organism_name":"Apodemus sylvaticus","pub_gene_id":"127671450","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG---TCGTCC-------GCGGCC-GA-GC---CTCC-----GCCGCCCCCG--CCTCC
+CGA-GAGCGCGCC--TTCC---AA-GCCC-TCGG--CGGCGGCGGGCGCCG--------G
+C-GGGAGCGGCAGCGGCAACAAAGGCGGCCC-CGAGGGCGGCGCGG-C-GCC---GGCGG
+CTCCGT------G--------TGCTGCGGG-------C
+>10129_0:00551a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10129_0","organism_name":"Apodemus sylvaticus","pub_gene_id":"127675421","description":"probable global transcription activator SNF2L1"}
+ATGGAGCCGGACAC----GGCCACA-GAGGC---AGCC-----ACCGTGGCAG--CCTCG
+GAT-GCCAGAGCCACAATCG--TG-GTTG-T-GG--AGGA----TGAGCAG--------C
+C-CGGGCCGTCCACCTTTA---A---------AGAGGAGGGAGCGG-CTGCA---GCCTC
+CGCCGA------AG---C---CACCACGGCC----ACT
+>101364_0:000198 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"101364_0","organism_name":"Carassius gibelio","pub_gene_id":"128020218","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG---TCCCAAACAGAAAGCAGCGTGGAGCAGCAGCA-----GCCGCGGGAA--GAGCC
+GA--GCC--AGCTCCACTCGGCTG-CTCCGGCAG--AGGA----TG--ATG--------G
+C-----------TCAGAAA-----ATGGTAA-CGATGAAGCTTCAG-ATACCGCAATGGA
+TAGTGA------AG----------CGCAGTCG---TCA
+>101364_0:00124f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"101364_0","organism_name":"Carassius gibelio","pub_gene_id":"128012084","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATG---TCGGAC----------GAA-GA-------GCT-----ACCGTCTACT--TCACG
+GGAGGTGCACG-------CG--GA-GGCA-GAAG--AGGA----AGACCCACCATTTCTC
+C-TGGACCCTCCTCCTAAA---G--CAGCTGTGAAGGAGAACTTGG----------CTGA
+CCCTGAGTATGAGGAAAAAAGAAAAACAG-------AC
+>101364_0:005261 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"101364_0","organism_name":"Carassius gibelio","pub_gene_id":"127949268","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG---TCTCAAACCGAGAGCAGCATGGAGC---AGCA-----GCGGGAAGAA--GAGCC
+GA--GCC--AACTCGACTCGGCCG-GTCCGGCGG--AGGA----CG--ATG--------C
+T-----------TCAGAAA-----GCGGTCA-AGATGAAGCATCGG-ATACAGCAATGGA
+TAGTGA------AG----------CGCAGTCGTCATCG
+>101364_0:006574 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"101364_0","organism_name":"Carassius gibelio","pub_gene_id":"127957597","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATG---TCGGAC----------GAA-GA-------GCT-----ACCGTCTACT--TCTCA
+GGAGGCGCACG-------CG--GA-GAAG-GAAG--AGGA----AGATGCACCATTTCTC
+C-TGGACCCTCCTCCTAAA---G--CAGCTGTGAAGGAGAGCTTGG----------CTGA
+CCCTGAGTATGAGGAAAAAAGAAAAACAG-------AC
+>10141_0:0006e0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10141_0","organism_name":"Cavia porcellus","pub_gene_id":"100733465","description":"LOW QUALITY PROTEIN: probable global transcription activator SNF2L1"}
+ATGGAGCCGGACAC----CGCTGCA-GTGGC---AGCC-----GCCGTGGCAG--CCTCC
+GAT-GCGACCGCTACAATCG--TG-GTCT-TAGG--AGGA----AGAGCCA--------G
+C-GGGGCCGTCCACCTCTA---G---------GGAGGAGGGAGTGGGGCGCC---AAGGC
+CACTGA------AG---C---CACCGCGAT------CA
+>10141_0:0040be {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10141_0","organism_name":"Cavia porcellus","pub_gene_id":"100729120","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG---TCTACC-------GCGGCC-GA-GC---CTCC-----ACCGCCCCCG--CCTCC
+AGA-GAGCGCGCC--TTCC---AA-GCCC-GCCG--CCTT---AGCCGGCG--------G
+C-GCGAGCTCCAGCGGCAACAAAGGCGGCTC-CGAGGGCGCCGCGG-C-CCT---GGCGG
+TTCCCG------C--------TGCAGCCGGC----GCC
+>10149_0:0004e5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10149_0","organism_name":"Hydrochoerus hydrochaeris","pub_gene_id":"SMARCA1"}
+ATGGAGTCGGACAC----CGCTGCA-GTGGC---AGCC-----GCCGTGGCAG--CCTCC
+GAT-GCGACCGCCACAATCG--TG-GTCT-T-AG--AGGA----AGAGCAG--------C
+C-GGGGCCGTCCACCTCAA---G---------GGAGGAGGGAGCAA-GCGCT---GAGGC
+CACCGA------AG---C---TACCTCGGAG----AAG

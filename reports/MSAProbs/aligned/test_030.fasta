@@ -1,0 +1,72 @@
+>933632_0:0014fc {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"933632_0","organism_name":"Sphaerodactylus townsendi","pub_gene_id":"125428721","description":"zinc finger protein 420-like isoform X1"}
+------ATGAA-----AATG-------------------AA--ATG-GAAGAGG------
+-GA--GAATGAATGTTGTGTTTCTCG----GGGTGTTGAAT--CC-CAG-ATACTTG-AA
+------AC---ACCAGGAAAAATTAACATAAATGAGAA-----ACCAGATA--A-GTGCT
+TCCAA-----TATG--AAAC----------------------------------------
+----A-AGCT--T-TGTTTTGA----AGG-GG-GAGGTC
+>933632_0:0048f2 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"933632_0","organism_name":"Sphaerodactylus townsendi","pub_gene_id":"125425262","description":"zinc finger protein 420-like"}
+------ATGCCTGGAGTGTGGAAAA---G----C----CT-----T-CATCGGAG-----
+TGACCACCT----------------------------------------------TA-CT
+------TC---CCATCAAAGAAGTCACAAGGGGGAGAA-----ACCATACA--A-ATGCC
+TGGAG-----TGTG--GAAA-AGCCG-GTC---GGAGTGGAATC--------C-T-TATT
+-TCCC-ATCA--A-AAAATGCACAA-AG---------GG
+>933632_0:0049a8 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"933632_0","organism_name":"Sphaerodactylus townsendi","pub_gene_id":"125425487","description":"zinc finger protein 420-like"}
+--------GCCCTCTGA-TTGCTAA---G----C----CT----GA-GCTCATAG-----
+CCC--AACT----------------------------------------------AGAAG
+------AG---GAAGAAGAGGTGTTTCTCAGG-----A-----TC-TTCGA--TGAAGAG
+GAGGA-----ACTG--GCAGCCTTCA-GTC---ACAACACAAGT--------C-T-TACT
+-AAAC-A-CG--G-AGGACTCACAC-AGG-GGAGAAACC
+>94885_0:0043b6 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_0","organism_name":"Pantherophis guttatus","pub_gene_id":"ENSPGUG00005017530.1"}
+--------TTAGAA--GGTGCCAAT-CTGT---CAATCCTTCTATA-TCTCAAG------
+-CC--TATT-------------------------------------------------TT
+------GT---GCAG--------TATCT----TGCGAA-----TCCT-CCT--G-TTCTG
+TTCTT-----TTT---TCCGTGTTCA-GGA---GAGTCTCGTGTC-------C-T-TCGA
+-GGAG-GTGGCTGTGTATTTCTCTG-AGG-AG-GAATGG
+>94885_0:004413 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_0","organism_name":"Pantherophis guttatus","pub_gene_id":"ENSPGUG00005004857.1"}
+-------TGTG-----G--TCCACT--TG---------AG---GTG-GCTGTGT------
+-AT--TTCT----------------------------------------------CTGAG
+GAGGAATGGTCTCAGCTG-----G-------------A-----TCCT-G-ACCA-AAAAG
+CGCTG-----CAT---TCCGAAGTCATGCTTG-AAAACCATAGGAACGTGGTC-TCTCTT
+GGCCCAGACA-AG-ATAACTC------CTCCT-TGTTTA
+>94885_0:00459d {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_0","organism_name":"Pantherophis guttatus","pub_gene_id":"ZNF43"}
+------ATGCC-----G--CCCTTC--TC---------CG---GAG-ACTCAGG------
+-GC--GGCT----------------------------------------------TACAG
+------TGCGTTCAGCAA-----T-------------A-----GCCT-TCATAC-TTTTG
+TATAT-----TTA---TACAAAGTCA-GCTTA-TTGCCCCCACAAACTGGGTCCTCATTT
+AACCT-ACCT--T-AGAAAGGATGGAAGGCTG-AGTAAT
+>94885_0:0045b5 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_0","organism_name":"Pantherophis guttatus","pub_gene_id":"ENSPGUG00005005320.1"}
+------ATG---------TGCCTTT--TAA-CACC-TCCAT--TGTGGTTCTTGGAAGGA
+CCC--ACAC--------------------------------------------------A
+------GG---AGAG--------AAGCT---CTACAAG-----TGCTCCCA--G-TGCAG
+TAAATGAGAAACCGTTTCAATGTCCT-GATTGTGAGAAATGTTTC-------A-A-TAG-
+--------------AAATTCCAACC-TCA-TT-AGACAC
+>94885_0:0045d5 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_0","organism_name":"Pantherophis guttatus","pub_gene_id":"ZNF182"}
+--------GCTTTG--AGTGACATT--TG----CA-TACAT--ATA-GATAATT------
+-GC--AATA-------------------------------------------------AG
+------AG---GCAGGAG-----AATCT----A--GAT-----TCCT--AT--G-AACTG
+TTCCA-AG--TGA---TCAATGCTAA-GGA---TGGAACAGAGAAATTTGGAA-T-TCGA
+------ATGGAATTAGAAACCAATG-AGA-GA-AACCAA
+>94885_0:00492d {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_0","organism_name":"Pantherophis guttatus","pub_gene_id":"ZNF512"}
+------AAGAG-----GGTC-------------C---ACAC--AGG-GGAGAAG------
+-CC--GTATAAATGCAAAGAATCTGGTAACAGGTTCAGAAG--ACGTAGTAATCTTA-TT
+------TC---CCCTAAAAGGATCCACTCAGGAGAGAA-----ACCATATA--A-ATGCA
+TGGAG-----TGTG--GAAA----------------------------------------
+----G-ACGT--T-TG--------------GT-CAAAGA
+>94885_1:0043fa {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"94885_1","organism_name":"Pantherophis guttatus","pub_gene_id":"117656884","description":"zinc finger protein 160-like"}
+TCCCATAAGAG-----GGTC-------------C---ACAC--AGG-GGAGAAG------
+-CC--GTATAAATGCAAAGAATCTGGTAACAGGTTCAGAAG--ACGTAGTAATCTTA-TT
+------TC---CCCTAAAAGGATCCACTCAGGAGAGAA-----ACCATATA--A-ATGCA
+TGGAG-----TGTG--GAAA----------------------------------------
+----G-ACGT--T-TG---------------------GT
+>9514_0:004057 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"9514_0","organism_name":"Cebus albifrons","pub_gene_id":"GCA_023783575.1:g16472.t1"}
+------ATGTA-----TGTGGCAGG---G----T----CT----TT-AATCAGAA-----
+TCGATACCT----------------------------------------------TG-AA
+------CG---CCATCATAGATGTCACACTGGTGAGAA-----ACCTTACA--A-GAGTG
+AAAAG-----TGTG--GCAA-GATCT-GTC---AGACATCTTCC--------C-T-TAAA
+-TGCC-ATCG--T-AGAGTTCATAC-TGG-AG----AAA
+>96803_0:000227 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"96803_0","organism_name":"Armadillidium nasatum","pub_gene_id":"Anas_00523","description":"Zinc finger protein"}
+------ATGCA-----TTTTGCATATTTGTTTGCT-AACGT--AGA-TAATATT------
+-CC--TCAGATGTGCGGCTTGCCTGAAGTTAGCTGTAGAAGCTACGTGGAAGT-------
+--------------------TGGCGACTCTTTCGGGCAAACAGATCTGGTA--A-TTGCT
+GGCAA-----TTTC--GAGC----------------------------------------
+----A-AGC----------------------A-GAGCAG

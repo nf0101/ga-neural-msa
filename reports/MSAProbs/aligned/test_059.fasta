@@ -1,0 +1,72 @@
+>111125_0:000345 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS651827"}
+-ATGTAC-TC--GC-GGTC---------------T--T-GTGCC-CCCCAGTG---TGT-
+---TCA------CAG------AGCAGGATTTTTA------GTTAG--CTC---ACT----
+-------GTACATTG-CG-----------TGC--TT-TTTTG-C------AGCTGAGGA-
+-C---------GAGGA----GGACACA--ATTGAAGCAGAGGAGGAGAT-GGCA-GG---
+AAA--GCAGGA----TCATGCCGAG
+>111125_0:00045b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS896497"}
+-ATGACC-TG-GTTAGTTC-GCG-----------C--C-CTC-TGCCTGA----------
+--------------ACGTCAGTGCAGAAGACGCT------GAA-GATGG-----------
+-------------AG-CT---GCG-----CCG-----GAACGAA------GTCAGGTGAA
+TATTGAAAGTGCCGGG----GGCCTCA-----GC-GACGGAGAG---GT--GCGGAAGAG
+AAGATTCTGGG---AGGA---TTTT
+>111125_0:00045e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS896292"}
+-ATGGGA-A----A-GGCC-T-G-----------T--T-GTGGA-TCCGAG-G---GGC-
+---TGA------CGG------ACGATGAAGATAT------GTTTA--ATCCAGACT---A
+----TGTGGAAGTGG-AC-----------AGA--AT-TTTAG-A------AGTTGCTCA-
+-T---------ACAAA----AGACTCT-----GACACAGGAGAGGAGGT-GACT-CA---
+TTA--TTTAGT----GAA---ATGG
+>111125_0:000a4c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS2179146"}
+-ATGGAA-----GCGGTT--T-T-----------C--T-TTCGC-TCCGCTCG---TTT-
+---TCT------GCAAGTCA-ATCAGGCTTTCAA------AGG-GCAGTC---TCT----
+-----GAGCTCCTTC-CTCATCCA-----GAG--CCTTCTCC-TGGT-CCA-ATGGCT--
+ATTAG------GG--AA---TACCAAT-----GC-C----AG-T---CT--T---C----
+-----TCCCGA---TCAT---TGCT
+>111125_0:001134 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS3743151"}
+-ATGGCG-------GCAGCCGTG-----------C-GC-GTATCGCCGGA----------
+--------------GCTT---CGCTGGATCCCAGTGGG-ATAT-ACTGCG---TGG----
+--GCTGTGTTCTATA-CT---GCGTGGCCTGC--AT-TAACA-C------ATCGGGGGGA
+T----------TC--T----AAACGCT-----TC-ACACTTGTG---CT--T---CA---
+GAA--TCCTGG----TCA---GGCC
+>111125_0:0015b0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS4790755"}
+-ATGGTG-G---GAAGGTC-G-G-----------C--C-GTGTGGTCGGAGGGTGGGGTT
+ATGACTCTGGACCAGCTT-G-AGCTGAAGAACGA------GGG-GCTAAG---CCT----
+-------GACCCTGG-AG-----------GAG--CA-GCTCA-A------CGCCCTGACC
+TTGTG------TG--AC---CTCCAGA-----GC-CCGGACCC------------CA---
+---AATCCT--------------CC
+>111125_0:0015b1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS4790776"}
+-GTTGGC-----GCAGTAC-G-A-----------CATC-GT--GGTCACC----------
+--------------ACATAC-AGCTGGTGTCCAA------AGA-G--ATC---CCTGCCA
+AGAAGGAGGAAGGGG-AC--GCCCCGGCCCGGG-----ACCA-G------GACC------
+TGGAG------TC--ACCCCCAGAGCT-----GC-TATC----T---CA--TC--CA---
+GCGTTACATGT----GAG---CACT
+>111125_0:002846 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS8928608"}
+GGTGGTG-G----T-GGTG---------------T--TGGTGGT-GGTGAGGG---AGG-
+---AGG------CGG------ACGAGGCAAATCT------GGA-----ACCAAGCT---T
+----T----TCCAGGACT-----------TTC--AA-GTTTT-A------AGTAG-GAT-
+-C-------------T----GGACTCACCCTTGGTGCTTG----CAGCTGGACTACA---
+TTA--GTAAAGAAAATAAGGGTTAC
+>111125_0:002847 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS8928398"}
+-ATGAG--T---CTAGTGC-A-G-----------C--A-CTGGCCTCAGTGGG----CTT
+T--TCT------CAGCAT---TGCTGGAGCACAG------GCT-GCAATC---ACT----
+-------GCTCACTG-CC-----------GAC--CT-GTTCA-G------AGCAGTGAGA
+TCGTC------AC--A----CTGCTCT-----GC-CCTGAACAGG--AT--T---CA---
+GCACTTCCTGG----GAG---AGGA
+>111125_0:002848 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS8928539"}
+-ATGAAT-TCTATAAGAAC-AAAAAGAAGAATAAT--C-CTG--ACCGGA----------
+--------------ACACCACTGCAGAATAATTT------GGT-GGAATA---C------
+-------------CA-CT---GCA-----TGG--T--TAACTTC------ATCAAGGAAA
+ACTT-------AC--T----CGGCTCT-----AT-CAAGG--AA---TT--TCGAAA---
+TCGTTTCATGA---ATCC---TATA
+>111125_0:002917 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS9114024"}
+-ATGGATCA---CAAGAGCAAGG-----------C-CC-GTATTGCC-------------
+---------------CAT---C---GGATCCAGGAACTAGAAA-ACTTAC---CAG----
+-------GCTCACTG-CC---ACCAGATCTGAGAAC-AAAAG-C------TACAGTGGAG
+T----------TA--A----AAGCTCT-----TAGACTTTTAAA---CT--TC--CA---
+GCGTCAGCTGA---GACA---GGAA
+>111125_0:0029d9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS9272394"}
+-ATGGTA-----TATGTTC-C-A-----------CATT-TAAGC-TCCACACC---GTT-
+---TAA------CAAAGAAG-AGCTTGCT---------------GCTATT---TTA----
+-----AAGTTTGGTG-CT---GAA-----GAG--CT-TTTCA-AGGAACCAGAAGGAG--
+AAGAG------GA--AG---AGCCTCA-----GG-A--AATGGA---CA--T---TG---
+ATG--AAATAT---TGAA---GAGA

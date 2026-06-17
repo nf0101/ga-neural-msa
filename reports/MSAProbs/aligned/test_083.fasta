@@ -1,0 +1,72 @@
+>120202_0:00025c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120202_0","organism_name":"Daphnia carinata","pub_gene_id":"LOC130696570"}
+ATGTCG-------------AAA-TCGGA-AGAGGAAGG--TAGTC------------CTG
+-TTG----AA----ACTCCAGCTGACACTGGCGA---AAATT-CT---------------
+----------------C---AGACAGAATCTTCCTC-ACGTTCGTCGGTTTCTAAAGGCA
+GAGATG--ACTTTGAAAAGAAAACGGAA---GTGGACCGAAGCA---------AAAGGT-
+---------------TT
+>120202_0:001397 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120202_0","organism_name":"Daphnia carinata","pub_gene_id":"LOC130690105"}
+ATGTTAGAAATGTCTATGCAAT--CTGT-TAATG---A--T------------GGAGGA-
+-ATG----TT---T---GA--------------------------------------TCT
+ACCA---GA----AGAC---ATTCGTAAAGAAGGGGAAGAACTTA------------CAA
+AAG-----------AAATTGAACAGGAAGAAAGTGAAAATGA-TGCAAGATTACTTAAAG
+CTCAACA-ATTA--GAG
+>120202_1:0019a8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120202_1","organism_name":"Daphnia carinata","pub_gene_id":"130696570","description":"chromatin-remodeling complex ATPase chain Iswi-like isoform X1"}
+ATGTCG-------------AAA-TCGGA-AGAGGAAGG--TAGTC------------CTG
+-TTG----AA----ACTCCAGCTGACACTGGCGA---AAATT-CTGT----------AAG
+TGCCCATCATGACTTGC---AGACAGAATCTTCCTC-ACGTTCGTCGGTTTCTAAAGGCA
+GAGATG--ACTTTGAAAAGAAAACGG----------------------------------
+---------------AA
+>1203425_0:001a36 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1203425_0","organism_name":"Notolabrus celidotus","pub_gene_id":"117815774","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCCG------------AAA-GCGAA-AACTGC--G--TAGAA------------CTG
+-CGG---GAA----GAGCCGACTGAAGT---TGA---AGAAG-CCGG----------AGG
+AGCA---------GAGGAAAAGTCGGATTCTTCAGA-TGCT-GGA------------AAA
+GAGTCT--TC------CTC-AGATGC-GGGTCCTGATGG----A---------CAAGATG
+CATC------CCCCTCC
+>1203425_0:00575c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1203425_0","organism_name":"Notolabrus celidotus","pub_gene_id":"117809455","description":"SWI/SNF related, matrix associated, actin dependent regulator of chromatin,"}
+ATGGGGT------C----TCCT-GCTGC----TC---G--TCGTG------------CTT
+-TTG----TT---C---CCATCTTACGCAGCGGT---AAATT-CAAC---------GTGT
+TGCT---GA----CCAC---ATACGAGTACATCATTAAGGACAAA------------CAA
+GTGCTA--GCT---AAGCTGCGCTGGAAGTATATGATAGTGG-A---------C---GAG
+GGCC-----------AC
+>1206372_0:00375b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1206372_0","organism_name":"Sarcophaga rosellei","pub_gene_id":"SMARCA5"}
+ATGTCG-------------AAG-GAGGA-AAC--------TAAGG------------CGG
+-AGG----AT----A---TTGAAGGCAATGAGGA---AAATT-CGAA----------TGA
+AAC--CAAT----TCGG---AAACCACTTCCTCCTC-GGGTGAAA----------AGGAG
+--GTAG--AATTTGACAACAAAATGCAG---GCAGATCGTACTA---------AACGTTT
+CGAT--T--------TT
+>120794_0:0006d3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120794_0","organism_name":"Falco rusticolus","pub_gene_id":"119152123","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCCG------------CCGGGCAGC-CGCCGCC-G--CAG-C------------CGG
+ACGA---GATGCCCGCGCCGCCGCCAGG---CGC---GAACG-GCAG----------CGA
+GGCC---------GCGG---GGACGGCTTCCTCCGC-CGCCCCGC------------CCG
+GAGCCG--AC------GTCGAGATGGAGGAATCTTTTG----------------ATGATG
+CATC------AC---CA
+>120794_0:00323f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120794_0","organism_name":"Falco rusticolus","pub_gene_id":"119157243","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGACA------------CTG-GCGGT-GCCCCCC-GTGCGG-A------------TGG
+-CGA---GCTGCCC--TCCACCT-CCGC---CGC---GGCCG-CCTC----------C--
+-GCG---------CAGG---AGCCTGGTGCTGAGGA-GGTACCGC-----------TCCG
+GGGGCGGGAC----GGGCAGGGCAGGAAAAATGATCCC----------------CCGTTT
+CAAC------TC--AAA
+>120794_0:003d8d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120794_0","organism_name":"Falco rusticolus","pub_gene_id":"119142010","description":"chromodomain-helicase-DNA-binding protein 8"}
+ATGGACA------------AGG-AACGA-GACATC---------C------------CCA
+-TTGGACGCAGCC--CCCCAGCG--CCCCGACGAGGTCATCGCCCGCAAGAGCCCCGAGG
+TGCG---GA----CCCC---CCC------CCAC---------CGCCGCTGCCTGACG--T
+GAG-----------ACCCCAC-CCCCTCCCC----CCAGCTT-C---------C---GGG
+G---------GG--GGG
+>120794_0:003d9b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"120794_0","organism_name":"Falco rusticolus","pub_gene_id":"119142033","description":"chromodomain-helicase-DNA-binding protein 3-like"}
+ATGGCTT------C----CCCT--CTGA-GGGAG---G--ACGAGGAAGAGGAGGAGGAG
+-ATG----GT---G---GTGTCTGAGGCGGAGG-----------------------GGGA
+TGAA---GA----CGAC---GAA-GAGGAAGAAGAGGAGGAGGAG------------GAG
+GAGGAG--G-----ACGCCGCGCTCCTCGCC----CTCGGCG-C---------C---GGG
+CACC------GC--GGG
+>1209621_0:001294 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1209621_0","organism_name":"Choreutis nemorana","pub_gene_id":"BRAKERHUHG00000012543.1"}
+ATGTCT-------------CAA-ACAGA-GGA-----------AG------------CTG
+-TTG----AT----G---TAGCAGAAGCAGGGGA---TAATT-CTAA----------TGG
+TTC--GTCA----AGTG---ACACCACATCATCACG-AGGTA-------------AGGAG
+--GGCG--ACTTCGAGAGTAAAATCGAG---ACTGATCGCTCGA---------AACGGTT
+TGAT--TTTCTT--CTA
+>121224_0:00008b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"121224_0","organism_name":"Pediculus humanus corporis","pub_gene_id":"Phum_PHUM614620","description":"helicase, putative"}
+ATGTCT-------------AAA-GTAGATGAA-----------AG------------C-A
+-TGG----AT----G---TTGGCGATACCGCCGA---AAATT-CCAA----------TGC
+CTC--ATCA----GCAG---ATACCTTGTCATCCAA-AGGTA-------------AAACT
+--GAGG--ATTGTGATACAAAAATTGAA---AATGATAGGAGTA---------AAAGGTT
+CGAT--TATTTA--CTT

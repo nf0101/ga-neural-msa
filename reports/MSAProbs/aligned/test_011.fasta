@@ -1,0 +1,72 @@
+>987896_0:000f5a {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987896_0","organism_name":"Caradrina kadenii","pub_gene_id":"ENSDCNG00000008895.1"}
+ATGCA-CACG-----GCAGCTTATGCTCATC---------------CAATATTTTCGGAT
+-G--------------------------TCGGTGACTATCCCAG-T--TTTTT--TCGTG
+AACGGG-TTGAC---------------------------------------AATATGAGT
+CG-TCAACAAGGATTTA---T----ACGGTCACGTCTTCCATATTTCACTAAAGAGG-AG
+ATTAAA-GCAA-------------TT
+>987909_0:0018b5 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987909_0","organism_name":"Cosmia pyralina","pub_gene_id":"BRAKERCRPG00005017314.1"}
+ATGAG----------------------TC-------------------------------
+------GCC-AACAAGGACACTCGCGGTC--ACGACT---CCTA-TATTTTAC--TGATG
+AAGAGA-TTAAATCTCTTCAAGGAAGTTCAGATTTCTTCGGTATCAACCATTAC-A-CC-
+ACATATTTAAT-G--ACTCCG----------------TCATCAAT-------------GG
+AA--CC-ACAC--T-------GGCAG
+>987977_0:0006ab {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987977_0","organism_name":"Meganola albula","pub_gene_id":"ENSALAG00005007792.1"}
+ATGGCATTTGAGTTTGGTCTGTATGCACATC---------------CTATATTATCAGAC
+-A--------------------------CTGGAGATTATTCACC-A--ATATT--GAAAG
+AGCGGG-TTGCA---------------------------------------GCTAAAAG-
+CGCTGAACAAAATTTTC---C----AAGGTCGAGATTACCTGTTTTAACCGCTGAAG-AG
+ATAG--------------------AC
+>987979_0:0044b3 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987979_0","organism_name":"Melanchra persicariae","pub_gene_id":"BRAKERHAAG00000011216.1"}
+ATGGT-TC-----------TGTTTGCATCTA---------------CGACAGA-TCGACT
+-G----------CAAGAAATGCT-----TCAAGAACCAACCGAGGT--TGGTT--TCCCG
+AAGGAA-TTGTC-----------------AGACAAAAT---------TGCCGAGAACAG-
+CGCCAAGCATGGGTACG---C----CCACTCCCGTCTTCCAAAGTTCACT---G------
+------------------------AA
+>987979_0:001153 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987979_0","organism_name":"Melanchra persicariae","pub_gene_id":"BRAKERHAAG00000015463.1"}
+ATGTGGTTAAC--------GATAAACGAACCAAATCATTATTGCAACAGTGTTTATGGGT
+----------------------------TTAGCGCATTTCCTCC-A--TTTTTTAAATCG
+AACGGGATTGGC------------------------------------------------
+--------ATGTTTCTA---T----GCACTCACAACAGCTTGC-TAGGCCA-TGCTCGGG
+TTTACC-GCAT----------T-TAT
+>987980_0:0025a0 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987980_0","organism_name":"Miltochrista miniata","pub_gene_id":"BRAKERMING00000002106.1"}
+ATGT------------------ATGCGCATC---------------CAATATTCTCGGAA
+-G--------------------------AAGGCGACTATCCCTC-T--TTTGT--CCGAA
+AACGAG-TTGAC---------------------------------------GGCATGAGT
+CG-TCAACAAGGCTTTA---C----ACGATCGCGCCTACCTACATTTACCGCTGAGC-AG
+GTCAAA-ACATTGCGAGGAAGT-TCA
+>987985_0:002be1 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987985_0","organism_name":"Mythimna impura","pub_gene_id":"ENSMIMG00000012819.1"}
+ATGGACTTCGAAGTCGGCTTCTACAGTGACC---------------CGATATTTTCCTCC
+-A--------------------------CCGGCGGCTTCCCTGA-G--AGGAT--GGTGA
+CACGAA-TCGCA---------------------------------------GAGAAGAG-
+CGCCGAGCAAGGTTTTC---C----TAGAAGCAGGCTGCCGACGTTATCACAGGAAG-AA
+ATTG--------------------AG
+>988041_0:002ad9 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"988041_0","organism_name":"Tholera decimalis","pub_gene_id":"ENSTDEG00005007659.1"}
+ATGAA----------------------CCCC---------------CTATT--TACCGAC
+TG------------------------GTTTGAAGACTACGCCAG-G--GTTG---TGTAC
+GAGAAT-TTCGGAGAC---AGGGTC---------AAGATG--TTCATTACTTTT-AACG-
+AGCCAAGAGAA-ATTTGTTATG---AGGGTCTCGAGGTCCTGAAT-----------AAGG
+CT--CC-ACTC------------CTG
+>988071_0:0015d6 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"988071_0","organism_name":"Atethmia centrago","pub_gene_id":"BRAKERACGG00010017520.1"}
+ATGCC-----------------------------------------TAAAA--CTCAGGA
+TA------------------------GTC--CAGAAT--ACCAA-GAAGCTGC--AGAGC
+GATATC-TTGAAATGCATATGGGAA---------TATTTG--CTCATCCCATAT-A-CT-
+CTAAAACTGGT-AATTATCCAGCATTAGTGCGAGAGCGCATTGAT-----------AACG
+TT--AG-TTAC------------AAA
+>988114_0:001d44 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"988114_0","organism_name":"Eugnorisma glareosa","pub_gene_id":"BRAKERISUG00000017125.1"}
+ATGAG----------------------TC-------------------------------
+------GAC-AACAAGGATACTCGCGGTC--ACGTCT---CCCA-TATTTCAC--TCCAG
+AAGAGG-TAAAAGCAATTCGAGGAAGCGCAGACTTCTTAGGTCTCAACCACTAT-A-CT-
+TCAGACTTAGT-C--ACTCCA----------------TCATCATC-------------GG
+AG--CCTTCTA--T-------T-GAC
+>997540_0:002aac {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"997540_0","organism_name":"Mythimna ferrago","pub_gene_id":"ENSMFEG00000015223.1"}
+ATGAT----------------------AAAA---------------CGAAT--CGCAGAG
+AAGAGCGCCGAGCAAGGCTTCCCTAGAAG--CAGGCT---ACCG-AAGTTATC--ACCGG
+AAGAAA-TTGAATTCATAAAAGGTACAAGTGACTTCTATGGATTCAACCACTAT-T-CT-
+ACAAAGTTCTA------T------------------------------------------
+-------ACAG--C-------G-GAA
+>997545_0:001d0c {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"997545_0","organism_name":"Xestia sexstrigata","pub_gene_id":"ENSXSEG00005004101.1"}
+ATGCA-TGTG-----GGAATATTAGCTCATC---------------CGATATACTCGGAC
+-G--------------------------TCGGCGACTATCCTAG-T--TTTGT--TCGTG
+AACGTA-TTGAC---------------------------------------AACATGAGT
+CG-TGAACAAGGATACT---C----GCGGTCACGACTCCCATATTTCACTCCTGAAG-AG
+GTAAAA-GCAC-------------TT

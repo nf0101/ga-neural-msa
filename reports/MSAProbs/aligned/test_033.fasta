@@ -1,0 +1,72 @@
+>1002788_0:002685 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1002788_0","organism_name":"Indicator indicator","pub_gene_id":"128975466","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+A-TG--------T-------CTGC-------CGG-GCAG-CAGCCGCTGCC-ACCGTCGC
+AGCCG------G-ACG----A-GCTGTCC-GCGC-CGCA------GCAAGCACCAGGCGC
+CAACAGCAGCGAGGCCGCC------------GG-GA-CAGC-TT-CCTCGTCTGCCGC--
+-----CGGGCC-GGTCG------GA---GGC-G-ACGGC----G-G----G---ATGGAG
+GAA
+>10029_0:00281a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10029_0","organism_name":"Cricetulus griseus","pub_gene_id":"100754132","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X2"}
+A-TG--------T-------CGTCGTCGTC-GGCGGCCG----A-GCCTCC-GCCGCCCC
+CGCCTCCCGAGA-GCG----C-GCCTCCCAAGGC-CGCGGCC---GCGGGCGCC--GGCG
+----------GGAGCAGCA------------GC-AG-C----AG-CAGCGGCGGC-----
+--------GGCGG--CAACAAAGGC---GGC-C-CCGAGGC--C-G---TG---GCGGCG
+CCT
+>10029_0:005335 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10029_0","organism_name":"Cricetulus griseus","pub_gene_id":"100774848","description":"probable global transcription activator SNF2L1 isoform X2"}
+A-TG--------G-------AGTCGGA----CACGGCCA-CAGAGGCAGCC-ACCGTGGC
+AGCCT---------------C-GGATGCCAGAGC-CACAATC---GTGGTCATA--GAGG
+A---------TGAGCAGCC------------CG-GG-C-------------CGTCCACCT
+TTAAAGAGGAGGGAGCGGCTGCCGCCGCCGC-CACCGAAGC--C-A---CC---ACGG--
+-CC
+>10036_0:000fbf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10036_0","organism_name":"Mesocricetus auratus","pub_gene_id":"101828117","description":"probable global transcription activator SNF2L1 isoform X1"}
+A-TG--------G-------AGCCGGA----CACGGCCA-CAGAGGCAGCC-ACCGTGGC
+AGCCT---------------C-GGATGCCAGAGC-CACAATC---GTGGTCATA--GAGG
+A---------TGAGCAGCC------------CG-GG-C-------------CGTCCACCT
+TTAAGGAGGAGGGAGCCGCTGCCGC---GGC-CACCGAAGC--C-A---CC---TTGGCC
+ACT
+>10036_0:00441c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10036_0","organism_name":"Mesocricetus auratus","pub_gene_id":"101838151","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+A-TG--------T-------CGTC-------GGCGGCCG----A-GCCTCC-GCCGCCCC
+CGCCTCCCGAGA-GCG----C-GCCTTCCAAGGC-CGCGGCG---GCGGGCGCC--GGCG
+----------GGAGCAGCGGGAGCAGCGGGAGC-GG-C----AA-CAAAGGCGGCCCC--
+-----GAGGGCGTCGCGGCGCCGGC---GGC-T-CCG-----------------------
+TCG
+>10041_0:001f9c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10041_0","organism_name":"Peromyscus leucopus","pub_gene_id":"114701647","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+A-TG--------T-------CGTC-------CGCGGCCG----A-GCCTCC-GCCGCCCC
+CGCCTCCCGAGA-GCG----C-GCCTTCCAAGGC-CGCGGCC---GCGGGCGCC--GGCG
+----------GGAGCAGCA------------GC-GG-C----AA-CAAAGGCGGCCCC--
+-----GAGGGCGGCGCGGCGCCGGC---GGC-T-CCGTG----T-G---CG---GCGGGC
+GCG
+>10041_0:0046b3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10041_0","organism_name":"Peromyscus leucopus","pub_gene_id":"114705462","description":"probable global transcription activator SNF2L1 isoform X1"}
+A-TG--------G-------AGCCGGA----CACGGCCA-CAGAGGCAGCC-ACCGTGGC
+AGCCT---------------C-GGATACCAGAGC-CACAATC---GTGGTCATA--GAGG
+A---------TGAGCAGCC------------CG-GG-C-------------CGTCCACCT
+TTAAGGAGGAGGGAGCGGCTGCCGC---CGC-CACGGAAGC--C-A---CC---ACGGCC
+ACT
+>100452_0:003d76 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100452_0","organism_name":"Candidula unifasciata","pub_gene_id":"CUNI_LOCUS15734","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+A-TG--------T-------CCGA-------GTCGGAAC-CAGA-TAGTCCAGCAGAAGA
+CATATC---GGA-GCCTGA-AGACTCTCCTGAGC-CT-GTAA---GTGGG--CC--ATC-
+----------CATTTTGCT------------GAAGA-CC-CCAC-CAAAAGCT-------
+-----------GG--CA-AAGATGA---GGC-CTATGAGGAGAAGTTGGAG---AAGGAT
+AGA
+>100452_0:0043eb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100452_0","organism_name":"Candidula unifasciata","pub_gene_id":"CUNI_LOCUS17408","description":"Glutamine-Leucine-Glutamine, QLQ"}
+A-TG--------AGTGATGACCCA-C-GCTACTCGCAGC-AACA-TATACCACCAATGGA
+GGGTTT---AGG-GAA----AGGAATGCAAGGAC-CA----C---ATGGG--TC--AAA-
+----------CATTCACCC------------GGGAATGG-GAAG-CACAGGCC-------
+-----------AG--CA-AGGA--A---TGC-CTCAAGGAC-CC-TC---A---ATGACA
+GGC
+>10047_0:00277a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10047_0","organism_name":"Meriones unguiculatus","pub_gene_id":"110555405","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+A-TG--------T-------CGTC-------CGCGGCCG----A-GCCTCC-GCCGCCCC
+CGCCTCCCGAGA-GCG----C-GCCTTCCAAGCC-CGCGGCC---GCGGGCGCC--GGCG
+----------GGAGCGGCA------------GC-GG-C----AA-CAAAGGCGGCCCC--
+-----GAGGGCGGCGCGGCGCCGGC---GGC-C-CCGAG----C-G---CG---GCGGGC
+GCG
+>10047_0:002fe8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10047_0","organism_name":"Meriones unguiculatus","pub_gene_id":"110558253","description":"chromodomain-helicase-DNA-binding protein 9-like"}
+A-TG--------A-------CAGA-------CCC-AATGATGGACTTT----TTTGATGA
+TGCTA------A-TCT----T-TTTGGTG-AGAC-CTTA------GAAGGCT--TGTCAG
+ATGACGCATTTGTACAACC------------GG-GA-C--C-TG-TCTCACTAGTTGA--
+-----TGAATT-GAACT---T-GGG---TGC-A-GAGTT----T-G---AGCCTTTGCAC
+ATA
+>10047_0:004e64 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10047_0","organism_name":"Meriones unguiculatus","pub_gene_id":"110541576","description":"probable global transcription activator SNF2L1"}
+GCTGCTTTTATTCGTGATGAAA-------TGATGG------------------CAGGAGA
+G---TG---GGATGTTTGTGTGAC-CTCCTATGAAATGGTAATTAAAGAA--AA--ATC-
+----------TGTGTTTAA------------AAAGT-TC-CATTGGAGATACT-------
+------TA---GT--CA-TTGATGA---AGCTCACAGAATA--A-A----A---AATGAA
+AAA

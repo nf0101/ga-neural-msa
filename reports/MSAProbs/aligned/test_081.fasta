@@ -1,0 +1,72 @@
+>118183_0:00325f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R05630","description":"CHD3 protein"}
+CAG----GTGAAGTTCCAC-GTGC--TGCTG----ACGTCCTACGA-GC-TGATCACC-A
+---TCG-AC--C-----AG-GCGGCGCTG----GGC---TCCA-TCCGCT--GGGCC---
+------TGCC-T---GG-TGGTG---------------------GACGAGGCCCATCGCC
+T--CAA--GA-ACAAC---CAGTC--CAAGTTT--TTCC------G------GGT-----
+--G-------CT----GAA-----C--GGG
+>118183_0:0033c3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R04143","description":"SMCA4 protein"}
+ATG----A-GGCGAGACAC-G-GCTTTGGAA----ACGGCCCTCA--------ACGCC-A
+---AAG-CCTAC-----AA-GCGCAGCAAGC--GGCA-GTCCC-TGCGCG--AGGCT---
+------CGCA-T---CA-CCGAG---------------------AAGCTGGAGAAGCAGC
+A--GAA--GA-TCGAG---CAAGA--ACGGAAA--CGCA------G------GCA-----
+--G-------AA----GCA-----C--CAG
+>118200_0:001f61 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118200_0","organism_name":"Dryobates pubescens","pub_gene_id":"104299570","description":"probable global transcription activator SNF2L1"}
+ATGGACAC-CGGC-AG---------CAGCCCTGGTGGCG--------------CCGC--T
+---CGG-GC--GG----ACGGC--GA---GG--T--GCCTTCC-ACCTCTGCCGCAGCG-
+----GCCTCT-G---CG-CAGGAGTCTG---GCGCCGA--GGAGAAAAATGA--------
+-----T--CC-CCCGT---------TTC---AA--CTCA------A------ACTTCCTC
+CAA-------AG----GCA-----GCTAGA
+>118200_0:0027cf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118200_0","organism_name":"Dryobates pubescens","pub_gene_id":"104296880","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG----T---CC-GC---------CGGGCA----GCAG--------------CCGCT-G
+---CCG-CC--GTC------GC--AACC-GG--ACGAACTGCC-CGCGCC----------
+-----------G---CAGCAAGCGCCAG---GCGCCAA--CAGCAGCGAGGC-----CGC
+C--G-G--GA--CAGCTTCCT---CTTCT--GC--CGCC------GGGCCGGTCG-GAGG
+CGA----CGGCGGGATGGA-----G--GAA
+>118200_0:003666 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118200_0","organism_name":"Dryobates pubescens","pub_gene_id":"128899327","description":"helicase SRCAP-like"}
+ATG----G-GTCT-GGG---G-GCACTAGAA----GGGG----AG--------TCGCT-G
+---GAG-GC--G-----AG-GCGGGGCCGGC--TGCG-CGCCG-AGCGCT--TGGAGCG-
+----GCTGCT-GCGCCT-CAACG----------------------ACC-TGCGCTGCCGC
+C--TGG--CC-CCGGT---CT-----ACGGCAG--CGAGGTCCTGG------CCT-----
+--T-------CT----GCACC------CTG
+>118200_0:003b0b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118200_0","organism_name":"Dryobates pubescens","pub_gene_id":"128899710","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+CTG----C-GGCA-GG---------CGGCCA----TCGA--------------CCGCT-T
+---CAG-CC--GGGCCGAGGGC--GACC-GC--TTCGTCTTCC-TGCTCT----------
+-----------G---CA-CCCGGGCCGG---GGGCCTGGGCATCAACCTGACG--GCCGC
+C--G-A--CA-CCTGCATCAT---CTTC---GA--CTCC------G------ACTGGAAC
+CCC-------CA----GAA-----C--GAC
+>118793_0:00073f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R15726","description":"EP400 protein"}
+ATG----A-TCCT-GACTTTG-GTTCAGCAA----CAAG----AA--------TCCCT-A
+---AAG-GA--TGTTGTTA-ACAGGGCTCTT--TTCG-TACT-----GCC--AGCTGCA-
+----GTTGCT-GCTCCC-CCATG-----------------TTTGTACATAGCGAATCCCC
+--------CC-CCTTC---CT-----ACAG--T--CACA------G------ACT-----
+--G-------AA----ACTCC--TC--AAG
+>118793_0:001382 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R13230","description":"SMCA4 protein"}
+CAG------------G---------AATACC----TCAA--------------CAGCA-T
+---CCT-CC--AGCACGCCAAG--GATT-TC--AAGGAGTACC-ATCGCT----------
+-----------C---CG-TC---ACCGGGAAGATCCAGAAGCTGACCAAGGC-----GGT
+G--G-C--CA-CCTAC---CA---CGCC---AA--CACC------GA-----GCG-GGAG
+CAGAAGAAGGAGAACGAGA-----G-GATC
+>118793_0:0014f7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R01135","description":"SMCA1 protein"}
+CAG----G-GTCT-TGGTAAG-ACTCTGCAA----ACAA--------------TAGCA-T
+TATTAG-GC--TATCTGAA-GCATTACC-GG--AACA--TTCC-TGGGCC----------
+-----------A---CA-CATGGTCCTG---GTTCCAA--AATCAACTTTGC--------
+-----A--CA-ACTGGATGAATGAATTCA--AA--CGCT------G---------GGTTC
+CAT-------CA----TTA-----C--G-T
+>118793_0:001501 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R01139","description":"SMCA1 protein"}
+CTG----A-GCAT-GAT---G-GA-ATGGAT----AGAGCCTCCAAAACGAGAACGC--A
+---A---AG--C-----TA-ACTATGCAGTTGATGC---TTATTTTAGAG--AAGCC---
+------CTCCGT---GT-TAGTG---------------------AACCAAAAG-TTCCAA
+A--G-GCTCC-ACGAC---CT-----CCA---A--AACA------A------CCA-----
+--A-------AT----ATTCAGGAT--TTC
+>118793_0:0024e2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R05114","description":"CHD2 protein"}
+ATA----C-GTGA-AT---------ATGA----GTGGAT--------------CCACTCT
+---CAG-TC--TAA---AAGGC-TGA---AA--T--TCAATGC-ACTT--ATCACAACAT
+ACGAGATCCT-T---CT-CAAGGATAAG---GCTGTTT--TGGGAAGTATTA--------
+-----A--CTGGGCCT---------TTC---TAGGCGTG------G------ATGAAGCC
+CAT-------CG----GTT-----G--AAA
+>118793_0:002fff {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R12313","description":"SMCA5 regulator"}
+CAA----C-AGCA-AACA--G-ACAGAGCAA----ACAGATTTGA------G-TATCT-G
+---TTGAAG--C-----AG-ACTGAGCTGTT--TGC---TCAT-TTCATT--CAGCC---
+------TGCT-G---CT-CAGAA---------------------AA-CTCCAACTTCACC
+TTTGAA--AA-TGAAG---CCTGG--ACGTCCA--CGAA------T------AAA-----
+--G-------AA----GGATG--AG--AAA

@@ -1,0 +1,72 @@
+>28377_0:002f56 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"100561264","description":"gastrula zinc finger protein XlCGF57.1"}
+-ATG----GCT------------------------CAT---GTCTTGT---TAATTCAGG
+TGACATTTGAAGAGGTGTC-TGTGAAT------TTCACGGAGGAGGA------GTGGGCC
+----------CTGC-TGTCTCCAGGCCAAAGGGCCCTCCAT--GGAGAAG-TCATGGATG
+A-GA---ATTTGAGGATGGTGTTCTCT-CT--AGGT--------------------TG--
+----G
+>28377_0:002f60 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"103277499","description":"zinc finger protein 665"}
+-ATG----AAT-------------------------------------------------
+------CTCAGTCGTCACC-AAGCAGTC-----CACAGA--A-GGGA------GAAACCA
+TTTCAGTGT-CTGG-AGT-----GTGGGAAG--AGCTTCAGCTGGAAAA-AAA---TCTT
+CACT---AGTCAT-CGAGCGAAACACT-CA--GGGGACGAACCCTTTGAATGCCTGGAAT
+GTGGG
+>28377_0:002f84 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"100559880","description":"zinc finger protein 708"}
+-ATG----ATA-------------------------GT---GGCATC-CTTGAATTCTGT
+TG----GGA--T---TTTC-TCAGTCACCCCCCTTCTCA--ATAAGC------TGGTGGA
+GTTG--TGT-CAGC-T----CAGGTCCA-----CC---CTC--TTTAAAGATTTAAGTAG
+G-GA---TCCCAT-CA-GGCCCACTGG-CTT-TGTT-ATTTTT----------ATTTT--
+----T
+>28377_0:00468a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"107983841","description":"zinc finger protein 420-like"}
+-----------------------------------------CAG-AGCTTTACTCGGAAG
+GGAAGCTTACAAACACATC-AAAGAACT-----CACACT--G-GGGA------GAAACCC
+TTTACATGC-CTGG-AGT-----GTGGACAG--AGCTTTACTCGGAAGGGAAG---CTTA
+C-AA---ACACAT-CAAAGGACTCACA-CT--GGGGAGAAACCCTA--------------
+----T
+>28377_0:00489b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"103282446","description":"zinc finger protein 709-like"}
+CATGCCCGGAG------------------------TGTGGACAG-AGTTTCGCTTCTAGT
+TCAGGTCTACGTTCACATC-AGCGGACT-----CACACT--G-GGGA------AAAACCG
+TATACATGC-CGGG-GGT-----GCGGAAAG--AGTTTCACACGGAGGGATCA---TCTG
+C-AG---CAACAT-GAAAGGACTCAC----------------------------------
+----A
+>28377_0:004910 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"100567955","description":"zinc finger protein 135-like"}
+-ATG----GCA-------------------------A----G------------------
+--TCCTCTACCTCCCTATC-CTAGATCA-----CACACA--G-GGGA------GAAGTTA
+CATCAGTGT-CTGG-AAT-----GTGGGAAA--CAATTTGATTGGAAAAATTC---TCTT
+A-CT---GTACAT-GAACGGACCCACA-CA--GGGGAGAAGCCATATGAATGTGTGGA--
+----A
+>28377_0:004979 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"107983895","description":"C2H2-type domain-containing protein"}
+-ATG----GAG-------------------------GA---GAA-AGCAT-----ATAAA
+TATATTCTGAAGACATATC-AAAGAAAA-----AACACT--G-GGGA------GAAACCC
+TATACATGC-CTGG-AGT-----GTGGGCAG--AGCTTTACTGAGAGGGGATG---TCTA
+T-GT---TCACAT-CAAAGAAGTCACG-TT--GGGGTGAAGCC-----------------
+----C
+>28377_0:004980 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"100562195","description":"zinc finger protein 615-like"}
+-ATG----GAG------------------------TGTGGAAAG-GGCTTTAGTTACAGT
+TCAAAACTATGTTTGCAAC-AGAAGAAA-----CACACT--G-GAGA------GAAACCC
+TATAAATGC-CTGG-AAT-----GTGGAAAG--AACTTTACTCAGAGTTCAAA---TCTC
+C-GT---TTCCAT-CAAAGGACTCACA-CT--GG--------------------------
+----A
+>28377_0:004b3c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"100566205","description":"zinc finger protein 135-like"}
+-ATG----GAGGAGAAAGCATATAAATGTATCGAATGTGGAAAG-AGCTTTAGTCAGCAT
+GAAAAGCTGAAGACACATC-AAAGGATT-----CACACT--G-GGGA------GAAACCC
+TATAAATGC-CTGG-AGT-----GTGGACAG--AGCTTTACTCAGAAGGGACA---CTTA
+C-A---------------------------------------------------------
+----T
+>29078_1:004e51 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"29078_1","organism_name":"Eptesicus fuscus","pub_gene_id":"GCF_027574615.1:g20046.t1"}
+-ATG----GAT-------------------------GT---G---AACT-----------
+------TTGAGGATGTGGCCATTGTCTT-----ATCTCA--G-GAGGAATGGGGGCTCCT
+TGATGAGGCTCAGA-GAC-----TT----------CTGTACTGCGATGTGATG---CTGG
+A-AG---TGTTTG-CACTTGTGTCATTTGT--AGGTTGTTGGCATAAAA-TCGAT-GG--
+----T
+>30331_0:00041a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30331_0","organism_name":"Bufo gargarizans","pub_gene_id":"122924965","description":"gastrula zinc finger protein XlCGF26.1-like"}
+-ATG----TTA--------------------------T---CACTAAATTATAAAGTGGA
+AG----ATG--AAGATATC--CTGCAG------TGCTCT--TCAGGA------GAAAACT
+TAATT-ACC-CTTATAGT-----ACATCCAG--GACTTCAC--AGTACAGATTTATCCTA
+T-AATCATCCTAATCATGAGGAACCTT-CTCCTGAC--------------------CA--
+----A
+>30331_0:002729 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30331_0","organism_name":"Bufo gargarizans","pub_gene_id":"122934022","description":"gastrula zinc finger protein XlCGF26.1-like"}
+-ATG----TCG--------------------------G---------ATTTTAGAACAGA
+TG----AGT--GTGGTGTC-ACAGAAGA-----TACACA--TGAAGA------GCGTGCC
+ATTA--TCT-CAGA-AAA-----ATCCTCAG--CCTTTCAC--AGCAAAGATCTATTATC
+T-AT---TCCTTTGGATGGATTTCAAT-CTTCTGAT-TCATCA----------CAGAT--
+----T

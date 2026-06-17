@@ -1,0 +1,72 @@
+>113540_1:003ecd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113540_1","organism_name":"Scleropages formosus","pub_gene_id":"108924317","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATG------GA-GGAGGAG----G----ATAAA--CA-TTCT-CAGCCTGGGAAAAGTTG
+CCAGGTGG--A-GGTCACATGCCCA--AAACA--ACATG-----C---CAGA----AA-G
+--GAG----G----CTC--TT---------CC-A-------GGTTATGAA------G-AG
+A-------AGAT-----------GAA----AACGGACCGGAC---AAACAG---------
+-----------GTTTGAG-TATCT----TC----TGAAG
+>1142201_0:000279 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1142201_0","organism_name":"Danio aesculapii","pub_gene_id":"130224364","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCCCA-AA-CAGAAAGCAGCA---TGGAGC-------AG-CAGC-------------
+--GGGAAG--A-AGAGCCGAGCCAACTCGACC--C--GGCCGGTCCGGCAGA----GGAT
+--GAT----A----CTT--CAGAAAATGGCCA-T-------GATGAA------------G
+C-------ATCA-----------GAT----A---CAGCGATG---G-ATAG---------
+----TGAA---GCACAGT---CG-----TCA-----TCA
+>1142201_0:00155b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1142201_0","organism_name":"Danio aesculapii","pub_gene_id":"130229018","description":"probable global transcription activator SNF2L1"}
+ATG------TC-GGACGAA----G----AGCTA--CC-GTCTACTTCTCGGGAGGCGCA-
+CGCGGAGG--C-GGAA--GAGGAAG--ATCCA--CCATT-----T---CTTC----T--G
+--GGT----C----CTC--CT---------CC-T-------AAAGCAGCC------G-TG
+A-------AGGA-----------AAGCCTGGGTGACCCTGAA---TATGAG---------
+-----------GAAAAAA-GAAAA----AC----TG-AC
+>114276_0:0009c9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R15675","description":"EP400 protein"}
+ATGATCCTGAG-CTTGGTTCAGCAA-CAGGAAT-------CT-CTAA-------------
+--AGGATGTTG-TTGACAGGGCTCT--CTTCA--TGTTG-----CCAGCAGC----AGTT
+--GCT----G----CTC--CC--------CCA-T-------GTTTGTATG------T-AG
+C-------AAAT-----------CCT----C---CCCCTTCC---T-ATAG---------
+-----------TCACAGA---CTG--AAACT-GCTCAAG
+>114276_0:000f05 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R10624","description":"CHD2 protein"}
+ATA------CG-TGAATAT----GA-GTGGATC--CA-TTCT-CAGTCT------AA---
+-AAGATTG--A-AATTCAATGCACT--TATC-----ACA-----A---CATA----TG-A
+--GAT----C----CTC--CT---------CA-A-------GGATAAGACTGTTTTG-GG
+A-------AGTA-----------TTA----ACTGGGCCTTTC---TAGGCG--------T
+-----------GGATGAA-GCCCA----TCG-GTTGAAA
+>114276_0:001613 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R06246","description":"SMCA1 protein"}
+CAG------GGTCTT--------GG-TAAGA---------CT-CTGC-------------
+--AAACAATAGCATTACTGGGCTAT--CTGAA------G-----C----ATT----A---
+--CCG----AAACATTC-CTGGGCCAC--ACA-T-------GGTCCTGG-------T-TC
+C-------AAAA-----------TCA----A---CTT-TGCA---CAACTGG--A---TG
+AATGAGTTCAAGCGCTGGGTTCCA----TC--GTTACGT
+>114276_0:001619 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R06249","description":"SMCA1 protein"}
+CTG------AG-CATGATGGAATGG-ATTGAAC-------CT-CCAA-------------
+--AAAG---GG-AACGCAAAGCTAATTATGCAGTTGATG-----CTTATTTC----AG-A
+--GAA----G----CTC--TA---------CG-T-------GTTAGTGAA------C-CG
+AAAGTCCCAAAG-----------GCT----C---CAC-GACC---T-C-CG---------
+-----------AAACAAC---CAAATATTCA-GGATTTT
+>114276_0:002657 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R14101","description":"ATRX regulator"}
+CCT------GACTTT-GTGGTTTGT-GATGAAGGACA-TATT-CTGA-------------
+--AGAACGAAGCAT--CTGCTGTCT--CTAAG------G-----C----AAT----GAAT
+--TCT----ATTCGCTC--TAGGAGAA--GAA-T-------AATTC----------T-TA
+C-------AGGA-----------ACA----C---CAC-TGCA---AAATAAT--C---TT
+ATAGAATATCACTG---------------C---ATGGTT
+>114276_0:0035af {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R15250","description":"SMCA2 protein"}
+ACT------GA-TGTATTT----AT-ATTATTT--CAGTTCA-CATCTTT------GTTA
+-CGGGATAT-T-TGT--------AT--TTT-------CT-----T---CTTT----TC-A
+--GGCACAAC----AAA--AT---------CAGA-------GGATCGAGCTGCTCTGTTG
+A-------AGAA-----------GTT---CAATGAACCTGGA---TCACAG---------
+-----------TACTT---TATCT----TCTTGCTGAGT
+>114276_0:0035b9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114276_0","organism_name":"Cephalopterus ornatus","pub_gene_id":"CEPORN_R03001","description":"SMCA2 protein"}
+ATG------CGTCGT--------GA-CACGA---------CG-CTGG-------------
+--AGACA---GC---ACTGAACT----CCAAA------G-----C----CTACA--A---
+--ACG----AAGCA-----AGCGCCAG--ACT-TTGAGAGAGGCCCGCA-------T-GA
+C-------A-GA-----------AAA----G---CT--TGAGAAGCAGCAGAAGATAGAG
+CAGGAGAGGAAGCGTAGG---CAG----AA--GCACCAG
+>114329_0:001702 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113969395","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATG------GA-CAT--------GGACCCGA---------AC-CTGG-------------
+--GCCCC--GGCCCCGCCGAGGAGC--CCCGC------G-----C----CTCCACAT---
+--CCA----CCGCC--CCCGCCGCCGC--GCA-G-------GACCCCGG-------C-GC
+C-------GAGGAGAAAAATGATCCC----C---CTT-TTCA---ACTCAAA--C---TT
+CCT--------CCAAAAG---CAG-----C--TAGACCT
+>114329_0:00274d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113975142","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATG------GA-GGAGTCT---TTT-GATGATG--CA-TCCT-TGGCAA------AA---
+-CAAAAAG--A-ACTCCAGGAAACA--GATC------CT-----A---CATA----TGAA
+GAGAAAATGC----AAA--CA---------GA-C-------AGAGCAAACAGATTTG-AG
+----------TA-----------TCT----GTTGAAGCAGAC---TGAGCT--------C
+---------------TTT-GCTCA----TTT-CATTCAG

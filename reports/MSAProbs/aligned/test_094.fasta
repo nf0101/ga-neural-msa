@@ -1,0 +1,72 @@
+>128390_0:0030c0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"128390_0","organism_name":"Nipponia nippon","pub_gene_id":"104019231","description":"probable global transcription activator SNF2L2"}
+ATG----CAGCTGC---T-GCTGTCCA-----CATCTGCAGGT-----------------
+-------TTG--GCCAGTA--GTGAGGCAAAATCAGTGAAAGTCAAAATCAA-GCTGAAC
+----AA--GAA--GGATGAAAAA-A---------GCCAG-G------ACAA--AGG----
+-CAAAGGCA-AAGGCAAGAAG-AGG--CAAAGCCGA--GT--AAAAG-CCA---------
+AG
+>129105_0:00253d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"129105_0","organism_name":"Drosophila santomea","pub_gene_id":"LOC120446631"}
+ATGTCCAAAACAGA--AA------C--------AGCTGCCGTGGA---------------
+------GGCA--ACC-GAG--GAGA-ACTCGA-------ACG--------AG-ACA--AC
+TTC-GGATGCGGCCACCA-GTTC-G---------TCCGG-TGAAA-AGGAGGCG-----G
+AGTTCGACAATAAAATCGAGG-CTGATCGTA-GTAGGCGCTTTGATT----------TCC
+TG
+>12930_0:000d08 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12930_0","organism_name":"Amazona aestiva","pub_gene_id":"AAES_185393","description":"putative global transcription activator SNF2L1"}
+ATG-CTTACGAAGTGTTTAA---AATT-----TGAATTGCAGAAA---------------
+----AATGATCCCCC-GT---TTCA-ACTCAA-------ACT-----------TCC--TC
+CAAAG---GCAG---CTA-GATC-T---------GACAA-------AGAAGTTGACCCAG
+AATATGAGGAGAAGATGAAAG-CAGATCGAG-CAAAGAGGTTTGAAT-------------
+TC
+>12930_0:0010ba {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12930_0","organism_name":"Amazona aestiva","pub_gene_id":"AAES_42655","description":"Chromatin-remodeling ATPase INO80"}
+ATGGCATTTCCAGA--AGGATTTCACAGGAATGATATTTTTGT-----------------
+-------GTT--CCT-GTT--AAGC-ACAAGA-------GCT-------GGA-GGC--TT
+----GG--GCATTAACCT-TAC--A---------GCTGC-AGATACA-GTGATT-----T
+TCTATGACA--GTGATTGGAACCCAACAGTA-G-----ACC-AGCAAGCCA---------
+TG
+>12930_0:00188b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12930_0","organism_name":"Amazona aestiva","pub_gene_id":"AAES_62825","description":"Helicase ATP-binding domain-containing protein"}
+ATG----ATCCTGT--CCGAGTGCCCG-----GAGCTGCGGGA-----------------
+-------GGT--GCC-GTG--GCGCTGCGCCGTCA-TCGACGAGGCGC-ACC-GCC--TC
+----AA--GAACCGCCACTGCAA-G-----------CTG-C------TCGA--CAG----
+-CCTC--AA-GCACATGGACC-TGGAGC---ACAAGGTGC--TGCTG-ACGG-----GCA
+CC
+>12930_0:002af2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12930_0","organism_name":"Amazona aestiva","pub_gene_id":"AAES_117272","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCCGCCGGGCAGCAG-----CC-G-----CCGCTGCCGCCGT---------------
+------CGCA--ACC-GGGCGAAGT-GCCCGC-------GCC-------GCT-GCC--GC
+--C-GG--GCGC---CAA-CAGC-A---------GCGAGGCCGCGGGGGTAGTA-CC---
+-------CTCTACC-ACCGGT-CAGGCCGGT-GGCGACACCGAGAT------GGAGGAAT
+CT
+>12930_0:003534 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12930_0","organism_name":"Amazona aestiva","pub_gene_id":"AAES_161323","description":"DNA helicase"}
+ATG-CGGGGCCCGG--CG-----CCCGGCCGGGAGCTGCCGGA-----------------
+-------GGA--C---GCG--GAGA-ACGAGG-------AC--------GAT-GTC--TC
+----GG--AAGAAGACGA-TGGGGT---------GCTGG-AGGGACTGGAGGAG-----T
+TCTTTGCAG--AAGAGCAGGT-CGTGCAGAA-G-----AAAAAGAAACCCAAGA---AGC
+TG
+>129397_0:001526 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"129397_0","organism_name":"Aporia crataegi","pub_gene_id":"SMARCA5"}
+ATGGCTCAGAATGA--AGAA---CCTA-----TGGAAACCGGGGA---------------
+------TGTT--GCC-GA-----TA-ACTCGA-------ATG--------GT-TCG--TC
+TAG-T---GATA---CAA-CGTC-G---------TCTAG-AGGCAAGGAAGGTG------
+ACTTTGAAAGTAAAATTGAAA-CCGATCGCT-CCAAGAGATTTGA----CTTTT---TAC
+TC
+>12957_0:000d32 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12957_0","organism_name":"Atta cephalotes","pub_gene_id":"105617356","description":"Lymphoid-specific helicase"}
+GTAGAAGATACATT--A--ATTGCTCC-----GAGTGATGTTA-----------------
+-------AGT--TTA-AT-----AATGGTCCAT---TGGAAGAAGTGAAAAA-GCC--AA
+----TA--AAA-CGTAGAAGAAA-T---------TCCAG-C------GAAATTGAG----
+-CTTAAAAA-GAAAGAGGAGG-AGGAATATAACAAG--GA--AGCAA-ACG---------
+AG
+>12957_0:0016e6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"12957_0","organism_name":"Atta cephalotes","pub_gene_id":"105620109","description":"Chromatin-remodeling complex ATPase chain Iswi"}
+ATGTCCAAGCCGGA--TGAG---AACG-----CGGATACCGGT-----------------
+-------GAC--ACC-GGG--GATA-ACTCGA-------ACG--------GG-TCC--TC
+GGC-A---GAAA---CCA-CATC-A---------TCCAG-------GGGTGGCG------
+ATTTTGAGACGAAGCTCGAGA-CAGACCGTA-GCAAGCGATTCGATT-ACTTGTTAAAAC
+AG
+>13013_0:001e2f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13013_0","organism_name":"Clarias gariepinus","pub_gene_id":"128529400","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCTGAGGCGGA--GGGA-AGCGTGG--AGAAACAGCGGGA-----------------
+-------GGA--C---GAG--GCTG-AAGAAG-------TT--------GAGCAGC--CC
+----GG--GAC-AGCCCAGGATGGTGTTTCAAGTGCTGA-AGAAGCA-GCGCAG-----G
+ACGGGGGCG--AGGAGTCGTCCTCTC----------------CTCAGGCCGA------GA
+AG
+>13013_0:0051fb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13013_0","organism_name":"Clarias gariepinus","pub_gene_id":"128512268","description":"probable global transcription activator SNF2L1"}
+ATGTCTGACGAAGAGCTG-----CCGT-----CCACTTCCGGCGAGCGCGCGGACGAAAA
+CCAGCAGGATCGGCC-GT---TCCT-GTTGGC-------TCC-----------GCC--TC
+CAAAA---GCCG---CAG-TGAA-A---------GAAAC-------AACAGTAGATCCTG
+AGTATGAAGAAAAAAGAAAAG-CCGATCG-------------------------------
+-G

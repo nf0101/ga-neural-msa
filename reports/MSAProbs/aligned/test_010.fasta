@@ -1,0 +1,60 @@
+>689058_0:000758 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"689058_0","organism_name":"Amphipyra tragopoginis","pub_gene_id":"ENSATGG00005014560.1"}
+ATGTT-------------------GAACAT-AA-CGG------------GTATTGG---C
+GAATATGTTT---GCGC---TAAA---AATCT--CATT--CTC---GCTCA--TGCTAAA
+GCGTACCACGCATATAATAA-----TGACTT-CAAG-CCTA-----CACAAGG-AGG-CG
+-AGTGTGGTT-TTACTATC-TCTGTGGAC--TC----TTCTGAGC------------CA
+>753202_0:001331 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"753202_0","organism_name":"Noctua fimbriata","pub_gene_id":"CRYGS"}
+ATGAAATCGTATATTGTTGGAATATTTGCT-CA----------------------T---C
+CAATATACTT-CAAGACTGGTGAC---TATCCAGCATTAGTGC-GAGAAAG---GCTTG-
+ACAACGCT-AGTTACGAGGA-----GGGCTT-CTTGAGGTC-----A-----------CG
+-TCTTCCATA--TT---TC-ACTACGGATGAAAT------------------------T
+>753204_0:001415 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"753204_0","organism_name":"Notodonta dromedarius","pub_gene_id":"COLCA2"}
+ATGTT-------------------AGA--A-CAACAA------------AGTGCGG-AGC
+AAGGCTACCC-ACGATCT--CGAT----TGCCAGCCTT--CAC---GGACG---AGGAG-
+AAAGAGCT-G-GTTCGCGGCACATACGACTT-CTACGGCATCAAT-CGCTACGGAGG-CG
+-CAT--A-CG-TCTC-GAT----TC--------C---CGAGGGAA------------CC
+>874455_0:0036fe {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"874455_0","organism_name":"Arctia plantaginis","pub_gene_id":"APLA_LOCUS14207","description":"Glycoside hydrolase superfamily"}
+ATGTC-------------------TATGCTGCA----------------------A---C
+CACAAAACAAGCGAGGAGAGTTCCAGATGACTAGCTTTGGAGC-TGGCACGTCGGCTTA-
+TCAGATCGAGGGAGCATGGA-----ATGCATACATGGGCTATTTATA-----------CG
+-AATCCAATA--TT----T-TCGAAGGAAGGTTTT----CCG---------------AA
+>934915_0:00200f {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"934915_0","organism_name":"Apeira syringaria","pub_gene_id":"BRAKERAGYG00000015248.1"}
+ATGGT-------------------AGT--T-TTACTAATGAGACTAAATAGTGCTGCAGC
+-AGTCTACCC-TCACTCC--AGCA----TGCCCGAGTT--CTC---AGAAG---AAGAG-
+AACT-CCT-GCGGTCGTGGATCCTCAGACTT-CCTCGGTGTAAAC-CATTACAG----CT
+-CTT--C-----TTT-GAT----TT--------C---TG------------------TG
+>938167_0:000712 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"938167_0","organism_name":"Euclidia mi","pub_gene_id":"ENSEIMG00000010609.1"}
+ATGAG-------------------TCT------TC-------------------AG---C
+AAGGCTTCTC-AAGATCA--CGTC----TGCCATATTT--TTC---TGCTG---AGGAG-
+GTAGATGC-A-ATAAGAGGAAGTTCAGATTT-CTTCGGTTTGAAT-CACTACAC-GACAT
+TCTT--GATG-TCCCAGTCCGACATGGAAG--AT---CACTGG-T------------AT
+>987426_0:000dc2 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987426_0","organism_name":"Lacanobia wlatinum","pub_gene_id":"BRAKERAIUG00000014695.1"}
+ATGAA-------------------CAA-----TACTA------------GTTACGA-T-G
+AGGGTTTTAT-CAGATCC--CGTC----TACCATATTT--CAC---AAAGG---ATGAT-
+ATTAAGGC-A-CTGCGGGGAAGCTCCGACTT-CTTCAGCCTTAAC-CACTACACTAG-CT
+ACTT--GATAATTAC-ATC----TT--------C---TGCTGATG------------AC
+>987427_0:0010b9 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987427_0","organism_name":"Mythimna lalbum","pub_gene_id":"BRAKERAYBG00000014402.1"}
+ATGTT-------------------TATGAT-CA-AGA------------ATTTAGA---C
+CAATATATAA-TGGATC---TGTC---TTTAC--CTATAGCTCTAAGCGCA--GAATTTT
+ATGAACCT-GAAACCGAAAA-----TGACAT-CGAA-GCTG-----C-----------CG
+-AAGATAGTA--ATCAATT-TGAGTGGGG--TATTTATGCTCATC------------CG
+>987869_0:0015df {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987869_0","organism_name":"Agrochola litura","pub_gene_id":"BRAKERTLCG00000016821.1"}
+ATG---------------------TTTGCT-CA----------------------T---C
+CCATATACTC-CAAGGCTGGTGAC---TATCCAGCATTAGTCC-GAGAGCG---AGTTG-
+ATAACGCT-AGTTACGAAGA-----AGGCTT-CTTAAGGTC-----T-----------CG
+-TCTACCATA--TT---TC-ACAAAGGAAGAGATT---GAAGCTTTGCGGGGAAGTTTC
+>987872_0:000c00 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987872_0","organism_name":"Agrochola macilenta","pub_gene_id":"BRAKERcloG00000012680.1"}
+ATGCAT---------GTGGGAATGTTTGCT-CA----------------------T---C
+CCTTATACTC-CAAAGCTGGTGAC---TATCCAGCATTAGTCC-GAGAGCG---AGTTG-
+ATAACGCT-AGTTACGAAGA-----AGGCTT-CGTGGGGTC-----C-----------CG
+-TCTACAATA--TT---TC-ACAAAGGATGAGATT---GAAGGTT------------TG
+>987872_0:000b5a {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987872_0","organism_name":"Agrochola macilenta","pub_gene_id":"MFAP4"}
+ATGCAT---------GTGGGAATGTTTGCT-CA----------------------T---C
+CCTTATACTC-CAAAGCTGGTGAC---TATCCAGCATTAGTCC-GAGAGCG---AGTTG-
+ATAACGCT-AGTTACGAAGA-----AGGCTT-CGTGGGGTC-----C-----------CG
+-TCTACAATA--TT---TC-ACAAAGGATGAGATT---GAAGGTT------------TG
+>987876_0:001f4d {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"987876_0","organism_name":"Amphipoea oculea","pub_gene_id":"BRAKERAOLG00000000944.1"}
+ATGTGT-CAT--CAGGTGGGAATGTTCGCC-CA----------------------T---C
+CAATATACTC-CAAGGCAGGCGAC---TATCCAGCATTAGTCC-GAGAGCG---AGTTG-
+ATAATGCT-AGTAACAAAGA-----AGGCTT-TTTGAGGTC-----C-----------CG
+-TTTACCATA--TT---TT-ACAAAGGACGAGATT---GA------------------A

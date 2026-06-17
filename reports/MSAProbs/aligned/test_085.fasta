@@ -1,0 +1,60 @@
+>121530_0:00372b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"121530_0","organism_name":"Tauraco erythrolophus","pub_gene_id":"104382395","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5-like"}
+G-TAC--CT-CGTAATCCT--GAT-CTGC--CAAACGCAGCC-------CAAGCA----C
+AGAAGGAGGA--G------CAGCT-----------TA--AG---ATTG--AT-GAGGCTG
+AACC-TCTTAA------CGA-TG-AA-GAACTTGA--AGAAAA---A-G---AGAAGCTT
+C--TA--ACCCAGGGATTCACCAACTGGAAT--AAGAGAGAC
+>121573_0:0023bc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"121573_0","organism_name":"Rhabdomys pumilio","pub_gene_id":"GCA_030674055.1:g9149.t1"}
+A-TGG--AG-------CCG--GACACGGCCACAGAGGCAGCCACCGTGGCAGCCT----C
+GGATGCCAGA--G------CCACA-----------ATCGTG---GTCG--TG-GAGGATG
+AGCA-GCCTG-------GGC-CG-TC-CACCTT-T--AAAGAG---G-A---GGGAGCGG
+C--TG--CTGCCGCCG-CCGAAGCC-A--CCG-CGGC-CACT
+>121573_0:003f91 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"121573_0","organism_name":"Rhabdomys pumilio","pub_gene_id":"GCA_030674055.1:g16274.t1"}
+A-TGT--CG---T---CCGCGGCC-GAGC--CT-CCGCCGCC------CCCGCCT----C
+CCGAGA--GC--G------CGCCT-----------TCCAAG---CCCT--CG-GCGGCGG
+G--C-GCCGGC------GGG-AGCAG-CCTCGGCAACAAAGGCAGCC-C---CGAGGGCA
+GCGCG--GCGCCGGCG-GCTCCGAGTG--CTG-CGGG-CTCG
+>1217597_0:000d98 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1217597_0","organism_name":"Rhynchomys soricoides","pub_gene_id":"GCA_019843965.1:g3481.t1"}
+A-TGT--CG---T---CCGCGGCC-GAGC--CT-CCGCCGCC------CCCGCCT----C
+CCGAGA--GC--G------CGCCT-----------TCCAAG---CCCT--CC-GCGGCGG
+G--C-GCCGGC------GGG-AGCAG-CAGCGGCAACAAAGGCGGCC-C---CGAGGGCG
+GCGCG--GCGCCGGCG-GCTCCGTGTG--CTG-CGGG-CTCG
+>1217597_0:0046d3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1217597_0","organism_name":"Rhynchomys soricoides","pub_gene_id":"GCA_019843965.1:g18132.t1"}
+A-TGG--AG-------CCG--GACACGGCCACAGAGGCAGCCACCGTGGCAGCCT----C
+GGATGCCAGA--G------CCACA-----------ATCGTG---GTCG--TA-GAGGATG
+AGCA-GCCCG-------GGC-CG-TC-CACCTT-T--AAAGAG---G-A---GGGAGCGG
+C--TG--CCGCCGCCG-CTGCCGCC-G--CTG-CCGC-CGCT
+>1218281_0:0002c3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218281_0","organism_name":"Limnephilus lunatus","pub_gene_id":"ENSLLSG00015000280.1","description":"PiggyBac transposable element-derived protein"}
+AACGT--TT-CGAATAGTG--AAA-CA-T--TGAAGAATGGC------ACAGCCA----G
+AAATGAAAAT--G----GACGGCT-----------TT--GT---TTTTGTTTACAGAATG
+G--C-TCTTCC----AGCGA-TG----CATCGTCC--CGAGGT---A-A---AGGAGAAG
+A--AG--ACTTTGAGA-TT-AAAATTG--GAA-CTGA-CAGA
+>121845_0:004d3f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"121845_0","organism_name":"Diaphorina citri","pub_gene_id":"M8J77_012136","description":"hypothetical protein"}
+A-TGT--CTGAGCAATCAGAAGAA-AATA--CAATGGATACT------GCAGACA----C
+TGAAGAAAAT--G------GAGCA-----------GA--AA---ACTCGAAT-GACACTG
+G--C-TCTGAA-------GA-TACAG-GATCGTCT--AAAGGC---A-A---AGAAGATT
+T--TG--ATTCCAAAA-TTACCAAA-G--AT--CGACGTAAG
+>121845_0:00549f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"121845_0","organism_name":"Diaphorina citri","pub_gene_id":"M8J77_007848","description":"hypothetical protein"}
+A-TGT--CT---AA-TATA--AGT-CTGA--AAATGGAAGATAAGGAAAATGAATATAA-
+-------------------CAGA-----GAAAACCTA-GGG---AGCAATGATCAAAATG
+A--T-GCTGAT-------GA-CAAAAAAATTGACA---AAGAA---A-ATGAAGGTGACA
+A--TAAAACATCTGAT-GTACCAAA---------TGA-AGCA
+>1218682_0:00092f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R14127","description":"CHD3 protein"}
+A-CGA--AG-A---TGCTG--GAC-CTGC--TGGAGGATTTC------CTGGACTACGAG
+GGCTACAAGT--AC---GAGCGCA-----------TT--GA---CGGCGGCATCACCGGG
+G--C-CCTGCG--GCAGGAG-GC----CATCGACC---GC-TT---C-A---ACGCGCCG
+G--GG--GCGCAGCAG-TT-CTGTTTC--CTG-CTGT---CG
+>1218682_0:000b2a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R01745","description":"CHD2 protein"}
+A-TAC---G---TGAATAT--GAG--TGG--ATCCAT-TCT--------CAGTCTAAAAG
+A--TTGAAATTCA------ATGCA--CTTATTACAAC-GTATGAGATCCTCCTGAAGGAT
+A--AGACTGTT-------TTGGGCA-GCATTAACT---GGGCT-TTCCTAGGCGTGGACG
+A--AG-CCCATCGGTT-G---AA------------------A
+>1218682_0:000d29 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R06506","description":"SMCA4 protein"}
+A-TGCGGCG---CGACACG--GCG-CTGG--AGACGGCGCTCAACGCCAAGGCCTACAAG
+C-----------G------CAGCAAGCGGCAGTCCTT-GCGCGAGGCCCGCATCACCGAG
+A--A-GCTGGA-------GA-AGCA------GCAG---AAGAT---C-GAGCAGGAGCGG
+A--AGCGCCGCCAGAA-GCACCA------------------G
+>1218682_0:001ca3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R02252","description":"SMCA5 regulator"}
+T-TGG--CA---------T--TTA-CAG---AG-TGGATTGA------ACCACCTAAAAG
+AGAAAGAAAA--GCCAATTATGCT-----------GT-GGA---TGCCTACTTCAGAGAG
+G--C-TCTTCGAGTCAGTGA-AC----CAAAAGCA---C---C---C-A---AGGCTCCA
+C--GG--CCTCCAAAA-CAGCCAAATG---TACAGGA-CTTC

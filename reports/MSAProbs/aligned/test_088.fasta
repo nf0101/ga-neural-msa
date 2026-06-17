@@ -1,0 +1,72 @@
+>1234273_0:00130f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1234273_0","organism_name":"Tachysurus fulvidraco","pub_gene_id":"113642498","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCTGAGACGGAGGGAAG--CGTCAACAAACAGC--GGG-------AAGAA-----GA
+AGAAGAAG-AAGGTG-AAGT-TG--A--GCA----GCCCGGAACAACACAG---GATGGT
+GCTT----CA---------GG-TTCTG--A---AGA-A----------------GC----
+-AG----TGCA-GGACAGCGCC---G-AG---CAGTCT---TCTTCTCCT-C-C------
+----G-GCT
+>1234273_0:005cfb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1234273_0","organism_name":"Tachysurus fulvidraco","pub_gene_id":"113658384","description":"probable global transcription activator SNF2L1"}
+ATGTCTGATGAAGAGC-TAC--CGTCCACTTCCGGG--GAG-------CGCGA-----G-
+GGC-GAA--AAGGAG-CAGG-A--TC---------GTCCGTTCGAGTTGGC---TCCGC-
+-CTC----CA---------AA-AGCTA--A---AAT-GAAA----------GAAACA-AC
+-AGAGGATCCT-GAATA-TGAAGAAA-AG---AGAAAA---GCAGA---T----------
+------CGG
+>123683_0:0001d7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"123683_0","organism_name":"Oryzias javanicus","pub_gene_id":"OJAV_G00005410","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCCGAAAGTACTA---C--CTGCGTGGAGCAGC--GGG-------AAGAG-----AA
+TGCTGAAC-TTGAAG-AAGC-CG--G--GGG----AGCCGAAGAGGAAAAG---TCTGAC
+TCTT----CG---------GA-TGCTG--G---AAA-GGAG----------TCCTCC-TC
+-AG---ATGCT-GGTCC-TGAC---G-GA---CAAGAT---GC--ATCCT-C--------
+--------C
+>123683_0:00201d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"123683_0","organism_name":"Oryzias javanicus","pub_gene_id":"OJAV_G00088130","description":"Helicase ATP-binding domain-containing protein"}
+ATGGCTTTAACTTCAG------CTGCT---------GAAGAAGCCAGCCATGAAATTAAC
+TGTTGTC--------------------TGGC----ACCG--G--CTTCAAG---AGTTGG
+ACTT----AC---------TGAAGATG--CAGAAGA-TGGCAC----ATCTGTCTCCAGA
+-AG---AAGCA-TG-----AAT---CCAG-----A-AT---TC--AACCA-TCTG----A
+C---C-CGG
+>123851_0:0010bf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"123851_0","organism_name":"Ladona fulva","pub_gene_id":"J437_LFUL006744","description":"Chromatin-remodeling complex ATPase chain Iswi"}
+ATGGCTAAAGTGGAAG--AC--AGTATGGATACTGC--AGA-------CACAG-----G-
+AGA-GAA--TTCGAA--TGC-A--TC---------GTCAG---GAGAT-AC---TCTTT-
+-CTT----CA---------AG-AGGAA--A---AAT-GGACGA----TTTTGAAACC-AA
+-ATTGGAAACA-GACC---GAAGC-A-AG---CGATTT---GATTATCTT----------
+------CTT
+>123851_0:00131d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"123851_0","organism_name":"Ladona fulva","pub_gene_id":"J437_LFUL005519","description":"Helicase ATP-binding domain-containing protein"}
+ATGAATACTAAAGCAC-AAC--T-------TGAGGA--ATG-------CACGG-----A-
+TTC-GGA--AATGTG-TGGC-T--TA--GGAGG--TTCCGTT---ATTAGC---GCGGA-
+-AATGATTGAGGAGGAGAGCA-AGCTG--G---A---GAAG----------GAAGCC-GC
+-AGAAGCGGAA-GAAAA-TGTCGAAG-AG------------GTAGA---A----------
+------GAA
+>123851_0:002493 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"123851_0","organism_name":"Ladona fulva","pub_gene_id":"J437_LFUL010902","description":"hypothetical protein"}
+TTGCATA-TTTTACAG------CAACAT---ATGGCTCAGGACCATTGCTCTG-------
+-GAGGCCC-TCAGTG-CATC-TT--AGTGCC----TCCA--GCCCTCCCTG---GGATG-
+-CTT----CC---------TGCTGATA--T---ACA-GGGCAC-----------TCCAGC
+-AA---AAGGT-AG-----GGG---GAAG-----G-GA---GG--AACCG-CCAA----A
+C------CT
+>123851_0:003249 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"123851_0","organism_name":"Ladona fulva","pub_gene_id":"J437_LFUL014317","description":"Helicase C-terminal domain-containing protein"}
+ATGCCTAGT-GT-C-A---C--GTACTT---AAGGT--TGG-------ATGGG-----AG
+TATACCAG-CTGGTGTTCGC-CACTC--GGTGGTCGCTCGCTTCAA----T---TCAGAC
+CCCT----CC---------AT-AGACG--T---TCT-GTTG----------CTCACA-AC
+-TC---AAGTT-GGA---GGCC---T-TG-----GTCT---T---AACCTAACTG----G
+----T-GCA
+>1240228_0:001230 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1240228_0","organism_name":"Cairina moschata domestica","pub_gene_id":"SMARCA5","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGTCCG-----CCGG---G--CAGCAG-----GGCACAG--CCACGCCG---------C
+---------------------------CGCC----GCCG--CCGCAACCGGACGAGCCG-
+-CCC----GC-------GCCGCCGCCG--CAG-CCGCCCGCCC---CGCCGGGCGCCGCC
+-GG---CAGCG-AG-----GCC---GCGGGGACGG-CTCCCCC--CGCCG-CCGGCCCGG
+C---C-GCA
+>1240228_0:00239e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1240228_0","organism_name":"Cairina moschata domestica","pub_gene_id":"SMARCA1","description":"SMARCA1, N-terminal"}
+ATGGACC-----CCGG---CCCCGGCA-------GCCCTG--GAGCTCCT--------AC
+---------------------------GGCC----GCCC--GCTCGGACGG-CGAGGTG-
+-CCC----TC---------CACATCCA--CCT-CCG-GCGCGCAGGAGCCCGGCTCCGAG
+GAG---AAAAATGA-----TCC---TCCATTTCAA-CTCAAGC--CTCCT-CCAA--AGG
+C---G-GCT
+>1240228_0:003c6d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1240228_0","organism_name":"Cairina moschata domestica","pub_gene_id":"ENSCMMG00000013492.1","description":"Helicase ATP-binding domain-containing protein"}
+ATGTTGACCCATCCCC------TCGCT---------GACGTTCCC---C-ATG-------
+-GTGGCCCGACGGTG-AAGTACG--A--GTCGC--AGCCG--CGCTTCATC---TCGG--
+-CCA----CC---------GGCGG-CA--C---GCT-G--CAC----CTC---TACCAGC
+-TG---G---A-GG-----GCC---TCAACT--GG-CT---GCG-CTTCT-CCTG----G
+GCGCAGAGC
+>1240228_0:003d9a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1240228_0","organism_name":"Cairina moschata domestica","pub_gene_id":"ENSCMMG00000007841.1","description":"DNA helicase"}
+ATGCGGG-TGGTCAAG------AAGGA------GGTGAGGGACCCCCCCCCAAAAAAAAA
+AGGGGAAA-GAGGTG-AGTT-TT--G--GCC----AACGTTGACGCCCCCG---CCTTG-
+-CTC----CC---------CGCAGCTCCCG---TCG-GGGCA----------------GT
+-TT---ACGGA-AT------CC---GAAG-----A-GT---T---TTTCG-TCAA----A
+T------AT

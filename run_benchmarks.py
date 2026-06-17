@@ -25,10 +25,10 @@ Author: https://github.com/FLaTNNBio/GA-DPAMSA
 # Dataset and Model Configuration
 # ===========================
 
-DATASET_NAME = 'orthodb_v12/inference_benchmark_ready'  # Name of the dataset to benchmark (must match generated dataset)
-DPAMSA_MODEL = 'model_3x30'
+DATASET_NAME = 'orthodb_v12/fasta_12x150_metazoa_test'  # Name of the dataset to benchmark (must match generated dataset)
+DPAMSA_MODEL = 'new_model_3x30'
 GA_DPAMSA_MODEL = 'model_3x30'
-DCNNMSA_MODEL = 'msa_model_ep18999.pth'
+DCNNMSA_MODEL = 'msa_model_ep18999_3x30.pth'
 PPO_MODEL ='final_model_PPO.pt'
 GRPO_MODEL ='final_model_GRPO.pt'
 
@@ -168,7 +168,7 @@ def main():
             executor.submit(_run_dcnnmsa_worker, dataset_path, DCNNMSA_MODEL)
         )
 
-        jobs.append(executor.submit(_run_nsga_dcnn_worker, dataset_path, DCNNMSA_MODEL))
+        #jobs.append(executor.submit(_run_nsga_dcnn_worker, dataset_path, DCNNMSA_MODEL))
 
         # DPAMSA if choice is 1 or 3
         if choice == 1 or choice == 3:

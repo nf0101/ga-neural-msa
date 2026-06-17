@@ -42,7 +42,9 @@ AGENT_WINDOW_COLUMN = 30
 AGENT_WINDOW_ROW = 3       # Number of sequences in a sub-board (block)
 BATCH_SIZE = 64             # Number of sub-boards to process at once
 MAX_GAPS_PER_POS = 5       # Maximum gaps the model can predict per position
-
+MAX_GAPS_CURRICULUM = True
+MAX_GAPS_START = 2
+MAX_GAPS_END = 5
 # Training Hyperparameters
 LR = 1e-4                  # Learning Rate
 MAX_EPOCH = 100            # Total training epochs
@@ -95,6 +97,21 @@ NUCLEOTIDE_DECODING = {
 }
 '''
 
+# ===========================
+# NF_GRPO-MSA (new pipeline)
+# ===========================
+NF_GRPO_VARIANT = 'canonical'  # 'canonical' | 'dapo'
+NF_GRPO_GROUP_SIZE = 8
+NF_GRPO_EPOCHS = 4
+NF_GRPO_CLIP_EPS = 0.2            # per canonical
+NF_GRPO_CLIP_EPS_LOW = 0.2        # per DAPO
+NF_GRPO_CLIP_EPS_HIGH = 0.28      # per DAPO
+NF_GRPO_KL_COEF = 0.01
+NF_GRPO_REF_UPDATE_FREQ = 500
+NF_GRPO_MIN_GROUP_STD = 0.01
+NF_GRPO_MAX_RESAMPLE = 3
+NF_GRPO_TOKEN_LEVEL_LOSS = True
+
 
 
 # ===========================
@@ -103,6 +120,10 @@ NUCLEOTIDE_DECODING = {
 GAP_PENALTY = -4  # Penalty for inserting a gap
 MISMATCH_PENALTY = -4  # Penalty for a mismatch
 MATCH_REWARD = 4  # Reward for a correct match
+# Affine gap penalty (standard in MSA literature)
+# Using these overrides GAP_PENALTY for scoring purposes.
+GAP_OPEN_PENALTY = -6       # penalty for opening a new gap run
+GAP_EXTEND_PENALTY = -2     # penalty for each extension of an existing gap run
 
 TIME_PENALTY = -0.2 # Penalty for time passing. To avoid stalls.
 MICROTIME_PENALTY = TIME_PENALTY / 10 # Changes the Q values by a small amount to avoid persistent actions
@@ -132,12 +153,12 @@ rng = random.Random(SEED)
 # ===========================
 AGENT_WINDOW_ROW = 3  # Number of rows in the agent's observation window
 AGENT_WINDOW_COLUMN = 30 # Number of columns in the observation window
-GA_ITERATIONS = 3  # Number of iterations for genetic evolution
+GA_ITERATIONS = 3 # Number of iterations for genetic evolution
 POPULATION_SIZE = 5  # Population size for genetic algorithm
 CLONE_RATE = 0.25  # % of the population to be an exact copy of the input sequences during Population Generation Phase
 GAP_RATE = 0.05  # % of Gap to be added to an individual during Population Generation Phase (calculated on seq. length)
 SELECTION_RATE = 0.5  # % of the population to be selected following a certain criteria
-MUTATION_RATE = 0.25  # % of the population undergo mutation
+MUTATION_RATE = 1.0  # % of the population undergo mutation
 
 
 # Ensure hyperparameter constraints
@@ -183,6 +204,8 @@ DPAMSA_INF_CSV_PATH = os.path.join(INFERENCE_CSV_PATH, "DPAMSA")
 GA_DPAMSA_INF_CSV_PATH = os.path.join(INFERENCE_CSV_PATH, "GA-DPAMSA")
 NSGA_INF_CSV_PATH = os.path.join(INFERENCE_CSV_PATH, "NSGA-II")
 NSGA_DCCN_INF_CSV_PATH = os.path.join(INFERENCE_CSV_PATH, "NSGA-II-DCNN")
+GA_NFGRPO_SSW_MSA_CSV_PATH = os.path.join(INFERENCE_CSV_PATH, "GA-NFGRPO-SSW")
+GA_NFGRPO_SSW_MSA_REPORTS_PATH = os.path.join(REPORTS_PATH, "GA-NFGRPO-SSW")
 
 GRPO_REPORTS_PATH = os.path.join(REPORTS_PATH, "GRPO")
 PPO_REPORTS_PATH = os.path.join(REPORTS_PATH, "PPO")

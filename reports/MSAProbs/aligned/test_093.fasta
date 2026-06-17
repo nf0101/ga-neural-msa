@@ -1,0 +1,72 @@
+>127929_0:0016c2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R13670","description":"SMCA1 protein"}
+-CTGA-GCAT-GA--TGGAATGGATTGAGC-----CTC-CA---AAAA---GAG------
+-AACG-CAA--AGCCAATTATGC-A-GT--GG-----A---TGCT-TATTTCAGA-GAAG
+CC---C----------TACG-----T-GTCAGTGA--A-C--CAAAAGTCCCAAAGGCTC
+-CACG----A--CC---TCCAAAACA-ACCAAATA-----T--------------TC--A
+G---GA---TTTT
+>127929_0:0016c4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R13668","description":"SMCA1 protein"}
+----C--AGG-GGCTC-----GGTA---------------A---GACT---CTG------
+-CAAA-CAA--TAGCTTTATTAG-G-CT--AT-----C---TGAAGCATTACCGAAACAT
+TC---CTG---GGCCACACA-----T-GGTCCTGG--T-T----------CCAAAATCAA
+-CTTT----G--CAT--AACTGGATG-AATGAATT-----TAAGCGCTGGGT---TCCAT
+C---TT--TACGT
+>127929_0:002dd8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R06122","description":"CHD2 protein"}
+-ATACGTGAATAT--GA--GTGGATCCATT-----CTC-AGTCTAAAAGATTGA------
+-AATT-CAATGCACTTA--TCAC-A-ACGTAC-----GAG-ATCC-TCC---TGAAG-GA
+TA--------------AGAC-----T-GTT-TTGG---------GAA---GCATTAACTG
+-GGCC----T-------TTCTAGGCG--TG----------G--ACGAAG------CCCAT
+CGGTTG----AAG
+>127929_0:002ddb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R14998","description":"SMCA2 protein"}
+GGCACAACAAAAT--CA--GAGGATCGAGCTG---CTC-TT-T-TGA----AGA------
+-AGTT-CAATGAACCTG--GATC-A-CAATAC-----TTC-ATCT-TCT---TGCTG-AG
+TA--------------CAAG-----G-GCT---G----------GAG--------GACTA
+-GGCTTAAAT-------CTCCAGGCT-GCT----------G--ACACCGTTATA-ATCTT
+TGATAG---TGAC
+>127929_0:002ddc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R02586","description":"SMCA2 protein"}
+-ATGCGTCGT-GA--C------------AC-----AAC-AC---TGGA---GAC------
+AGCAC-TGAA-CTCCAA---AGCCT-AC-AAA-----AGA-AGCA-AGCGCCAGACTCTG
+AGAGAG--------G-CTCG-----T-ATGACAGAAAAGCTTGAAAAACAGCAGAAGATA
+-GAAC----A--GG---AGAG-------------------GAAGCGCAGGCAGA-AGCA-
+C---------CAG
+>127929_0:002ddd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R02587","description":"SMCA4 protein"}
+-AAA--------T--TT--AACGTTCTTTTAA---CTA-CT-T-ATGA---GTA------
+-CATAATAAAGGACAAA--CATA-T-CCTTGC-----TA--AGAT-TCG----GTGGAAG
+TA--------------CATGATAGTA-GAT---G----------AGG--------GCCAT
+-CGAATGAAGAACC---ATCACTGCAAGCT----------G--ACTCAGGT------CTT
+GAATACTCACTAC
+>127929_0:003340 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R15022","description":"EP400 protein"}
+-ATGATCCTG-GG--T---TTGG-T---TC-----AGCAAC---AGGA---GTCTCTAAA
+GGATC-TTGT-AAACAG---GGCTC-TC-TTC-----GTGTTGCC-AGCTGCAGTTGCTG
+CT---C--------C-CCCA-----T-GTTTCTAT------------GTAGCAAATCCTC
+-CCCC----T--TCA--TACA-------------------G--TCACAGACTGA-AACT-
+C---CT---TAAG
+>128390_0:00005a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"128390_0","organism_name":"Nipponia nippon","pub_gene_id":"104015156","description":"helicase SRCAP-like"}
+-ATGAGGCGT-AA--AG--GTGGCCTAGGC-----CAC-CC---TGTC---GTT------
+GTCCC-CAGC-AGCCAG---GGCCA-CC-GGC-----GTG-TCCC-TGTGGCAGCAGCTG
+TTGGGG--------G-CACG-----G-GGGG----------TGGGAAGCTGCAGACGCTG
+-GACG----T--GC---TGCT-------------------GCGGCGCCTGAAGG-CGGG-
+G---------GCC
+>128390_0:000100 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"128390_0","organism_name":"Nipponia nippon","pub_gene_id":"104023183","description":"LOW QUALITY PROTEIN: transcriptional regulator ATRX"}
+-ATGGA-GAACAA--TA--GAGAAGAGGGCAGTAGTTC-TT-CAGAAAGAACCA------
+-AATC-CTTAGGA-TCA--TCAC-----GTTCAAAAAGGA-AACC-TAC---AATTG-TA
+-A--------------CAAA-----A-TAT---G----------TTG-GATCAGATGATG
+-AACA----A-------ATCTTA----GAT----------G--AAACTGTA------AA-
+TGAAGA---TATT
+>128390_0:000122 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"128390_0","organism_name":"Nipponia nippon","pub_gene_id":"104023666","description":"probable global transcription activator SNF2L1"}
+-ATGC--CAT-GG--C-----GGCA-GGGA-----CAC-CT---GTCT---GGG------
+-CAGG-CAG--GGGAAGGAGAGC-G-CA--TC-----C---TGCC-CCTTGCGGATGAGG
+CA---CAGGCTGGCCGCTCT-----CTGG---AGA--T-C----------ACGAAGGCGG
+-CCA-----G--TGG--GAC--GCGG-AACGAACC-----TCAGCAATGGCT----GCA-
+---------CCAG
+>128390_0:000bff {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"128390_0","organism_name":"Nipponia nippon","pub_gene_id":"104008681","description":"chromodomain-helicase-DNA-binding protein 8"}
+----G-GCGA-AT--C-----GAAACGCAT-----CAC-CT---TGGT---GTT------
+-ACAA-CAAC-CGCCG----GGC-G-GT--GG---------CGCT-CCTCCCGGC--CAA
+CG---C----------CACG-----T-GGTATTGG--G-T--AGTTTG--CC--GGGCAA
+AATCG----T--CC---TTCAAGGCA-ACCAATTG-----GCCGCTCTCGGACAAGCCAA
+A---GG---GACA
+>128390_0:002553 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"128390_0","organism_name":"Nipponia nippon","pub_gene_id":"104015985","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+-ATGGG---T-GC--C-----GG-TGGAAA-----CTC-CA---G-TA---GAT------
+-ACTG-GTGC-AGCAGT--TTGC-GAGT--GG---------TGTT-TGTCAAG----TAT
+------------TC--TTCT-----T-CAAA-GGG--T-T----------ACAAAATCAG
+-CATTT---G--TAGTAATCATCGTG-AATTCACTCTTGAG--ATTCTTACAGGATCCAT
+C---AT---TGTT

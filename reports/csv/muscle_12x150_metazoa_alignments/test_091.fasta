@@ -1,0 +1,24 @@
+>1265417_0:000bb4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1265417_0","organism_name":"Aromia moschata","pub_gene_id":"NQ318_011624","description":"hypothetical protein"}
+ATGGCATCCGACGAGGA-------AGTGGAAGA--ATCGTTTG--CCGGGGAAGAC-----GAGACCCCCG---AGGAGCCGGCTGG-TGACC---CGGTAGAAAATGATCCCGAT----TCCG-AGGATGCGGCCCCAAAAGGCGGGGAAGA----TGATGATGATT---------ATGAGCC------AGAAGAT
+>1265417_0:004c2c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1265417_0","organism_name":"Aromia moschata","pub_gene_id":"NQ318_018414","description":"hypothetical protein"}
+ATGTCCGAGTTTA------CTGACATAGGAATAGATCCAGTTA--CAGGAGAAATAGAGAAGAAAAAAGGT---AGGAAACGTGAACCTAAGA------AACCAAAGGAACCCAAA----GTTG-CTAAGG---------AACCT---AAAGCCCCTAAATCTCCGAA----AG---AACCAAA------AGTTCCA
+>1266490_0:002a89 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1266490_0","organism_name":"Pollenia angustigena","pub_gene_id":"ENSIGEG00000013239.1"}
+ATGTTGTCCACAAGAGCTGGTGGCTTAGGTATAAATTTAGCTT--CTGCCGATGTAGTTATTATTTATGAT---TCCGATTGGAATCCTCAGA------TGGATTTGCAAGCCATG----GATC-GCA------------CACAT-----CGC-ATTGGGCAAAAGAAG-CAAGTGCG------------GGTTTTC
+>1262321_0:001a0f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1262321_0","organism_name":"Phyto melanocephala","pub_gene_id":"BRAKERPHPG00005004626.1"}
+ATGAAGAATGTTATTTT-------TTCCATTTT--CAAAGCCGATCACCTGC-------ATCATACCCTGTTTAAGGAATCGCAAGA-TAAGTCTTCACTAAAACCCAATGAATAT----TATA-AACGTT---------ATGTG---GATTT----AAATGCTAACAACGATG---GGTGTTT------TAGTTTT
+>1265417_0:001fea {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1265417_0","organism_name":"Aromia moschata","pub_gene_id":"NQ318_015827","description":"hypothetical protein"}
+ATGTACCACTCTATGCC-GGAGACAGTGGAGCA--CAAGAATATCAGACTGAAGACG-AAAGAGATGGGTG---GAGAAGATGATTC-TATCATAGACGTTGTTAACGAGGATGGA----ATG-------A---------AAATT---CAACA----GAGTTTTG----GGATGT--CAGAGTT------CCTCTAC
+>1265417_0:00069f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1265417_0","organism_name":"Aromia moschata","pub_gene_id":"NQ318_014677","description":"hypothetical protein"}
+GAATTGAAGAAAGAATC-------CCTTTTGAA--GTCTGTTGAACAGGAGATGGAA-ACTGACATAACCT---CCCCTAATAATATCAAATT-TATAAGCGAAACTGAGTGGGAACAAGTTGG-TAAAGG---------AAGTG---TAACT----TCAG-TTAATA---------ATAATGT------AGATAAA
+>1265417_0:0031a1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1265417_0","organism_name":"Aromia moschata","pub_gene_id":"NQ318_002877","description":"hypothetical protein"}
+ATGAAAAAGGACAA-AC-------AGAGCACTTTTATAAGAGACATATTA-ATGCCG-GGTGAATGGGACG---TCTGTGTAACTTCCTACGA-GATGTGCATCAAGGAAAAGTCA----GTAT-TCAAG----------AAGTT---CAACT----GGCGCTACATG--GTTA---TCGACGAG------GCTCAC
+>1265417_0:005599 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1265417_0","organism_name":"Aromia moschata","pub_gene_id":"NQ318_021210","description":"hypothetical protein"}
+ATGAACAGTTTTCG-TC-------TGTTGAGCT--TGAGGAAGTTCCCTAAGTCAAG-GAAGAAACCGAAT---CCGATGGAACAGA-TGCCA---GATGATGATAGGAATAAGAT----GTTGTTTGATG---------AGGTC---CATGC----TGCTCTTCAAAGACCTG---GCCCTGA------TCTGGTC
+>1262321_0:006018 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1262321_0","organism_name":"Phyto melanocephala","pub_gene_id":"SMARCA5"}
+ATGTCTAAGGAAGAAAT-AAAGACCGAGGAGCT--GGAAGCTAATAAGGAGAATTCG-AATGAAACTAATT---CGGAAACGACATC-CTCTT---CAGGGGAGAAAGAGGTGGAA----TTTG-ACAATA---------AAGTG---CAATC----GGATCGAACCA---------AGCGCTT------TGATTTC
+>1266490_0:002905 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1266490_0","organism_name":"Pollenia angustigena","pub_gene_id":"SMARCA1"}
+ATGTCGAAAGAAGATTC-TAAAGCAGAGGAACT--AGAAACTAACGAGGAAAATTCG-AATGAAACTAACT---CGGAAACTACTTC-ATCTT---CAGGGGAGAAAGAGGTAGAG----TTTG-ATAATA---------AAATG---CAAGC----AGATCGTACTA---------AGCGTTTT------GATTTC
+>1262473_0:000055 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1262473_0","organism_name":"Hirtodrosophila cameraria","pub_gene_id":"BRAKEROIOG00000001610.1"}
+ATGTCGAAAACAGAAAT-------CGCTGCTCT--TAAAGCCATCGACCAGAACTCG-AATGAAATCACCT---CGGAGGCGGCAGC-TAGCT---CCTTGGACAAGGAGTCGCAA----TTTG-TGAACA---------AACTC---GAAGT----TGATCGCAGTA---------GACGGTTCGAGTTCCTGCTA
+>1262473_0:000685 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1262473_0","organism_name":"Hirtodrosophila cameraria","pub_gene_id":"BRAKEROIOG00000007156.1"}
+ATGTCGAAAACAGAAAC-------TGCTGCGGT--TGAAGCCACCGAGGAGAACTCG-AATGAAACCACCT---CGGAGGCGGCAAC-TAGCTCGTCGGGTGAAAAGGAGGCGGAA----TTCG-ACAACA---------AACTC---GAAGT----TGATCGCAGTA---------GACGCTTCGA---TTTCCTG

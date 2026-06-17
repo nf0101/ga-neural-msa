@@ -1,0 +1,60 @@
+>194408_0:0053fb {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"194408_0","organism_name":"Rhinatrema bivittatum","pub_gene_id":"115082604","description":"zinc finger protein OZF-like isoform X1"}
+----ATGAAGGA---------GAATTAT--------GAGAC--------------CCTG-
+AGC-TCT--CT--A--GGTCTAGCAG--ACAA--TGAGGTCATACAGAAAGAGAAGAGGG
+AGGAGAATCGAGAAGAACACCCT-ATAGTA--TTAGCACTTACAC--C----AAGA----
+------CAAT---C-AGGAA--ATG-----TC--TGTGA-GAATCTT--------GCC
+>214431_0:004cf5 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"214431_0","organism_name":"Scortum barcoo","pub_gene_id":"L3Q82_015423","description":"hypothetical protein"}
+----ATGGAGAG---------GACTGTG--------GAGGA--------------CCAG-
+AAC-CAG--CC--A--GGAACT-CTGA-TCCA--GATCGACATTTACAAAAAGATGCTG-
+ATGAGAAG------------CCT-TCAGAC--TCTTCTGAGACTG--GA-AGGAAA----
+------CCAG-----AGGAC--CTCCACCAGCCTCCTGAAGAAGGCA----GACC-TT
+>2587831_0:0051c8 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"2587831_0","organism_name":"Terrapene carolina triunguis","pub_gene_id":"115271524","description":"zinc finger protein 665-like"}
+----ATGGAAAG-----------CTTCAATAACCACTCAGATCTTAATAACCATGGGAGA
+AGC-CAC--A--CGGGTGAG-----AA-TCCC--TAT--CAATGCCTCGAG---TGCGGG
+---AAA-C------------GTT-TCAGTGGGGAGTC--AGCACT--AATTATGCATCAG
+AGAATCCACA---C-AGGAGGGAGACC------------------------------C
+>2587831_0:0056b9 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"2587831_0","organism_name":"Terrapene carolina triunguis","pub_gene_id":"112117324","description":"zinc finger protein 271-like"}
+----ATGGCGAG------TGAGAACGGG--------GAGGA--------------GAAG-
+CCC-CAG--CA--G--GATGATGGTGA-TCCA--GGAGGACGTTTGCTGTGGTTGGC---
+---CAAAG------------CCTGTGAGAG--TCAGCGCAGGGCG--GA--GGAAA----
+------CCGT---C-AGGAG--CTGCTCACACCGTGTGA-GCATCCT----CACGGGC
+>2587831_0:0056bb {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"2587831_0","organism_name":"Terrapene carolina triunguis","pub_gene_id":"113405944","description":"zinc finger protein 271-like"}
+----ATGGCGAG------TGAGAACGGG--------GAGGA--------------GAAG-
+CCC-CAG--CA--G--GATGATGGTGA-TCCA--GGAGGACGTTTGCTGTGGTTGGC---
+---CAAAG------------CCTGTGAGAG--TCAGCGCAGGGCG--GA--GGAAA----
+------CCGT---C-AGGAG--CTGCTCACACCGTGTGA-GCATCCT----CACGGGC
+>259920_0:001a0f {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"259920_0","organism_name":"Rhincodon typus","pub_gene_id":"125484472","description":"gastrula zinc finger protein XlCGF26.1-like"}
+----ATGGAAGG-----------AA-----------AAGGT--------------GCTG-
+CTCCCAA--TG--G--GGAG-----AA-ATGG--TAC--ATGTGTTCTTTG---TGTGGG
+---CGA-G------------GCT-TCCAACGATCATC--TGGACT--ATCGAAACACCAG
+CGAACTCACA---C-TGCAAAGAAACGGTGGC--AATGT-GAGAACTGTGGAATGGGA
+>259920_0:0041ff {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"259920_0","organism_name":"Rhincodon typus","pub_gene_id":"125487563","description":"zinc finger protein 135-like"}
+----ATGGATGA-----------AA-----------GTAGC--------------ACGG-
+TCCCCAG--TG--G--GGAG-----AA-ACCA--TAC--ACGTGTGCTGTG---TGCAGG
+---CGA-G------------ATT-TCAGCCGATCATC--TGGCCT--GTTAAGACACAAA
+TGCAGTTGCA---G-TGGAGAGAAGCAGTGTA--AATGT-GGAGACTGTGGGAAGGGA
+>260615_0:003cc8 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"260615_0","organism_name":"Mauremys reevesii","pub_gene_id":"120381842","description":"zinc finger protein 2 homolog"}
+GAGTGTGGAAAA---------AACTTATGTGACTACTCAGCCCTTCTTGATCATCAGAGA
+ATC-CAC--A--CAGGGGAG-----AG-GCCC--TAT--GAATGCTGTGAG---TGTGGG
+---AAA-A------------CCT-TCACTCAAAGATC--AGCCCT--TTCTGTTCATCAG
+AGAATCCACA---C-GGGGGA------------------------------------A
+>260615_0:003dc6 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"260615_0","organism_name":"Mauremys reevesii","pub_gene_id":"120381991","description":"LOW QUALITY PROTEIN: zinc finger protein 658-like"}
+GAGTGTGGAAAA---------AACTTATGTGACTACTCAGCCCTTCTTGATCATCAGAGA
+ATC-CAC--A--CCGGGGAG-----AG-GCCC--TAT--GAATGCTGTGAG---TGTGGG
+---AAA-A------------CCT-TCACTCAAAGATC--AGCCCT--TTCTGTTCATCAG
+AGAATCCACA---C-GGGGGA------------------------------------A
+>260615_0:003def {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"260615_0","organism_name":"Mauremys reevesii","pub_gene_id":"120381688","description":"zinc finger protein 470-like"}
+----ATGGAAAC-----------CACA----A---CACAAC--------------AGGAA
+ATC-CTT--AGGCGAAAGAG-----AA-AAAA--T----ACATGCACTGAG---TGTGGG
+---CAA-A------------ACT-TCATTCACAGATC--AAGCCT--TTCTGTTCATCTG
+AGAATCCACA---C-AGGGGAGAGGCCCTACA--AATGC-CCTGAGTGT------GGG
+>2607531_0:00369c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"2607531_0","organism_name":"Octopus sinensis","pub_gene_id":"115225416","description":"zinc finger protein 665-like"}
+----ATGAATCG-----------TTTA----A---CTAAAC--------------GCAAA
+AACCCTG--ATGCAGTAGAG-----AA-ACCA--TAT--CGCTGTAATATT---TGTGGT
+---AAA-T------------CAT-TCTCTCAAAGTAG--TCACTT--GACTGTACACAAA
+CGTATTCATA---C-AGGAGAGAAGCCATATC--ATTGT-GATATT---------TGT
+>28377_0:0008b7 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"28377_0","organism_name":"Anolis carolinensis","pub_gene_id":"100552976","description":"Zinc finger protein 883-like"}
+----ATGAAAAGAAAGGGAGAGAAAAGG---G----CTGAT--------------GCAG-
+AAA-CAGTTCA--G--GTTCTGTGTGACTCCCGAGAGGGTCTTTTGCTTT------C---
+---C-A-G------------TCT-TCAGGAGAAAAGC--TGGTCTCTGT--TAAAAC---
+------CCTTCTCCTTGGA-CAAAGCG--------GTGA-TGGAAAG-------GCCA

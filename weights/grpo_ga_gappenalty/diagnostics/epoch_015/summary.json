@@ -1,0 +1,231 @@
+{
+  "epoch": 15,
+  "batch_size": 8,
+  "max_gaps": 5,
+  "deterministic": {
+    "avg_reward": -64.0,
+    "min_reward": -192.0,
+    "max_reward": 164.0,
+    "avg_entropy": 0.11494423323169911,
+    "global_action_histogram": {
+      "0": 702,
+      "1": 1,
+      "2": 17,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "env_metrics": {
+      "SP": -64.0,
+      "CS": 22.65625,
+      "AL": 32.0,
+      "EM": 0.0
+    }
+  },
+  "stochastic": {
+    "avg_reward": -142.0,
+    "min_reward": -304.0,
+    "max_reward": 150.0,
+    "avg_entropy": 0.45021737413704654,
+    "global_action_histogram": {
+      "0": 640,
+      "1": 44,
+      "2": 11,
+      "3": 7,
+      "4": 12,
+      "5": 6
+    },
+    "env_metrics": {
+      "SP": -142.0,
+      "CS": 11.778846740722656,
+      "AL": 52.0,
+      "EM": 0.0
+    }
+  },
+  "per_sample": [
+    {
+      "board_idx": 0,
+      "reward_deterministic": -168.0,
+      "reward_stochastic": -224.0,
+      "action_histogram_deterministic": {
+        "0": 87,
+        "1": 0,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 84,
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "empirical_entropy_deterministic": 0.1461447460085638,
+      "empirical_entropy_stochastic": 0.32776024845423535
+    },
+    {
+      "board_idx": 1,
+      "reward_deterministic": -152.0,
+      "reward_stochastic": -234.0,
+      "action_histogram_deterministic": {
+        "0": 89,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 76,
+        "1": 10,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1
+      },
+      "empirical_entropy_deterministic": 0.06104703803959342,
+      "empirical_entropy_stochastic": 0.5714999019655818
+    },
+    {
+      "board_idx": 2,
+      "reward_deterministic": -192.0,
+      "reward_stochastic": -264.0,
+      "action_histogram_deterministic": {
+        "0": 87,
+        "1": 0,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 73,
+        "1": 8,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 2
+      },
+      "empirical_entropy_deterministic": 0.1461447460085638,
+      "empirical_entropy_stochastic": 0.7521008760343181
+    },
+    {
+      "board_idx": 3,
+      "reward_deterministic": 140.0,
+      "reward_stochastic": 132.0,
+      "action_histogram_deterministic": {
+        "0": 88,
+        "1": 0,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 88,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "empirical_entropy_deterministic": 0.10656595882801999,
+      "empirical_entropy_stochastic": 0.12196922950712989
+    },
+    {
+      "board_idx": 4,
+      "reward_deterministic": -136.0,
+      "reward_stochastic": -208.0,
+      "action_histogram_deterministic": {
+        "0": 87,
+        "1": 0,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 81,
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 1,
+        "5": 0
+      },
+      "empirical_entropy_deterministic": 0.1461447460085638,
+      "empirical_entropy_stochastic": 0.45616134120141966
+    },
+    {
+      "board_idx": 5,
+      "reward_deterministic": -64.0,
+      "reward_stochastic": -184.0,
+      "action_histogram_deterministic": {
+        "0": 87,
+        "1": 1,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 79,
+        "1": 8,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "empirical_entropy_deterministic": 0.16736188495172424,
+      "empirical_entropy_stochastic": 0.47956619612656076
+    },
+    {
+      "board_idx": 6,
+      "reward_deterministic": 164.0,
+      "reward_stochastic": 150.0,
+      "action_histogram_deterministic": {
+        "0": 90,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 88,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "empirical_entropy_deterministic": 0.0,
+      "empirical_entropy_stochastic": 0.12196922950712989
+    },
+    {
+      "board_idx": 7,
+      "reward_deterministic": -104.0,
+      "reward_stochastic": -304.0,
+      "action_histogram_deterministic": {
+        "0": 87,
+        "1": 0,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "action_histogram_stochastic": {
+        "0": 71,
+        "1": 11,
+        "2": 3,
+        "3": 1,
+        "4": 3,
+        "5": 1
+      },
+      "empirical_entropy_deterministic": 0.1461447460085638,
+      "empirical_entropy_stochastic": 0.7707119702999972
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+>88082_0:002f13 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"88082_0","organism_name":"Crotalus tigris","pub_gene_id":"120317550","description":"zinc finger protein 665-like"}
+ATGAGCC-------------------------------------------------GAAG
+G-GGAC--TCCGG--GAAAGGAG---GCCACCTGGAGGGAGAAGCGGG-GAGCAG----G
+A-AACGGG-CGGAGACCCCGAGACGG-GCCTGG----------AGGG--CAGAG--GGAC
+CTT---------CAGAAGAGGCGGAAGA-CCC-GG-GAATC---C---CCAGAGAA--TG
+CAG---A-AG---------G--GA
+>88082_0:003200 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"88082_0","organism_name":"Crotalus tigris","pub_gene_id":"120318564","description":"zinc finger protein 501-like"}
+ATGAGCC-------------------------------------------------GAGA
+G-GGAC--CCGGA--GAAAGGAG---GCCGCCCAGAGGGAGAAGCGGG-GAGCAG----G
+A-AACGGG-CGGAGACCCCGAGACGG-GCCTGG----------AGGG--CGGAG--GGTC
+CTT---------CAGAAGAGGCGGAAGA-CCC-GG-GAATC---C---CCAGAGAA--TC
+CAG---G-AG---------G--GA
+>884348_0:000f25 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128347512","description":"zinc finger protein 883-like isoform X3"}
+ATGC---CAG----------------------------------------------GTGC
+T-GGAATGACACT-GCCAATGTA-TT-CTCAGA--------CATCTCTTCTTTC-TG--G
+TGGCATGG-AAGAAGCT--------TCAATATT-AGCAGATCAGGGT---CTAG--TGAC
+CTT---------------T-GCGGAAGTGGCT---GTGTAC---T---TCAGCGAGGAGG
+AAT---G-GGCTATG----C--TG
+>884348_0:0010b5 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128347466","description":"oocyte zinc finger protein XlCOF6-like isoform X1"}
+ATGGAA--------------------------------------------------ATGC
+A-AGAC--CCGGTTGGCCCAGAA---ACCATCT--------TTGCGGG-GAGCAGTGTGG
+AATTCTGGGGAAAGAC--TGTGGAGA-AAATGCATGAAC---ATGAATCTATG---CTCA
+GTT---------CAAATAT----------CCA-GC-AATTC---CAGTACCTAGAT--GC
+CAA---G-GG----G----C--CC
+>884348_0:0018f6 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128344824","description":"zinc finger protein 420-like"}
+ATGAGCT------------------------------------------TCAGAATGAGC
+A-GAAT--CCTGATATCG-----------------------CATCAGA-GAATCC----T
+C-ACAGAG-GAGAAGCCCTATG-AAT-GCTTTG----------ACTG--CAACATGAGAT
+TTTTTACAAAATCAAAGCT-TAGGAAACACCA-A--AGAAC---T---CACAC-------
+-AG---GAGA----GAAACCATTT
+>884348_0:00192b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128342292","description":"zinc finger protein 420-like isoform X1"}
+ATGTG---------------------------------------------------GAGC
+A-GAAA--CCAGT-GCCCAGGCAGTGGCCCTGG--------CAGAAGG-TTTCT-TGTTG
+AG-CCAGG-CAGAAGCCAAGAAGCAGGAAGAGC-AGAAGATGGCGAA---AGAA--TGAC
+CCT---------------G-GC----TCTCCCTTCCAGGCC---T---TCTCCTCTTTGT
+GGT---G-G-----G----G--TG
+>884348_0:001a76 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128344816","description":"zinc finger protein 345-like isoform X1"}
+ATGTG---------------------------------------------------GAAA
+TCACTT--CCTGT-TCCTC--CCTTTCCCTTTG--------TAACCTG-GACCA-TGTGG
+GATCAATT-CAGTAGCCCGGTTTCGGGGGGATC-TGGCTCTATTGAA--CTGGG--TGTG
+CA------------------------TTTCACAGATAGGAA---G---TGGGCTCTGCTG
+GGTCCGG-A-----C----C--AA
+>884348_0:001b19 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128347451","description":"oocyte zinc finger protein XlCOF6-like"}
+ATGGAA--------------------------------------------------ATGC
+A-GGAC--TCAGGTGGCCCAGAG---TCCATCA--------AGGCTGG-GAACAGTGAGG
+AATTCTGGGAAAGGGC--TCGGCAGG-AAATCC-TGCAT---AAGGA--CACA---CTCC
+CTT---------CAGATGT-ACAGTG---CCA-GC-GCTTCAGGCAGTTCC--GCT--AC
+CAG---G---------------AG
+>884348_0:004e22 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128337582","description":"zinc finger protein 135-like"}
+ATGAACACCAAGGAGAAACCATATCAGTGCCTGGAGTGTGAAAAAAGCTTCTCTGAGAGT
+G-GAAA--ACTTACCAGG-----------------------CATCAAA-GAACCC----A
+C-ACTGGA-GAGAAACCATATC-AGT-GCCTGG----------AGTG--TGGAA------
+------------------------------------AAAGC---T---TCTCTGA-----
+-GA---GTGG----A----A--AA
+>884348_0:004e6c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128337192","description":"zinc finger protein 135-like"}
+ATGCAAGCAGGTGAGAAATTGTATAAATGTTTGAAATGTGGAAAGAGCTTCAGCACGAGT
+G-GAAA--GCTAACTTCA-----------------------CACCGTA-GAACCC----A
+C-ACAGGG-AAGAAACCATATA-CAT-GCTTGG----------AGTG--TGGAA------
+------------------------------------AGAAC---T---TCAGCAA-----
+-AA---GAGG----A----A--AT
+>884348_0:004eee {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"884348_0","organism_name":"Hemicordylus capensis","pub_gene_id":"128337549","description":"zinc finger protein 420-like"}
+ATGCAAGCAGGGGAGAAATTTTATAAATGTTTGGAGTGTGGGAAGTGCTTCAAACAGAGA
+A-GAAA--TCTTATTATA-----------------------CACCACA-GAATCC----A
+C-ACTGGG-GAGAAACCACATA-AAT-GCTTCG----------AGTG--TGGAA------
+------------------------------------AGAGC---T---TCAGCAC-----
+-AA---GTGG----G----C--AT
+>933632_0:000540 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"933632_0","organism_name":"Sphaerodactylus townsendi","pub_gene_id":"125439737","description":"zinc finger protein 420-like isoform X1"}
+ATGTACCCCA----------------------------------------------GACC
+T-GGAACTCCCCC-CCCCCCGCC-TC-CCCCGT--------GCGCTTTTGTCTC-TGTGG
+AACCAGAG-CAGAGACC-AGAGGCAGAATGTTT-TGCCCCAGAGGT------------TC
+CTG------------TTGT-TTGGGAGCTCCT-----TTTC---T---ACTGCGTA--TT
+CAT---G-GG----G----A--GG

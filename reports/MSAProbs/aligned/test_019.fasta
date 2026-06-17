@@ -1,0 +1,72 @@
+>35670_0:0011e2 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ZNF512","description":"C2H2-type domain-containing protein"}
+GTA----A--------------------AGAAG--CCTT------------AT-AA----
+--------------------A-TGTTTGC---------------AAA--G---TGG-AAC
+ATG--------------TTTTAGAACAAGCA-GGCAACTTACTTCC-CATGA--------
+--AAGCATT-CACACTGGGGAGAAGCT-ATA----CAAAT-----------GCAGA-GAG
+T---ATGGTA-ACAA-TT-TCAGAAGAGG-TAGT-AATCTT------ATTTCC
+>35670_0:001205 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ZFP37","description":"C2H2-type domain-containing protein"}
+ATG----AT--------------------GAGC--TCTG------------GAGAC----
+----------------------GGAACGC--AGAAGAACCAACCAATGCA--AATGCAAC
+TAGGAAGCCATGAG-------AAAAA--ACG-GTTAAATAA-T--T-GGAAT--------
+--CAGA-GA-AGCT----------TAT-CTT----CCATT--------GAGGCTCT-GAT
+G---AAAGAC-GTTC-TT-GCCCAAGAAG-GGA------------------AA
+>35670_0:00121a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ENSNNAG00000001887.1","description":"C2H2-type domain-containing protein"}
+AAG----AG-----------------------G--CCTG------------AAGTA----
+--------------------A-AGTTTGA---------------AATTCG--AATGGAAT
+TTGAAAGCCACAAG-------AGAAA--CCA-GTCAAAGAA-T--T-GGAAT--------
+--CAGG-AA-AGCT----------CAT-CTT----CCAGT--------GATGCTCC-GAT
+G---CAAGAC-TTTC-TT-GCCCAACAAG-AGA---AACTAAGGGAAAAATAT
+>35670_0:0017a4 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ENSNNAG00000001766.1","description":"C2H2-type domain-containing protein"}
+TCT----TG--------------------GAAT--CCTA------------GTGGA----
+--------------------C-AGCCATTTAA------------A-T--A--TGAG-CCA
+GCAGTGTGCAGTAG---CTTAAATGA--ACA-------CCA-TT-----TAA--------
+--CAA--AA-AACAAAGGA--G--AAG-AT-----GCTGT--------AAGAA-GA-CAC
+A---GTGGAC-AA-AATT-ACAA-TGGGACATTC-AATCTT---TCTCTTGGG
+>35670_0:00196f {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ZNF436","description":"C2H2-type domain-containing protein"}
+-------CT--GGCA--------------GTTC--CCAG------------GAGTA----
+--------------------G-GGCCTTCTCGGT-------------------AGG-AGC
+AC-CCACCCTGTGG---------A-A--CCA-G-CTTCCTC-TG---GAGCTC-------
+--C-GG-GTGGCCC----------CTAACCT----CCGTTCCTTCCGCCATAC-CT-TTT
+TATTTGAATC--TTA-TA-GACAAAGAGG-ATGCAAGTCA----------GTC
+>38654_0:0046b9 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"38654_0","organism_name":"Alligator sinensis","pub_gene_id":"102383179","description":"zinc finger protein 883-like isoform X1"}
+ATG----C-----------------------------TGAAGAATTACCAAGC-------
+--------------------CCT-C-ATTT--------------C-C--C--TGGG-ATA
+TCGAGGTCCCACAC---CTTCCCTAA--TCT-------GCA-GC-----ATC--------
+--CAG--GA-AGGACTGGT--G--GAG-CTCTGGGTCTGTG-------ATGAT-GAGGAC
+C---GTGAAGAAATCTCAAGATC-AGAGG---AC-----C-----TGCTGCCA
+>390379_0:005439 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"390379_0","organism_name":"Thalassophryne amazonica","pub_gene_id":"117505046","description":"gastrula zinc finger protein XlCGF57.1-like"}
+ATG----GACAA-CAGTGGTGATTGGAATGAGA--CCAG------------AG-AA----
+--------------------T-TCAGTTC---------------AGA--T---TTG-AAC
+TGT--------------TTGGAAAACAAGAATGTCTCCGTTAGTCC-CA-----------
+----GCATT-TGCA---------------------ACATT-----------GCTCA-G--
+G---ATAAAC-ATAA-TT-ACTCTGGATA-TGGA-AAACTAT--GT-AGTCGC
+>391180_0:004a9a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"391180_0","organism_name":"Enhydra lutris kenyoni","pub_gene_id":"111140166","description":"LOW QUALITY PROTEIN: zinc finger protein 724-like"}
+GATTGGCCT--GACC--------------TTTCAGCCAG------------ATGTT----
+--------TC----------T-GATCATCAGAGA------TTTAG-A--AATAAAG-AAC
+AAAGTGCTCAGTGG---------GAT--CCA----TTCAAG-AG---GGGCTT-------
+--CACT-GAGGACT----------CGACCCT----CCAGA--------ATGAC-CA-GAG
+G--------C--TT-----TTCACTGGAG-A--C-AGACT----------TGC
+>42254_0:00162c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"42254_0","organism_name":"Sorex araneus","pub_gene_id":"129401801","description":"LOW QUALITY PROTEIN: zinc finger protein 501-like"}
+ATG----T---------------------GTCA--CCTCAGGGAGCACCACGAGGA----
+--------------------GATGCTGTATGT------------G-T--A--TGAG-CT-
+-CTGTGGGAG-GGA---CTTCCG-AT--ACC-------CCA-CG-----TAC--------
+--CTG--CA-GGCTCATAG--C--AGG-AT-----CCATG--------TTGAC-CT-CAA
+G---AAGGCC-TTTAACT-GCCC-TGAGT---GC----------GCACAGAGG
+>42514_0:0007d8 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"42514_0","organism_name":"Pygocentrus nattereri","pub_gene_id":"108412570","description":"zinc finger protein OZF-like"}
+ATG----CT-----------------------A--ACAT------------TAGAA----
+--------------------A-AGATTAA---------------A-T--G--TGAG-GAC
+ATGGTGTCCAGAAG---TTTTAGTAT--TCA-GACATCCTC-TGCT-GCTGT--------
+--CAGCACA-AACA----------CAT-CTC----CCAGA--------CAAACACT-AAA
+A--------T--TTG-AA-GACGAAGAAA-GTACGCATCACGTTTCAGTGTTC
+>42514_0:00505b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"42514_0","organism_name":"Pygocentrus nattereri","pub_gene_id":"108440417","description":"gastrula zinc finger protein XlCGF26.1-like"}
+ATG----CT-----------------------G--CCAA------------GAGGAATAT
+GTCAAGCTGCTGAGTCAGTAG-AGATTAA---------------G-C--A--TAAG-AAC
+ATGGCCCCCAGAAGAAGCTGTGGTAC--TCA-GCAGACATC-TGAT-ACTCT--------
+--TCACACT-AACC----------CAT-CTC----ACAGA--------CAAACACA-ACA
+A----------------------------------------AATTCAGACAAT
+>42526_0:004bf4 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"42526_0","organism_name":"Colossoma macropomum","pub_gene_id":"118826324","description":"zinc finger protein 420-like"}
+ATG----TT-----------------------A--ACAT------------TAGAA----
+--------------------A-AGATTAA---------------A-T--G--TGAG-GAC
+ATGGTGTCCAGAAG---TTTTAGTAC--TCA-GACATCCTC-ATTTTGTGGAAAGAGTTT
+TACTTTACA-GACT----------GAT-CTC----CA-AA--------G--ACACC-AGT
+G--------C-ATTC-AT-ACAGGAGAAA-AACCGTATCAC---------TGC

@@ -1,0 +1,72 @@
+>117903_0:003275 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS12939","description":"Helicase C-terminal domain-containing protein"}
+ATGTTCGCTTGTATCTTG---A-------------TGG--------------TGAGA--A
+TGGCAAG-ACTGACTGAAGATGC-CGGC-GAA---ACATCTGAAACAGTACT---A--AG
+TC---CA--TGGTCTG-----G---C-----ACTG-AG-AA----TTAT-AATA------
+---ATTA-CCATAGCAGAGGA-CTTAGGACA-ATGGGCGT-----CCAGCTAA-------
+-------TT
+>117903_0:0038d8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS14576","description":"Helicase C-terminal domain-containing protein"}
+TTGGCCTA-------------------TGATTTGTGG----ATTCTAAAGC----AG--A
+CGCTTTG-GCCC---ATAGTTCTTTCGA-CTT-----ATAAG-----ATAGG---A--AA
+GC-TTCA--GCGTCTTGATATG--CT-----ACTA-CG-AGAGCTGAAGGCCG-------
+---GCCA-G-C--ACCGTGTA-CTTA-------TTTTTAC-----CCAGAT-GG------
+--C--TCGT
+>117903_0:00558e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS21934","description":"Helicase C-terminal domain-containing protein"}
+ATGCT--------TCTAC-----------------------TTCCGTTTTTTTGT-A--T
+TTACAATACCTTA----AGGT-C-CTGCAAATGCGACATCT--TTCTGTT----------
+-C-CTCC--TTACC-----------------ACTCGAG-TT----GGAGGTCTTGGTATC
+AATTTGA-CCTCTGCAAATCGTGTAA-------TAA-TATTTGACCCAGATT--------
+----GGAAT
+>117903_0:0057e5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS22534","description":"Helicase C-terminal domain-containing protein"}
+ATGTGCA------TCAAG---GAGAA--G-----GGGGTT-TTGCGAAA---ATTTAATT
+TTTTATA-CCTTATAATTGATGA-GGCG-CAT-C-GCATTAA-GAATGAAA-------AA
+TC---TAAGTTGTCTG-----A---A-----ATAG-TG-CG----TGAA-TTTC------
+---GTTC-TCAAAACAG---A-CTTC-------TGCTCAC-----TGGT-----------
+------ACT
+>117903_0:005fc3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS24548","description":"QLQ domain-containing protein"}
+ATGAGTAT-----TCTTG---CTCCC--------GGTACTTATCCAAAT---AAA-----
+-TC-----CATTCC-T-GGGCC--T-----CA---GCATCAAATTCAACTAT---G--TG
+CCTATCC--AGCCTCGCAATTG---C-----AT-------------GG------------
+---ACAT-CCTATGCAAGTTA-CC---------AGGGCAATCGCTCCAAA-TGTGATGAT
+AA--GAAAT
+>118141_0:001534 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118141_0","organism_name":"Megalops cyprinoides","pub_gene_id":"SMARCA1"}
+ATGTCCGA-------------------TGAA--GAGG----TCCCGTCC---A-------
+--------CCTCCC-G-GGAGCC-TGAA-CCC---GAATCGGAAGAGAAAGA---G--GA
+CC-CTCC--ATTTCTGCTGAAG---C-----CTCC-CCCCA----AGG----CA------
+---GCCA-CCAAGGCGGAGGG--------------AGAAGTCGATCCAGAGTATGAAGAG
+AAGAGGAAA
+>118141_0:003c23 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118141_0","organism_name":"Megalops cyprinoides","pub_gene_id":"ENSMCNG00005013380.1"}
+ATGGGAT---------------------T-----GGGAAA-ATCCATCC---AGGTT--A
+TTGCATT-CCTTTC-AGGGATGA-TTGA-CAT---GCATATG-ATCAAAAC-------TG
+TC---CTGCTGGTCTC-----A---CCCACAACTC-TG-CT----GAAA-GATT------
+---GGACAGACAAACTG---A-CTGC------GTGGGCAC-----CAGGA--AT------
+--CAAGTGG
+>118141_0:00506b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118141_0","organism_name":"Megalops cyprinoides","pub_gene_id":"SMARCA5"}
+ATGTCCAG-------------------TAC----TGA----AAACAACAGCGTGGAG--C
+CGGAGCG-GCGG---ATGGAGGA-TGAG-CTT-----GAAGG-----AGAGGAGGATGAA
+AC-TTCT--GAGCCCGAAGAAGGGGG-----ACAG-GA-G------GAGGCCGC------
+---GCCC-CCTAAAGCGA----CCGA-------CGAAAAG-----CCGAAT-T-------
+----TGCTG
+>118141_1:00113e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118141_1","organism_name":"Megalops cyprinoides","pub_gene_id":"118774367","description":"probable global transcription activator SNF2L1"}
+ATGTCCGA-------------------TGAA--GAGG----TCCCGTCC---A-------
+--------CCTCCC-G-GGAGCC-TGAA-CCC---GAATCGGAAGAGAAAGA---G--GA
+CC-CTCC--ATTTCTGCTGAAG---C-----CTCC-CCCCA----AGG----CA------
+---GCCA-CCAAGGCGGAGGG--------------AGAAGTCGATCCAGAGTATGAAGAG
+AAGAGGAAA
+>118141_1:0060ca {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118141_1","organism_name":"Megalops cyprinoides","pub_gene_id":"118771465","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+ATGGCGGACCCCATCATG---GACCT--G-----CTGGA-------------TGACA-CA
+CCGCTCT-TCAGCCTGGACA-GC-CTGCCGGA-AGCCTTC--ACACAGGGCT--------
+-C---C------TCTG-----A---C-----CCTG-TG-GA----GGA------------
+---GGCG-CTGAAGCT--GGC-CCTGGGCCAGGTGGACAC-----CCCGCCCAT------
+--CCCCGCC
+>118154_0:001a0b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00044040","description":"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 5"}
+ATGTCCGG-------------------CAC----TGA----AAACAACAGCGTGGAG--G
+CAGAGCC-GCGG---ATGGAGGA-TAAG-CTG-----GAAGG-----AGAGG---ATGCA
+AA-GCCC--GAGCCAGAAGAAGTACC-----TCAG-GA-A------GGGTCTTC------
+---ACCC-GCCAAGCCGT----CTGA-------TGAAACG-----CCAATT-TT------
+--CTTGCCA
+>118154_0:002f34 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00122070","description":"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 4"}
+ATGTCAAC-----TCCAGACCCTCCCATGGG--AGGGACT-CCCCGACC---GGG-----
+-CC-----CCTCCC-C-AGGCCC-CGGG-CCC---TCACCAGGAGCCATGTT---G--GG
+CC---CC--AGTCCTG-----G---C-----CCCT-CC-CC----TGG----CT------
+---CCAC-CCACAGCATGATG--------------GG-ACCCAGCCCAGGGACT------
+------CCC

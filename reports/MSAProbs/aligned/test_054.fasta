@@ -1,0 +1,60 @@
+>109678_0:000f74 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109678_0","organism_name":"Phodopus roborovskii","pub_gene_id":"127217470","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGG-----AG-CCAG--ACACGGCCAC--AGAGGCAGCCACCGTGGCAGCCTCGGA-TG
+CCAGAGCCACAATC-G-------------------------TG---GTCATAGAGGA---
+----------TGAGCAGCCCGGGCCGTCCACCTTTAAGGAGG-------------AGGGA
+GCGGCTGC-C------GCCGC-CACCGAAGCCG-CCACGGCCAC---------T
+>109678_0:004634 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109678_0","organism_name":"Phodopus roborovskii","pub_gene_id":"127237471","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGT-----CG-TCGGCGGCCGAGCCTCC-----GCCGCCC------CCGCCTCC---CG
+AGAGCGCG-CCTTCCA------------------A---GGCAGCGGCCGCGG-GCGCCGG
+--------CGGGAGCAGCA-GCAGCGGCA-------ACAAAG-------------GCGGC
+CCCGAGGG-CGTCGC-GGCGC-CGGCGGCTCCG------TCGTGT---GCAGCG
+>109905_0:00084a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109905_0","organism_name":"Chelmon rostratus","pub_gene_id":"121603853","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGT-----CCGAAAG---CGCAAACTGC-----GTGGAA-------CAGCGGG-----A
+AGAGCA-G-ACTGAAC------------------T---TGAAGAAGCCGGAG-GAGCGGA
+GGAGAAATCTGATTCTTCA-GATGCTGGA-------AAAGAGTCATCCTCAGATGCCGGG
+CCTGATGGACAA-GA-TGCAT-CCT------------------------CCTCC
+>110024_0:00061b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110024_0","organism_name":"Nebria brevicollis","pub_gene_id":"ENSNBVG00000002514.1"}
+ATGT-----CT-AAACCAGAAGAAACGGC-----A--GAGA------CTGGGG-A---AC
+CAGGCGAA-CTTTCCACAATGGTTTTTCAACAGAATGCCTCGTCGTCTGATA-CCAC---
+------------GTCGTCG-C--GTGGTA-------AAGGCG-------------AAGAC
+TTCGAAAC-GAAACTAGAAAC-AGATCGCG------------------GTA-AA
+>1100899_0:001224 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100899_0","organism_name":"Acleris literana","pub_gene_id":"SMARCA5"}
+ATGT-----CA-CAAACGGAAGAGGCCAT-----G--GAAG------TGGCTG-A---TG
+TTGGAGAA-AATTCCA------------------ATGAGTCCTCAAGTGACA-CGAC---
+------------GTCGTCA-A--GAGGTA-------AAGAAG-------------GCGAC
+TTCGAAAG-TAAAATTGAAAC-CGATCGTTCTAAGCGCTTCGATTTTCTGT-TA
+>1100908_0:001589 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100908_0","organism_name":"Anania crocealis","pub_gene_id":"BRAKERNASG00000015561.1"}
+ATGT-----CC-CAAACTGAAGAAGCTAT-----G--GATG------TGGCGG-A---CG
+TTGGAGAT-AATTCGA------------------ACGGATCATCTAGTGACA-CCAC---
+------------TTCATCA-A--GGGGCA-------AAGAAG-------------GTGAT
+TTTGAAAG-CAAAATAGAAAC-AGACCGTTCCAAGAGGTTCGAGTTTTTAC-TT
+>1100915_0:001b0d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100915_0","organism_name":"Apotomis betuletana","pub_gene_id":"SMARCA1"}
+ATGT-----CA-CAAACGGAAGAACCTAT-----G--GAAG------TAGCTG-A---CG
+TTGGAGAA-AATTCAA------------------ATGGCTCTTCAAGCGACA-CCAC---
+------------GTCTTCG-A--GAGGTA-------AAGAAG-------------GCGAC
+TTTGAAAG-TAAGATTGAAAC-TGACCGTTCAAAGCGATTCGACTTTTTGT-TG
+>1100916_0:001ddb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100916_0","organism_name":"Apotomis turbidana","pub_gene_id":"SMARCA1"}
+ATGT-----CA-CAAACGGAAGAACCTAT-----G--GAAG------TAGCTG-A---TG
+TTGGAGAA-AATTCAA------------------ATGGCTCTTCAAGCGACA-CCAC---
+------------GTCCTCG-A--GAGGTA-------AAGAAG-------------GCGAC
+TTTGAAAG-TAAGATTGAAAC-TGACCGTTCAAAGCGATTTGACTTTTTGT-TG
+>1100919_0:0012d4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100919_0","organism_name":"Archips xylosteana","pub_gene_id":"BRAKERIALG00005013843.1"}
+ATGAGGTTTAG-TAAGCGACACGGTCACGTGGTGGCGGTGC------ATGTGTCGATGTG
+TGTGTGCG-TGTGCAG------------------G---TTCAGCGTGTGCTG-GCGC--G
+--------CGTGCGTGGCG-GCGGCG-----------------------------CCGGC
+GCTGGAGG-CGG-GC-GGCGG-CGGCGGCGCGC------GCGGCT---GGC-GG
+>1100919_0:0018b0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100919_0","organism_name":"Archips xylosteana","pub_gene_id":"BRAKERIALG00005015374.1"}
+ATGT-----CA-CAAACAGAGGAAGCTAT-----G--GAAG------TGGCCG-A---AG
+CTGGAGAA-AATTCCA------------------ATGGCTCTTCAAGCGATA-CCAC---
+------------GTCATCG-A--AAGGTA-------AAGAAG-------------GCGAT
+TTCGAAAG-CAAAATTGAAAC-CGATCGTTCCAAAAGATTTGACTTTTTGT-TG
+>1100958_0:001b9e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100958_0","organism_name":"Crambus lathoniellus","pub_gene_id":"BRAKEREAHG00000019912.1"}
+ATGA-----TA-AATACATC-CTACCCCTTTAAGGCCTTGC-----ACTACCTCCAA-AA
+CGTGTGCAACCACCCG------------------A---AGCTG---GTGCTGAGCGC---
+----------GGAGCACCCCGAGGCG----------GGGCGC-------------GTGGC
+GCAGATGT-TG-----GCCGCGCAGCGTTCCTC-ACTCGACGACA---TTC-AA
+>1100958_0:0021a5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1100958_0","organism_name":"Crambus lathoniellus","pub_gene_id":"BRAKEREAHG00000020836.1"}
+ATGT-----CT-CAAATAGAGGAACCCAT-----G--GACG------TTGCAG-A---TG
+TCGGGGAT-AATTCGA------------------ATGGATCATCTAGCGATA-CCAC---
+------------TTCGTCA-C--GAGGAA-------AGGAAG-------------GTGAC
+TTTGAGAG-TAAAATTGAAAC-CGATCGCTCCAAGAGATTTGATTTTCTGC-TC

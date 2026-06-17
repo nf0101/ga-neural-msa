@@ -1,0 +1,72 @@
+>103956_0:000f69 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R00121","description":"ATRX regulator"}
+CCGG-A-CTTT-GTT-GTTTGTGATG-----AAGGGCACATACTA-------AAAA--A-
+CGAAGCATCTGCTGTTTCTAAGGCAATG--AA-TTCTA-TTCGAT-CT---AGGAGAAGA
+ATAATTC---------T-TACAGGAACACCG-CTGCA--AAAT------AAT-CTTATAG
+AATATCA--------------CTGCA-TG------------------------------G
+TT
+>103956_0:000f75 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R01882","description":"SMCA1 protein"}
+CAGGGT-CTTG-GTA------AGACT-----CTG----CAAACAA-------TAGC--G-
+TTA---TTAGGCT--ATCTGAAGCATTA------CCGA-AACATT-CCT--GGGCCACAC
+ATGGTCCT-G---G--T-TCCAAAATCAACT-TTGCA--CAAT------TGG-ATGAACG
+AATTCAA--------------ACGCT-GGGTTCCATCGT-T-----------------AC
+GT
+>103956_0:000f81 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R01893","description":"SMCA1 protein"}
+CTGA-G-CATG-ATG-GAAT-GGATA-----GAG----CCTCCAAA-ACGA-GAAC--G-
+CAA------AGCT--AATTA-TGCAGTTGATG-CTTAT-TTCAGAGAA-----GCCCTAC
+GTG-TTAGCG---A--AC-CGAAAGTCCCA----------AAG------GCT-C--CACG
+ACCTCCAAAA-C-AACCAAATATTCA-GG-----------A-----------------TT
+TC
+>103956_0:00164b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R14307","description":"SMCA5 regulator"}
+CAACAG-CA--------AAC-AGACA-----GAG----CAAACAGATTTGA-GTATCTGT
+TGA------AGCA--GACTG-AGCTGTT--TG-CTCAT-TTCATT-CA-----GC-CTGC
+TGC-TCAGAA---A--ACTCCAACTTCACCT-TTGAA--AATG------AAG-C--CTGG
+ACGTCCA----C-GAGTAAAGAAGGA-TG-----------A-----------------GA
+AA
+>103956_0:003343 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R15981","description":"SMCA2 protein"}
+CAACTGACATT-----GTAT-TGTTT-----CAG----CTCACATCTTTGT-TA------
+--T------AG-T--GTTTG-GGTTTTT--TATTTCTT-TTCAG---------GCACAAC
+AAAATCAGAG---G--AT-CGAGCTGCTCTG-TTGAA--GAAGTTCAATGAA-C--CTGG
+GTCACAA----T-A-TTTTATCTTCT-TG---------C-T-----------------GA
+GT
+>103956_0:003374 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R13243","description":"SMCA2 protein"}
+ATGCGT-CGTG-ACA------CAACA--CTGGAGA---CAGCA----C--T-GAAC--T-
+CCAA----AGCCT--ACAAA-CGAAGCA--AG-CGCCAGACTT-T-AAGGGAGGCCC---
+GTA-TGACTGAAAA--GC-TTG-AGAAACAG-CAGAA--GATA------GAA-C--AG-G
+AGAGG---AAGC-GTAGG---CAGA--AG---------C-A-----------------TC
+AG
+>103956_0:0035df {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R13191","description":"SMCA4 protein"}
+ATGAGG-CGGG-ACA------CGGCG--CTGGAGA---CGGCG----C--T-GAAC--G-
+CCAA----AGCCT--ACAAG-CGCAGCA--AG-CGGCAGTCGC-T-GCGGGAGGCGC---
+GGA-TCACCGAGAA--GC-TGG-AGAAGCAG-CAGAA--GATC------GAG-C--AG-G
+AGCGC---AAGC-GCAGG---CAGA--AG---------C-A-----------------CC
+AG
+>103956_0:0035e0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R15555","description":"SMCA4 protein"}
+GGAA-C-CACT--AAAGCGGAGGACC--G--GGGA---ATGTTGTTAAAGACTTTC--A-
+---A--CGAGCCG--GGCTC-CG--AGT--AC-TTCATTTTCC-T-GCT--GAGCAC-TC
+GTG-CCGGCG---G--GC-TGG--GCCTCAACCTGCA--G-----------T-C---T-G
+C-CG---ACACC-GTCAT---CATCTTCG-----A---CAG-----------------CG
+AC
+>103956_0:0035e2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R13193","description":"SMCA4 protein"}
+AAGT-T-CAATGTCCTGCTGACGACT--TACGAGT---ACATCATCAAAGATAAGC--A-
+CATC--CTGGCCA--AGATC-CGCTGGA--AG-TACATGATCG---------TGGAC-GA
+GGG-CCACCG---GATGA-AGA--ACCACCA-CTGCA--A-----------G-C---T-G
+-------ACGCAGGTCCT---CAACA-CG---------C-A-----------------CT
+AC
+>103956_0:003693 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R05831","description":"SMCA2 protein"}
+ATGCGT-CGTG-ACA------CAACA--CTAGAGA---CAGCA----C--T-AAAC--T-
+CCAA----AGCCT--ACAAG-AGAAGCA--AG-CGCCAGACTC-T-GAGAGAGGCCC---
+GTA-TGACAGAAAA--GC-TTG-AGAAACAG-CAGAA--GATA------GAA-C--AG-G
+AGAGG---AAGC-GTAGG---CAGA--AG---------C-A-----------------TC
+AG
+>1041015_0:001b1d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1041015_0","organism_name":"Drosophila rhopaloa","pub_gene_id":"LOC108036969","description":"R3H domain"}
+ATGT-C-CAAA-ACA-GAAACCGCCGCGGTGGAGG---CAACCG---AGGA-GAAC--T-
+CAAA--TGAGACC--ACTTC-AGATGCA--GC-CACCAGTTCA-T-CCG--GCGAAA---
+AGG-AGGCCG---A--GT-TCG--ACAACAAAATCGA--G-----------G-C---G-G
+ATCGCAGCAGGCG--------CTTCG-AT---------T-T-----------------CC
+TA
+>104178_0:0021f3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104178_0","organism_name":"Porites evermanni","pub_gene_id":"PEVE_00016140"}
+ATG--C-CTAA-TCG------AGACGAAGAGGAGT---CGACCAGCAGCGA-AAGT--T-
+CAA------------------------------CGCCAGAACAGT-CTG--GAGATG---
+AAG-TTGAAG---A--AT-CCG---CTCCAAAATCCAAAG-----------GCC---G-G
+AAGGCTGCTGCAGGTTAT---CAACC-CA---------C-TCCAAAGGGATATGAAGAGA
+AA

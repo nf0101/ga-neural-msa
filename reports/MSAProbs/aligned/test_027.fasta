@@ -1,0 +1,72 @@
+>8345_0:003394 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128659924","description":"gastrula zinc finger protein XlCGF57.1-like"}
+-----ATGAAT-----CCTG-------------CGGGAGGAAACA---AAATCACAC---
+T---------------------AATA-A----------AGAGGAA-TAAAAATGT-TATT
+T----CC--AAAAAAGAT-CTA----AA---CCAACACAGGATTCACAGA--GG------
+-------------------------------GCTAAAACCAATC-TCA-TGTGGAG--TA
+TGTGGGAAATGTTTTAAAACCAAGG-----CA-TAT
+>8355_0:0051b0 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8355_0","organism_name":"Xenopus laevis","pub_gene_id":"108719536","description":"C2H2-type domain-containing protein"}
+-----ATGGAC----ACACT-------------AAGAAAACC------TATTGCCAG---
+T---------------------GAGGAGT--------ATGGGCAG-G-AC---TT-T-AG
+T----ATG-GAGCCCTAT-CCGGAGTGT---GC-----AGGATGCTGGAA--AAGCC-CT
+CACCAG-AATAC-TAACA---------TGGGAGTAAGAAATGTC-CCT-TGTACAG--AC
+TGTGGG---------------------------AAA
+>8407_0:001ef6 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8407_0","organism_name":"Rana temporaria","pub_gene_id":"120930555","description":"zinc finger protein 665-like"}
+-----ATGAGT-----CAAA-------------GAGGAGAAAATT---TGTATCCG----
+T---------------------GCTCTG----------AGTGCCA-GAAGATATT-TACT
+T----CT--AAGTCCAAT-CTCA-ATGT---TCATCTGAGGATTCACACT--GG------
+-------------------------------AGAGAGGCCATAT-AAA-TGTTCAG--AA
+TGTGACAAATCCTTCTTAAAAAGG---------GAT
+>8407_0:003e98 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8407_0","organism_name":"Rana temporaria","pub_gene_id":"120910633","description":"zinc finger protein 84-like"}
+-----ATGGGA-----GAGG-------------AGTTGGT--------GGA--AAAT---
+G---------------------GAGATGGAGTGGAACCTCAGACTGTGCG----G-GACG
+G-TG-----CCGTCC--------------TTCCAACAGA--TAAAAGGTTTCCC------
+----TGTACTG--AGTGT---------GGGAAGAGTTTC-TGTTCTAAATTCAAACTTAA
+TTTGCATAAAAG-------------------A-TCT
+>8467_0:003599 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8467_0","organism_name":"Caretta caretta","pub_gene_id":"ENSCECG00000004659.1"}
+-----ATGCAG-----CTGG---GAAACTATCCCGGGAAGAAACTGGATGAATCCA----
+-----------------------CTCAA----------TGTAGCG-GAGGATGCAAGGAT
+G----CC--AAGGAAGC--CAC---AGT---CCAGCAGACAAGTCACAAT--GA------
+-------------------------------AGAGAAACTCTAC-AAA-TGCCTTG--AC
+TGTGGGAAAAGATTCC------------------GT
+>8475_0:004ca1 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8475_0","organism_name":"Chelydra serpentina","pub_gene_id":"G0U57_006715","description":"zinc finger protein 420"}
+-----ATGGTGAGTGACAAT-------------GAGGAGCAG------AATTCTCAG---
+AGG-------------------GAAGATT--------TTACACAA-G-------------
+---------TGGCCCTAC-ATGGAATAT---TA--TTGAAAATAATCGAA--GGGCATAT
+GTCCAG-GAATCATGAGC---------AGGGAAAAATCTGTGAC-ATTCAGCACAG--AG
+AGCAG----------------------------GAA
+>8478_0:001f43 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8478_0","organism_name":"Chrysemys picta bellii","pub_gene_id":"101943553","description":"zinc finger protein 501-like isoform X1"}
+-----ATGGCT-----CTGA-------------AAAAAGT--------GCT--CCCG---
+A---------------------GAGCTGA--------CTGCACAG-GGAG----T-GACC
+TATGTCT--GGATTC-TCTC-----TGTCTCCCATCAGG--TGACGGGAT--GG------
+----TG-------AGTGA-------GAACGAGGAGACACCCCAG--CA-GGAAGAT--GC
+TGAGCAAATAGAACC------A-------CAT-GAA
+>8478_0:00405b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8478_0","organism_name":"Chrysemys picta bellii","pub_gene_id":"101939437","description":"zinc finger protein 271-like"}
+-----ATGGTGAGTGAGAAT-------------GAGGAGGAG------AAACCCGAT---
+CAG-------------------GAAGATG--------CTGAGCAA-G-------------
+---------TAGAACCAC-ATGGAACGT---TA--TCAGGAAGATCCAAA--GGGAATGT
+TTCTGG-GAGTTGTGCACTCCCAGAAAAAGCAAAAGGCTGTGAG-ACTCAG---------
+--CAG----------------------------ATG
+>8478_0:004ab1 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8478_0","organism_name":"Chrysemys picta bellii","pub_gene_id":"122173356","description":"zinc finger protein 271-like"}
+-----ATGTGT-----GACGAAAGAATCC-ACACAGGAGAGA-------GACCCCACAAA
+T---------------------GCATAGA--------CTGTGGGA-AAAG----T-TTCA
+T----CCAGAGGTCAGAC-CTTG-ATAA---ACATCAGAGAATCCACACA--GG------
+-------------------------------AGAGAGACCCCAC-AAA-TGCATAG--AC
+TGTGGGAAAAGTTT---------------------C
+>8479_0:004c14 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8479_0","organism_name":"Chrysemys picta","pub_gene_id":"ZSWIM2"}
+-----NNNNNN-----NN---NNGAAAC--------------------------CATAAG
+T---------------------GCTTAGA--------TTGTGGAA-AAAG----T-TTCA
+T----ATGGAGGTCAGAC-CTTG-TTAA---ACATCAGGCAATCCACACA--GG------
+-------------------------------TGAGAGACACCAT-AAG-TGCGTGG--AC
+TGTGGGAAAAGTTTCATAAGACGGTCAGACCTTGTT
+>8496_0:004914 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8496_0","organism_name":"Alligator mississippiensis","pub_gene_id":"102575256","description":"zinc finger protein 708-like"}
+AATTTGTGGAG-----CTGA-------------GAGATGTAA------AGAGC-CAC---
+TGGAAAGACATACTGCATCCAAGCCAAGG--------CAGTGGGG-AGG--------GCC
+T----CA--GAGGAAAG--CAGG---AG---CTCGCTGCC-ATT--CAAA--GG------
+-------------------------------GGCAGAGCCCACC-TCT-T-CCCTG--AA
+GTCAGGAAAA-------------------CCC-TTA
+>8502_0:0023ed {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8502_0","organism_name":"Crocodylus porosus","pub_gene_id":"109315925","description":"zinc finger protein 883-like"}
+-----ATGGAA-----CAAG-------------AAGAACC--------ACTTGCCTT---
+T---------------------GATCTGCA--GGGCCCTGAGAAA-AGAG----A-GACC
+T-TG-----AGAACC-AC-C-----TGT------ACAGA--TGACAAAAT--CA------
+----TG-ACGACAAATG----------AGGAGGAGAATCCTCTAACCAAGACAGAC--CC
+TGAGAA----GGGCCT-----G-------GAC-ACA

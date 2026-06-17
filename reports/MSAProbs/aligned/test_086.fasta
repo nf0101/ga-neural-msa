@@ -1,0 +1,72 @@
+>1218682_0:001ca4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R02253","description":"SMCA5 regulator"}
+GAATGGGAT-GT------------------------CTGT--GTAACA-T---CATATGA
+AATG--CTTATCAAAGAGA---AGTCA-GTATTCAAAAAGTTCAAC-----TGGAG---A
+TA-CCTTGTTATAG-AT--------GAGGCC----CACAGGATTA---AAAATGAAAAAT
+C----AAAGTTAT-CAGAAATTGTAA--GGGAAT------------------------T-
+-C------AAG
+>1218682_0:0021c7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R12463","description":"ATRX regulator"}
+CCTGACTTC-GT--GGT----------GTG----TGATGAAGGA--CA-----CA----T
+ATTG--AAAA-----ATGA---AGCA---TCTGCTGT---CT--CTAA---G-GCAATGA
+AT-TCTA-TTAAATCTAGGA-----GAAGAA----TAATTCTGA---CAGGAACA-CCAC
+TGC-AGAATAATCTTAT----AGAAT--ATCACT------------------------G-
+-C--AT-GGTT
+>1218682_0:0021ce {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R12636","description":"SMCA1 protein"}
+CTGAGCATG-AT--GGA----------ATG----GATTGA--GC--CT-C---CA----A
+AAAG--AGA----ACGCAA---AGCCAATTATGCAGTGGATG--CTTATTTCAGAG---A
+AG-CCCT-ACGTGT-CA-GT-----GAACCA----AAAGTCCCAA---AGGCTCCACGAC
+CTC-CAAAACAACCAAATAT-TCAGG--A-------------------------------
+-------TTTT
+>1218682_0:0021cf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R12637","description":"SMCA1 protein"}
+GAATGGGAT-GT------------------------TTGT--GTTACA-T---CATATGA
+AATG--GTAATTAAAGAGA---AATCA-GTCTTCAAGAAATTTAAC-----TGGAG---G
+TA-CCTGGTAATCG-AT--------GAAGCC----CACAGAATAA---AGAATGAAAAGT
+C----TAAGCTGT-CAGAGATTGTAC--GTGAGT------------------------T-
+-C------AAG
+>1218682_0:0021d0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R13869","description":"SMCA1 protein"}
+ACTCGCTTG-CT--GGA-----------TA----TTTTGGAAGA--CT-ATTGCA----T
+GTGG--CGTG-----GTTA---TGAGT--ACTGCAGA---CT--CGAT---GGGCA--GA
+CA-CCAC-ATGAGG-AAAGAG--AGGAAGCA----ATTGACACATTTAATGCTCC-CAAC
+AGC-AGTAAATTCATT------------TTCA-T------------------------G-
+-C--T--GAGT
+>1218682_0:0024cf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R14216","description":"EP400 protein"}
+ATGATCCTG-GG--GTT-----------------GGTTCA--GC--AG-C---AG----G
+AATC--TCTG--AAGG-------ATCTTGTTAACAGGGCTCT--CT-----TTGTG---T
+TG-CCAG-CTGCAG-TT--------GCTGCTCCCCCATGTTTCTA---TGTA-GCAAATC
+CTC-CCCCTTCATACAGTCACAGACT--GAAACT------------------------C-
+-C--T--TAAG
+>1218682_0:002f9f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1218682_0","organism_name":"Chloropsis cyanopogon","pub_gene_id":"CHLCYA_R13626","description":"SMCA2 protein"}
+GG--CACAA-CA-AA--------ATCAGAG----GATCGA--GCTGCT-C---TG----T
+TGAAGAAGT----TC---AATGAACCT--GGATCACAGTACT---------TT--A---T
+CTTTTTG-CTGAGT-AC-AAGGGCTGGAGGG----CTAGGC-TTA---AATCTCC-AGGC
+TGC-CGACAC-----------TGTTATAATCTTT------------------------G-
+-ATAG--TGAC
+>1219171_0:002932 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1219171_0","organism_name":"Thecophora atra","pub_gene_id":"DNAI3"}
+ATGAGCGTT-GA--CGA-----------------AGCTGT--GC--CA-C---CA----A
+AATG--TGAG--GAAGAGGAGGTACCA--TCAGCAGAGGAAT---------GTGCG---G
+CA-CCCG-CCGAGG-AA--------GAAGCT----CAAGAAACGA---TGTCCGTTGATC
+CGC-CAAATGTACAAAGTGA-AGTGG--AAAAGT------------------------C-
+-C--AA-GGAC
+>1219171_0:0048b4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1219171_0","organism_name":"Thecophora atra","pub_gene_id":"SMARCA1"}
+ATGTCAAAA-GA-AGGAGAGAAAAACGATG----AATTGG--AAGGCA-C---AG----A
+AGAA--AAT----TC--GAATGAAACC--ACTTCCGAGGAAA---------CTACA---T
+CA-TCTG-CAGAGA-AG-GAGG--TGGAATT----CGATAA-CAA---AA--TCG-AAAC
+GGATCGTGGC-----------AA------ACGTT------------------------T-
+-T-GA--CTTT
+>1219171_0:004e48 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1219171_0","organism_name":"Thecophora atra","pub_gene_id":"BRAKERTATG00000011071.1"}
+ATGTG--------------------------------------T----------------
+---------ATTCGTGAAA---AAACC-GTTTTAAAAAAATTCAAA-----TGGCG---T
+TA-TATGATCATTG-AC--------GAGGGT----CATCGTATAA---AAAATGAGAAAT
+C----AAAACTCT-CTCAATTTTTGC--GTGAATTTACGACAGTAAATCGGTTACTGCTC
+AC--AGGTACG
+>1226616_0:00131e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1226616_0","organism_name":"Coremacera marginata","pub_gene_id":"SMARCA1"}
+ATGTCTAAG-GA-AGAAGAAAAAAACGATG----CAATGG--AAGGGA-C---GG----A
+AGAA--AAT----TC--GAATGAAACA--ACTTCGGAGGAAA---------CAACC---T
+CG-TCCG-CTGAGA-AG-GAGG--TAGAGTT----CGATAA-TAA---AA--TCG-AGAC
+TGACCGCGGC-----------AG------ACGTT------------------------T-
+-T-GA--TTTC
+>1226616_0:0015b7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1226616_0","organism_name":"Coremacera marginata","pub_gene_id":"RBM43"}
+ATGGATAAATGTTTGGA----------AAAAAAAATTTAT--GA--CAGA---CA----A
+GTTA--AGAA--GCAAGGAATG-TCCGATAGAGTGGTTGAT----------GAGTG---T
+AA-TCC----------A--------GATGCA----CATCTATCTA---TGAAAGATGTTA
+CAA-ACCTTT-GCTACGACTATGA----TACAGA------------------------T-
+-A--A--AGAA

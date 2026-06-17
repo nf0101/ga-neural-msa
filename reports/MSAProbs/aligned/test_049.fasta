@@ -1,0 +1,72 @@
+>1052528_0:003eab {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1052528_0","organism_name":"Aphelenchoides fujianensis","pub_gene_id":"M3Y99_01836000","description":"hypothetical protein"}
+----------------ATGAT---GAGTA-C-G------C---AAAC---GAAGA----C
+-G-----------ATCTTC-A-----AGCCATCGT---CGA--CGCGGACCCTCC--A-G
+A-------------GC-GGC------AG-CTGTCCCA--AG-AGGAAGAAAAACGGCG--
+--CCC-GT-AAATCCA-A---------------G-CA------GCG-A-GAGCTGGTC--
+-AA-AAAGCGG-CAATCGAGAGAGACGGC---C--G---AG
+>105255_0:00191b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"105255_0","organism_name":"Dipodomys spectabilis","pub_gene_id":"122109964","description":"probable global transcription activator SNF2L1 isoform X1"}
+----------------ATGGA--GTCGGA-C-A------C----TGC---T----GCAGT
+-G-G---------CAGC------------CACCG------T--GGCAGTCTCGGA--T-G
+CGACCGCC--ACAATC-GTG------------GTCAT--AG-AGGATGAACAACCCGG--
+--GCC-GT-CCACCTT-TAAGGAGGAGGGGTTGG-CT------GCC-G-AGGCTAC----
+------GGAAC-C---C-------ACTGC-GAC-TC---CG
+>105255_0:003e6e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"105255_0","organism_name":"Dipodomys spectabilis","pub_gene_id":"122127095","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+----------------ATGTCGTCCGCGG-C-CGAGCCTC---CGCCACCCCCGCCTCCC
+-G-----------A-GAGCGC-----GCCCGCCAA---GCC--CGCAGCCTCG----G-C
+CG-CC------AG--C-GGCGGG-----------ACCACCGGCGGCAACAAAG--GCG--
+--GCC--C---CG--A-G---------------GGCG---------------CCGCGG--
+-CC-CAGGCGG-CCGCC-------GCCGC---C--GCGGGC
+>105785_0:00006c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"105785_0","organism_name":"Cryptotermes secundus","pub_gene_id":"LOC111862639","description":"Lymphoid-specific helicase"}
+----------------ATGTC--AGTG-G----------T---ATGCAGTATGGAT-G-A
+-AGGTG-------ATGCGA-TTATAAAACTGAAGGATTATAATGGAAACCTC--C--C-A
+------C-----ATTCCA--------TA-ATAACTCGAGAG-ATGGAGGAAG----T---
+-------GGAA-GAAA-A---------------G-CTTGAGAAAAT-GACAGCTGAAG--
+-AA-GAA---G-------------AAAGA------C---GT
+>105785_0:00274d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"105785_0","organism_name":"Cryptotermes secundus","pub_gene_id":"LOC111874290","description":"P-loop containing nucleoside triphosphate hydrolase"}
+----------------ATGTC--AAAA-----C------CAGAAGACAGCATGGAT--AC
+-AGGTGACACTGGGGAAAA----------TTCGA------A--TGCTTCCTCAGCCGATA
+CACTGTC-----ATCC-----------------------AG-AGGCA---AAACTGAG--
+--GACTATGAAACAAA-A---------------G-TT------GAA-A-CAGATCGGAGT
+-AAACGGTTTG-------------ATTAC---CTTC---TA
+>106582_0:0016e3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"106582_0","organism_name":"Maylandia zebra","pub_gene_id":"101471172","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+----------------ATGTC--CGAAAG-C-G------C---AAACTGCGTGGAACAGC
+-GGG---------AAGAGC-A-----GGCTGAAGT---TGA--AGACGCC-------G-G
+A----------GGAGC-GGAGGAGAAAT-CTGACTCTTCAG-ATGCTGGAAAA--GAG--
+--TCC-TC---TT--C-A---------------G-AT------GCA-G-GTGCTGATG--
+-GA-CAAGATG-CCT----------CCTC---C--T---CC
+>106734_0:00147f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"106734_0","organism_name":"Chelonoidis abingdonii","pub_gene_id":"116824826","description":"transcription activator BRG1 isoform X1"}
+----------------ATGTC--CACT-----C------C----AGATCCTCCAAT-G--
+--GG---------AGGAAC-T-------CCTCGTC---CAG--GGCCTTCTCCTG--G-A
+CCCGGGC-----CATCACCTGGTGCAAT-GTTGGGCCCCAG-------------------
+--TCC-TGGAC-CCTC-G---------------C-CT------GGC-T-CTGCTCATAGT
+ATG-ATGGGACCCAG-C-------CCTGG-ACC-AC---CT
+>106734_0:001d98 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"106734_0","organism_name":"Chelonoidis abingdonii","pub_gene_id":"116828066","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+----------------ATGG-----CTGA-C-C------C---CATC---ATGGACCTGT
+-TCG---------ATGA------------CCC--------C--AACCTTTTCGGC--T-T
+GGACTCCCTGACGGAC-GAA------------GGCTT--TG-CCCAGGCACCACCCGA--
+--CC-----CCATCGA-AGAGGCGCTGG----GA-CT------GCCAG-GGGCACT----
+------GGACC-CCT-C-------CCAGCCAAC-GC---CG
+>106734_0:002138 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"106734_0","organism_name":"Chelonoidis abingdonii","pub_gene_id":"116829406","description":"probable global transcription activator SNF2L1"}
+----------------ATGGA--CCCCGG-C-C------C---CGCCAGCTCGGAT-GGC
+-G-----------AGGAGC-C-----ATCCACCTC---CAC--CGCCGCCTCGCG--G-G
+AGCCC------GGCGC-CGAGGAGAAAA-ATA-ATCCTCCG-TTTCAACTCAA--ACT--
+--TCC-GC---CC--A-A---------------GGCA------TCT-A-GACCTGAAA--
+-AA-GAAATTG-A-------------------C--C---CA
+>106734_0:00218e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"106734_0","organism_name":"Chelonoidis abingdonii","pub_gene_id":"116829508","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+----------------ATGTC--CGCCGGGCAG------C---AGGAGCCGCCGCT-GCC
+--GG---------ATGAGC-C-------CCT-GTC---CCC--CGCCAGCACCGC--G-C
+CCCCCGC-----ACCCACTAACAACGGTAGCGAGGCCGCGG-------------------
+-------GGGCACCACCT---------------C-CTTGTGGGGGC-G-AAGCTGATA--
+-TG-GAGG----AAG-T-------TTTT-------G---AT
+>107208_0:00094b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R15364","description":"EP400 protein"}
+----------------ATGAT-----------C------CTGGGTTTGGTTCAGCA--AC
+-AGGAATCTCTAAAGGATC-T-------TATTAA------C--AGGGCTCTCTACGTG-T
+TGCCAGC-----T-GC-----------------------AG-TTGCT---GCTCCCCCAT
+GTTTCTATGTAGCAAA-T---------------C-CT------CCC-C-CTTCATACAGT
+-CA-CAGACTG-A-----------AACTC---CTTA---AG
+>107208_0:001434 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R08086","description":"ATRX regulator"}
+CCTGACTTTGTGGTGTGTGAT--GAAGGA-C-A------C---ATAC---T----GAAAA
+AT-G---------AAGC------------ATC-----------TGCTGTCTCTAA--G-G
+CAATGAAT--TCTAT---TA------------GATCT--AG-AAGAAGAATAATTCTG--
+--ACA-GGAACACCAC-T---------------G-CA------GAA-T-AATCTTATA--
+------GAATA-T---C-------ACTGC-AT--GG---TT

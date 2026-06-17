@@ -1,0 +1,72 @@
+>1266491_0:000939 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1266491_0","organism_name":"Pollenia labialis","pub_gene_id":"BRAKERTGBG00000003879.1"}
+ATGT--TTAAG------G--------AATCCCGCGAT-AAGTCCGCCT-TAAAAC-----
+--C--CAATGAATATTATAAACGTTATGTAGATTTAAATG---------CCAATA-ATG-
+AAGG-C--T--------------------------------GCTTTAGTTTT-ACAAGAC
+TTTGTGAT------------------CTCTC-CCCCAAAGACATCGAGGATACAACTA--
+TAAA---------------T
+>1266491_0:006581 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1266491_0","organism_name":"Pollenia labialis","pub_gene_id":"BRAKERTGBG00000027866.1"}
+ATGT---C------------G-----AAAGAA-G--ATTCTAAAGCAGAGGAACT-----
+----------------------------AG-AAACTAACGAGG-----AAAATTC-GAAT
+GAAA-C--TA-AC-T---CGGAAACTACATCAT---CTTCAGGG------------GAGA
+AAG-AGGT-AGAGTTTGATAATAA--AATGC-AAGCAG-ATC------------------
+GTACTAAGCGTTTTGATTTC
+>1266491_0:006a76 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1266491_0","organism_name":"Pollenia labialis","pub_gene_id":"BRAKERTGBG00000025256.1"}
+ATGG---C-----------CG-----ATAAAA-CCTTATCTTTAGCTGTCGTTAT-----
+------------------------AATTAA-ATTCAGTCTAATTAATTATAATTT-TGC-
+TAGC-C--TA-ACCGATATGGAAACAACTTCAT---CTTCGGGG------------GAGA
+GAG-ATTT-TAAGTTTAATAATAA--AATGC-AAGCTG-ATC------------------
+GTAC---------------T
+>1271742_0:000812 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1271742_0","organism_name":"Glyphotaelius pellucidus","pub_gene_id":"SMARCA5"}
+AGTT--ACCACATTTACGCAG-----GTAATG-GCTCTTCCAGCGATG-CGTCGT-----
+-----C----CCGAGGTA-AAGGAGAAG------AAGACTTTGAGATTAAAATTG-GAA-
+CTGA-C--AG-ATCCAAGCGGTTTGA-TTTC--TTACTGCGTCA------------GACA
+GAA-ATCT-T------------------CTC-C----C-ATT------------------
+TCAT---------------G
+>127582_0:002270 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127582_0","organism_name":"Trichechus manatus latirostris","pub_gene_id":"SMARCA5","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGT--CGTC-----------------CGCGG-CC---G-AGCCTCCG-CCACCC-----
+--C-CGCCTGCCGAGAG--CGC-----GCC-TTCCAAACCCGCAGCC---TCCGC-CGC-
+C-AG-C--GGTGGG--AGTA---ACTACAGCAA---CAAAGGCG------------GAC-
+CAG-AGGG---CGTCGTGTCCCTGGCGGCTCCCTCT----GCA--------------G--
+TCAG---------------C
+>127582_0:00250a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127582_0","organism_name":"Trichechus manatus latirostris","pub_gene_id":"SMARCA1","description":"SMARCA1, N-terminal"}
+ATGG--AGCCG------G--------ACACCG-CC---GCAGTGGCAG-CCACCG-----
+--T--GGCAGCCGCTGA--TGC-----GAC-CGCCACAATCGTGGTC---CTAGA-GGA-
+CGAG-C--AGCCGG--GG-----CCGTCCACCT---CGAAGGAG------------GAGG
+GAG-CGGC---CGCCGCAGCCACCGAAGC---CACC----GCG--------------G--
+CCAC---------------G
+>127582_1:002666 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127582_1","organism_name":"Trichechus manatus latirostris","pub_gene_id":"111821250","description":"transcription termination factor 2-like"}
+ATG----C-----TAAAGAAG-----GAAAAG-GGGTGTGATCAGATG-GGGGCT-----
+-----T----CAGAAGTG-CTGGTAATGTT-CTCAAGTGTCATTGTCTCTCAATG-GAC-
+CAGC-C--TG-CTGAAAGTTGTAGCA-TTGCACCTTAAGAGGCA------------TGGA
+GTG-ACTT-A------------------CGC-C----A-CCA------------------
+TTGA---------------T
+>127929_0:0000b2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R11023","description":"SMCA4 protein"}
+AAAT--TCAAC------G-TCCTGC-TCACAACCT-ACGAGTACATCA-TCAAGGACAAG
+CACATCCTGGCCAAGATC-CGCTGGAAGTACATGATCGTGG--------ACGAGG-GGCA
+CCGG-A-----TGA--AGAA-------------CCACCACTGCA------------AACT
+GA--CTCAGG----------------TGCT--CAACACCCACT-----------------
+---A---------------C
+>127929_0:0000b3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R15208","description":"SMCA4 protein"}
+GTCA--GGAGT------G--------ACTCCC-ATGTGGGATTTGCAG-GGACCA-----
+--C--GAAGGCAGAGGAC-CGGGGGATGTTGCTGAAGACGT--------TCAACG-AGC-
+CAGG-C--T--CTG--AGTA------------TTTCATCTTCCTGCTGAGCACAAGGGCC
+GGG-GGCC------------------TGGGC-CTCAACCTGCA-----------------
+-GTC---------------A
+>127929_0:0000b5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R11021","description":"SMCA4 protein"}
+ATGC--GGCGC------G--------ACACGG-CGCTGGAGACGGCGC-TCAACG-----
+--C--CAAGGCCTACAAG-CGCAGCAAGAGGC---AGTCGT--------TACGTGAGGC-
+CCGG-ATCA--CAG--AGAA------------GCTGGAGAAGCAGCAGAAAA-TCGAGCA
+GGAGAGGA------------------AGCGC-CGGCAGAAGCA-----------------
+-CCA---------------G
+>127929_0:00040f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R05023","description":"SMCA5 regulator"}
+CAGGAGTCTTT-----TGATGATGCATCTCTGGCAAAACAGAAAGAAA-TCCAGGA--AA
+CAGATCCTACATATGA------A--GAGAAAATGCAAACAG--------ACAGAG-CAAA
+CAGA-T-----TTG--AGTA------------TCTGTTGAAGCA------------GACT
+GAG-CTCT-T----------------TGCT--CATTTCATTCA-----------------
+-GCC---------------T
+>127929_0:00098f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"127929_0","organism_name":"Leucopsar rothschildi","pub_gene_id":"LEUROT_R09018","description":"ATRX regulator"}
+CCTG--ACTT------CG------------T---GGTGTGTGATGAA---GGACA-----
+----------------------------------CATATTGAAAAATGAAGCATC-TGC-
+TGTCTC--TA-A-GGCAATGAATTCTATTAGAT---CTA-GGAG------------AAGA
+ATA-ATT---CTGACAGGAACACC--ACTGC-AGAATA-ATCTTATAGAATATCACTGCA
+TGGT---------------T

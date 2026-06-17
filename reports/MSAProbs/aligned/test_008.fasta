@@ -1,0 +1,84 @@
+>1108570_0:003cf4 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"1108570_0","organism_name":"Synanthedon myopaeformis","pub_gene_id":"BRAKERSMFG00000010457.1"}
+ATGTATAATGATA----------CCAT-AT-T--ATCATATGATAATGA-----------
+-----------------------------TGACGGGAGGA-CAGTGACAAAA--------
+------------------CGCGC-TCG--GCCG------CCATTCCGGCTTGTCC-----
+GC---CAACTCTGTCACT--GCAGCCGC-GCACC----------------G--ACCGCGG
+G--CTTCCTCCACAAC-ATGGCGGT-----------------A--CGC--------GC--
+--G
+>111903_0:003fdc {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"111903_0","organism_name":"Erebia ligea","pub_gene_id":"SMIM10"}
+ATGCT-------TCCTTTAAAATATCATGTGT--G------G--GACGA-----------
+-----------------------------G--------GT-C-GTAATAAAG---C----
+GCACATACC---ACCACACAT--------GCCA------CTGCCACGG--CCTGT-----
+------A-CAACAT---G--GCGGCGGC-GTGGG--TGAC---GCGC---G---CCA---
+A--CCTCGCGCGCTGC-GC--CGCAGCCGTAG----------A--CA-A-C-----CT--
+--C
+>1660692_0:004db6 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"1660692_0","organism_name":"Stenoptilia bipunctidactyla","pub_gene_id":"cox6c"}
+ATGTA-------C----------ACAA-GAAT--GTATCTCG--GAAGT-----------
+-----------------------------AGTCAAA-AGA-GCGTATCAAAA--------
+------------------CGCCC-ATT--ACCT------CGTTACCGCGTGGTCC-----
+GC---CATAACTGCGAATGTGCGCACGCTGCGCC----------------T--GACGCTA
+G--CTTCCTG-ACAGCAATGGCGGCG--GCTT------G---T--CGA--------GC--
+--A
+>1666818_0:00429a {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"1666818_0","organism_name":"Acentria ephemerella","pub_gene_id":"BRAKERAEPG00000011126.1"}
+ATGCT-------G----------AGGA--TGCGCG------C--ACTCC-----------
+-----------------------------C---GCCAGGTTCAATATCTGTC---CACA-
+-ACAG-A---------ATCGAGG-CCGATACTAGTTTATT-------A-ATTTCCAGGGC
+CC---CA-A--TAA---A--GCG--CGC-TAGCCCCTCGTACCGCGT---G----CTC-C
+GCTGTCACTGCGAGCG-CT--C---GC-C------------------G--------GC--
+--G
+>1870435_0:005052 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"1870435_0","organism_name":"Ypsolopha scabrella","pub_gene_id":"BRAKERYSCG00005014498.1"}
+ATGAG-------A----------GCAT-TT----GTT-----------------------
+---------------------------------TGCAGGA-CTGTAGTGAAG--------
+------------------CGCGG-TCG--GCCA------GCCTTCCGTATCGTCC-----
+GC---CATTACTGCCACT--GCGCCCGC-GCCCC----T---------GAG--ACCGAGG
+G--CTTCCTCCACAAC-ATGGCGGCG--GCGTTGGGACGCCTGCGCGC--------GCAA
+CAG
+>203781_0:000dd8 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"203781_0","organism_name":"Glaucopsyche alexis","pub_gene_id":"BRAKERGAEG00000009126.1"}
+ATGAA-------A----------GTCAAAATT--G-----CG--GTAGT-----------
+-----------------------------T--------GT--------GAAACGCCCCAT
+CTACC-GAC---AC-----GAGTGTCAATGTCA------CATGAACGG--GTTCT-----
+TC---CA-CAAGAT---G--GCGGCCGC-GTGCC--TCTC---TCGC---G---CCGCGC
+G--GTACGTCCGCCAC-GT--CGCCGT-GCTG----------G--AGCA-C-----TT--
+--C
+>320037_0:0044db {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"320037_0","organism_name":"Ochropleura plecta","pub_gene_id":"BRAKEROPLG00005011324.1"}
+ATGAC-------C----------ATCATGGTA--G------G--GAAGA-----------
+-----------------------------A--------GC--------CAGG---CAGAT
+GGACC-GTC---GCGAAGCGCCTGGC-GTGTTG------CGGGCGCGG--GGTCT-----
+GCGGGCA-CGGGGT--CT--GCGGGCAC-GGGGC----CT---GCGG-GCA---CGGGGC
+---CTGCGAGCGCGGG-GG--CAGCGC-G----------------CGCGAC-----GC--
+--G
+>572857_0:004376 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"572857_0","organism_name":"Hemithea aestivaria","pub_gene_id":"BRAKERVERG00005011251.1"}
+ATGAC-------G----------TCAG-ACTC--T---------ACTCC-----------
+-----------------------------A---CCCAGGT-CCGTAACAAAA---CGCGC
+GGTGG-TA-------TACACAGG-ACACTGCAAATGTTCTCAG-TCGA-GTCTCC-----
+TC---CA-CTCAGT---G--GCGGCCGC-TTGCA--GGGT---GAGG---G----CGC-A
+GGAGTACCTGCGGTAC-TT--C---GC-T---------------------------AT--
+--C
+>722673_0:0040c7 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"722673_0","organism_name":"Hylaea fasciaria","pub_gene_id":"BRAKERHFAG00000011196.1"}
+ATGAC-------A----------CG-G-AAGT--G---------GAACAAAAGAGTACTA
+CGTACGAAATACAAGATACAAATTAATAAT---ACTACGT-CGGCCATAAAA---CATGT
+GGTGG-TG-------TACCGCGT-GAGCTGCCGCTG---CGAG-GCGG-GCTTCC-----
+TC---CA-CTCGGT---G--GCGCTGGC-GTGC---------------------------
+--------------------------------------------------------CG--
+--C
+>934813_0:003ed4 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934813_0","organism_name":"Campaea margaritaria","pub_gene_id":"BRAKERCTGG00005010532.1"}
+ATGCC-------C----------AAAA-TTTT----------------------------
+-----------------------------T---AGAAGGT-CGGCAATAAAA---CATGT
+GGTGG-TG-------TACCGCGT-GCGGTGCCGTTG---CGAG-GCGG-GCTTCC-----
+TC---CA-CTCGGT---G--GCGCTGGC-GTGCC--GAGT---GCGG---G--TCCGC-C
+G--CTACCACCGCTAC-CT--CGTCGC-C-------------G--TGGA-C-----AA--
+--C
+>934904_0:003f23 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934904_0","organism_name":"Xanthorhoe spadicearia","pub_gene_id":"BRAKERXASG00000010716.1"}
+ATGGG-------ATCAGT----CATCAAGTAT--G------G--GATC------------
+-----------------------------A--------GT-C-AT---CAAG---CATGG
+GATCA-GTC---ACCAAGCATGGG-----GCCA------GTAGAGAAG--CGTGT-----
+------A-TACCGT---G--TC--CAG-----------TG---TCGCTGCGAGGACA---
+G--CTTCTTCCGAAGC-GT--GGCAGCAGCGT----------G--CGTG-CTTCGCGC--
+--A
+>934925_0:003b23 {"pub_og_id":"100017at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934925_0","organism_name":"Chesias legatella","pub_gene_id":"BRAKEREACG00005010469.1"}
+ATGAC-------G----------ATCA-GTGC--G---------GATCC-----------
+-----------------------------C--------GC-CGGACTAAATA---CTAGT
+GACGG-GACGATAGTAATCGCCT-ACATTCACGA----------TTAT-ATGTCC-----
+CC---CAGGCCGGT---G--GCAA-AAC-GCACC--GTGT---ACGT-------CCGC-T
+G--CCGCTGCCGCTGC-GA--CGACGC-GC------------G--CCTG-------CT--
+--C

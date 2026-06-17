@@ -1,0 +1,72 @@
+>460621_0:00005c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"460621_0","organism_name":"Euleptes europaea","pub_gene_id":"130480966","description":"zinc finger protein 665-like"}
+----------ATGTCT----------------A-CTTTGCATCAGAGAA-------TCCA
+TTCAG-AAGAAAAACAATATAAATGCTTG-----GA----------------ATGTGGAA
+-A---GCG-CT----TCCGCAGGCGAGCACACCT------CA------CTGTGCA-CCAG
+-AGAGTC-----------------------CAC--TCC--AAAGAGA--------AAC-C
+ATATAAATGCTTGGAGTGTGGA------------------AAG
+>460621_0:0002a0 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"460621_0","organism_name":"Euleptes europaea","pub_gene_id":"130491741","description":"LOW QUALITY PROTEIN: zinc finger protein ZFP2-like"}
+----------ATGCTG-------------GAGAAC-----TTCAGGAA--CGTG--GCCT
+TTGTGGAA------------------GGA-----TC-TTGTACCT-GCAAGCCTGTCCTC
+-AT-CTCT-TGGCTGG--AGGAAGTGGG-TGAGA------TG-----------CTTATCC
+AGGACTCTGT-C-AA------AATGAAGA-CCT--CCA--C-A-----G------GTT-C
+AATTTCCCA--------CTG-G------------------AAC
+>460621_0:00040b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"460621_0","organism_name":"Euleptes europaea","pub_gene_id":"130482349","description":"zinc finger protein 665-like"}
+----------ATGCAG-------------CCAA-C------TCAGGGAGGGGTG--TCCT
+TTGAG-GA------------------GGT-----GG----------------CTGTGTAT
+-TT-CACC-CA----G--GGAGAGTGGGCCCTGC------TG------T-G--CCCAGCC
+CAAAGAGCTCTGTAC------AATGAAGT-CAT--GCT--GGAGAATTTTG---GGAA-C
+GTGGCTTCCCT--GGGGG--AG------------------AAA
+>460621_0:000630 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"460621_0","organism_name":"Euleptes europaea","pub_gene_id":"130480698","description":"zinc finger protein 420-like"}
+TGCTTGGAGTGTGGAA-------------AGAG-CTTTGT-TCAGAGT--TCAG--ACCT
+TAC-----------------------------------TA---------AACATC---AA
+-CGTATCC-ACACAGG--GGAGAAACCATATAAA------TGCT-TGCA-G--TGTGGAA
+AGAGTTTTGCTA-TC------AATGGACAACTT--ACT--GTCCA---T------CAA-C
+-GTA---T---------CC-AC------------------ACG
+>46514_0:003b05 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"46514_0","organism_name":"Patiria miniata","pub_gene_id":"znf648","description":"C2H2-type domain-containing protein"}
+----------ATGGTG-------------AATA-C-------CA----------------
+----G-GA-AGAAGCGGTTTGTTTGTGAG-----GC----------------CTGTGGTA
+AA---GCC-TT----TACACAGAAAGGTACTTTA------CG------C-GTACA-TGAA
+-AAGGTG-----------------------CAC--ACT--GGTGAAA--------AAA-C
+ATTTGTTTGTGAGACCTCTGGTAAAGTATTTACAACGAAGGTT
+>481883_0:0012e3 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129329136","description":"zinc finger protein ZFP2-like"}
+----------ATGGAGA-----------GCTGG-G------TCAGGGAATGCGG--GCCG
+GAGAC-CA------------------GTT-----CC----------------CAGGGGGT
+-G---GCC-CT----G--GCAGAAGGCTTCCTCC------TG------A-G--CCAAGCA
+GAGAGTG------AG------AATCACGA-CCA--GCA--GGGGCTGTCAGAAGAGGCTG
+CTGGTTTCTAC--GAGGCAGAA------------------AAG
+>481883_0:00138b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129327109","description":"zinc finger protein 420-like"}
+----------ATGGAA--------------AAG-CAAGGC-TCAG------CTG--GCCT
+AGAAA-CA------------------GGAGA-------AG---------AACCTC---AC
+-AGCATCC-ACGCTGG--AAAGAATGAGACATTC------TGCA-A-AA-G--AACTGCC
+CCAAATATCCTG-AG------TGGGGACA-CAT--CCC--GCTCA---G------ATA-C
+AGAG---TGCT--GGCGCT-TC------------------AGG
+>481883_0:00139f {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129328681","description":"zinc finger protein 345-like"}
+----------ATGCCT----------------T-CTCTAC-CACGT-----C------CT
+TCG-T-AT------------------GGTGAAGAGAAAAG---------AGCCAC---TA
+-TGCATCCTATTCAGG--GT--------------CAGGTGTCCTTTGAA-G--AGGTGGC
+TGTGTATTTCTC-CCAGGGGGAGTGGGCC-C-T--GCTGAGCCCA---G------CC--C
+AGAG---AGCT----CTGT-AC------------------AAG
+>481883_0:0013a0 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129328456","description":"zinc finger protein 883-like"}
+----------ATGCTG-------------GAGAAT-----TTTGGGAA--CGTG--GCCT
+C-G---CT------------------GGA-----TC-CTGTGATTGGCATACCTGGCCTC
+-AT-ATCC-TGGCTGG--AGGAAGAGGA-ACAGC------TG-----------TTTGTCC
+CTGGGTGTGATG-AA------GATGAAGG-ATTGACAG--G-A-----G------GCA-C
+ATGG-GAGT--------CAGCG------------------AAT
+>481883_0:0013cd {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129328009","description":"zinc finger protein 665-like"}
+----------ATGATTCCTTCCTACCCTGCCAC-A------TCAGCGGTTTCTG--T-CT
+ATGAG-CG------------------AG------AG----------------AAGACCAT
+-TG-CTCC-AG----T--TGAAGGAGAGGCCAGC------AA------A-GG-CAAAGAA
+AAGATGG------AG------AAAGGAG----A--GCT--GAGGCAGAA------GAT-C
+GAGGAGATCCT--GG--CTGTT------------------GTG
+>481883_0:001414 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129329132","description":"zinc finger protein 345-like"}
+----------ATGCAG-------------CCAG-C------TCAGGGTCGGGTG--TCCT
+TCGAA-GA------------------GGT-----GG----------------CTGTGCAT
+-TT-CTCC-AA----G--GGGGAGTGGAGCCTGC------TG------A-G--CCCGGCC
+CAGAGAGCCCTGTAC------AAGGAAGT-CAT--GCT--GGAGAATTTTG---GGAC-C
+GTGGCCTCTCT--GGGAC--CT------------------GAG
+>481883_0:0014bc {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129327259","description":"zinc finger protein 260-like"}
+----------ATGGAG-------------GTCT-CTCTTC-TCCGT-----CGGTTG-CT
+TCG-G-CT------------------GGAGGGG-GACTTT---------GGCC-----TT
+-CGCC-CCTATGCGGG--AA------AGACATTCCCAAAGTCCTTTGAG-G--AGGTAGC
+CGTGTTCTTCAC-GGAGGAGGAATGGGCT-C-T--CCTGGATCCA---G------GC--C
+A--------------------A------------------AGA

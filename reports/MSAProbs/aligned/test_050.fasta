@@ -1,0 +1,84 @@
+>107208_0:002595 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R01869","description":"SMCA4 protein"}
+------------------------------AAATTCAA----------TGTTCTG-CTCA
+CAA-CATATGAATACATCA-TCA-A------GG--ACAAGCACA-TC-----CTGGCCAA
+GATCCGCTGGAAGTACATGAT--TGTGGAT-G---AGGGGCAT-----------------
+CGGATGAAGAACC-ACC-----------ACTGCAA----ACTGAC--GCAGGT-------
+-GCT-CAA-----CAC---CC--ACT----------------------------------
+---------------------------AC
+>107208_0:002596 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R01866","description":"SMCA4 protein"}
+------------------------------AT--GCGG--------------CGG-GACA
+CAG-CGC-TGGAGACGGCACTCA-A------TG--CCAA---------------GGCTTA
+CAAGCGCAGCAAGCGGCAGTC--ATTACGT-G---AGGCCCGGATCAC-----AGAGAAG
+CTGGAGAAGCAGC-AGA-----------AGATCGA----GCAGGA--GAGGAA-------
+-GCGCCGG-----CAGA-AGC--ACC----------------------------------
+---------------------------AG
+>107208_0:00259f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R15453","description":"SMCA4 protein"}
+------------------------------A-----------------------------
+------------------------------------------------------------
+---------------------------TTCCAG----G-GACCACGAA-----GGCAGAG
+GACC--GGGGAAT-GTT---GCTGAAGACATTCAATGAGCCGGGCTCAGAGTA-------
+-TTT-CAT-----CTTCCTGC--TGAGCACACGAGCCGGAGGGCTGGGCCTCAACCTCCA
+GT-CGGCCGACACTGTCATCATCTTTGAC
+>107208_0:0026a4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R03859","description":"SMCA4 protein"}
+------------------------------AAATTTAA----------CGTTCTT-TTAA
+CTA-CTTATGAGTACATAA-TAA-A------GG--ACAAACATA-TC-----CTTGCTAA
+GATTCGGTGGAAGTACATGAT--AGTAGAC-G---AGGGCCAT-----------------
+CGGATGAAGAACC-ATC-----------ACTGCAA----GCTGAC--TCAGGT-------
+-CTT-GAA-----TAC---TC--ACT----------------------------------
+---------------------------AC
+>107208_0:0026a5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R15703","description":"SMCA2 protein"}
+------------------------------GT--GGACAC--------TGT-ATT-TATA
+TTA---C-------------TTC-A------G---TTCACATCTTTA-----TTATATGA
+--T---------ATTTTTAAT--TTTTTTTCAG----G-CACAACAAA-----ATCAGAG
+GTTC--GAGCTGC-TCT---GTTGAAGAAGTTCAATGAACCTGGGTCACAATA-------
+-CTT-TAT-----CTTCTTGC--TGA----------------------------------
+---------------------------GT
+>107208_0:0026a6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R03858","description":"SMCA2 protein"}
+------------------------------AT--GCGT--------------CGT-GACA
+CAA-CAC-TGGAGACAGCACTGA-A------CT--CCAA---------------AGCCTA
+CAAACGAAGCAAGCGCCAGAC--TTTGAGA-G---AGGCTCGTATGAC-----AGAAAAG
+CTTGAAAAACAGC-AGA-----------AGATAGA----ACAGGA--GAGGAA-------
+-GCGTAGG-----CAGA-AGC--ACC----------------------------------
+---------------------------AG
+>107208_0:002d93 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R11122","description":"SMCA5 regulator"}
+------------------------------CC--GTGCGGCC------TGG-CTG-----
+----------------------G-G------G---GTGACATCAAGA-----TGGA-GGA
+--G---------TCTTTTGATGATGCATCTCTG----G-CGAAACAAAAAGAAATCCAGG
+AAAC--A-GATCCTACATATGAAGAGAAAATGCAAACAGACAGAGCAAACAGA-------
+-TTT-GAG-----TATC-TGT--TGA----------------------------------
+---------------------------AG
+>107208_0:002fc9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R03780","description":"SMCA1 protein"}
+------------------------------CA--GGGG--------------CTT-GGTA
+AGA-CTC-------------TGC-A------G---ACGATAGCTTTGTTAGGCTATTTGA
+AAC---------ATTACCGAA----ACATTCC---TGGGCCACACATG-----GTCCTGG
+TTCC--AAAATCA-ACT-----------TTACACA----ACTGGAT-GAACGAATTCAAG
+CGCT-GGG-----TTCC-ATCCTTAC----------------------------------
+---------------------------GT
+>107208_0:002fca {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R03781","description":"SMCA1 protein"}
+------------------------------CT--GAGCATGA------TGG-AATGGATT
+GAG---C-------------CTCCAAAAAGAG---AACGCAAAGCCA-----AT-TATGC
+--A---------GTGGATGCT--T--ATTTCAGAGAAG-CCCTACGT------GTCAGTG
+AACC--------------------------------------------------------
+-----------------------------CAAAGTCCCAAAGGCT---CCACGACCTCCA
+AAACAACC-AAACATTCAGGATT----TT
+>107208_0:00319b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R12703","description":"CHD2 protein"}
+------------------------------AT--ACGTGAATATGAGTGGATCCA-TTCT
+CAGTCTAAAAGATTGAAAT-TCA-A------TGCGCTTATCACA-AC-----CT--ACGA
+GATCCTCCTGAAGGATAAGAC--TGTT-TT-G---GGAAGCAT-----------------
+TAACT---GGGCC-TT------------CCTAG-------GTGTG--GACGAA-------
+-GCC-CAT-----CGG----T--TGA----------------------------------
+---------------------------AA
+>107208_0:0032c2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R15816","description":"CHD6 protein"}
+TGCAGGAAGAACTGCATCCTGGCTGACGAGAT--GGGG--------------TTG-GGGA
+AGA-CAA-------------TCC-A------G---TCAATCACTTTC-----CTCTCAGA
+GAT---------ATTCCTGAT--GGGCATCCA---CGGCCCCTTCCTC-----ATCATTG
+CACC--TCTCTCC-ACC-----------ATCACGA----ACTGGGA-AAGGGA-------
+------------------------------------------------------------
+----------------------------G
+>107208_0:0034a3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107208_0","organism_name":"Erythrocercus mccallii","pub_gene_id":"ERYMCC_R11635","description":"CHD6 protein"}
+------------------------------AT--GGGG--------------TTG-GGGA
+AGA-CAA-------------TCC-A------G---TCAATCACTTTC-----CTCTCAGA
+GAT---------ATTCCTGAT--GGGCATCCA---CGGCCCCTTCCTC-----ATCATTG
+CACC--TCTCTCC-ACC-----------ATCACGA----ACTGGGA-AAGGGAGTTCCGC
+ACCT-GGACGGAGATGA--ACG-CCA----------------------------------
+---------------------------TT

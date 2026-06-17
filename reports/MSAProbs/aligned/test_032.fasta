@@ -1,0 +1,72 @@
+>10013_0:003df3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10013_0","organism_name":"Thomomys bottae","pub_gene_id":"GCA_031878675.1:g15860.t1"}
+ATGTCGTCCG-CGGC-CGA-------GCCT---CCG--C----CGCCCCC------GCC-
+TCCCG------------AGA-GCGC-GCCGG---CC------GCCA-GC---GGCGG--G
+----ACCACC-GGC----GGCAACA--AAGGCG----GCC--CCGAA-GGCGC-GGCGGG
+C-----CCGGCG-GCCGCCG-------CCG--GGAGCCC-C--GCGGACGC--C------
+------G-AG-AT--GGAG
+>10013_0:0051d7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10013_0","organism_name":"Thomomys bottae","pub_gene_id":"GCA_031878675.1:g20952.t1"}
+ATGGAGTCGG-ACAC-CGCA------GCAG---CGG--C----AGCCACC---GTGGCAG
+TCTCC------------------GA-TGCGA---CC------GCCA-GT---ATCGT--G
+----GTCATA-GAGGATGAGCAACC--GGGGCC----GTCCACCTTT-AAGGA-GGAGGG
+G-TCGTCCGCCG-A-GGCCA-------CTG----AAGC--G--T------C--C------
+------G-GG-AC--CTCA
+>10020_0:001df1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10020_0","organism_name":"Dipodomys ordii","pub_gene_id":"105987021","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGAGTCGG-ACAC-TGCT------GCAG---TGG--C----AGCCACC---GTGGCAG
+TCTCG------------------GA-TGCGA---CC------GCCA-CA---ATCGT--G
+----GTCATA-GAGGATGAACAACC--CGGGCC----GTCCACCTTT-AAGGA-GGAAGG
+G-TTGGCTGCCG-A-GGCCA-------CGG----AACC--C--A------C--C------
+------G-CG-AC--TCCG
+>10020_0:0038a2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10020_0","organism_name":"Dipodomys ordii","pub_gene_id":"105995675","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+TTTCT-GCGAGAGGA-AGACGACGACGCGA---GCGCGCTCCCCGCCGC------GGCA-
+CCGCG------------AGT------GTCGG---TC------CCCC-TT----CCCG--C
+AG--CCCTCC-GCC----CTCCTCT--AGGCCA----G-C--CCGCC-------------
+-------CTCTC-T-GACCTCGGTGACCCT--GCTGGCCCC--GCCC---A--C------
+------C-CT-CT--CGAC
+>10020_0:004acb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10020_0","organism_name":"Dipodomys ordii","pub_gene_id":"106002077","description":"chromodomain-helicase-DNA-binding protein 2-like"}
+ATGGATTCTA-ACTA-GGAA------TTAC---AAA-GCT-CTTGCCAA------AGGA-
+ACTA-------------------GA-GGCAGC-ACC------TCTG-GT---TTCCT--T
+----AACATC-GTGATGGAA-TTG----AAAAA----GTG--CTGCA-ACCAC-TGCTAT
+C-----TGATTA-A-GGCCC-------CAGAAGAGAATG-A--AAG---GG--A------
+------G-AA-CG--GGCA
+>100268_0:000ecf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100268_0","organism_name":"Paragonimus heterotremus","pub_gene_id":"PHET_03762","description":"Chromatin-remodeling complex ATPase chain Iswi"}
+ATGGCGGATG-GAGA-AGA-------TCAA---ACG--A----TCACTCA------GCT-
+TCAA--------------CA-GTTG-GACAG---CC------TCATAGCTAAAGCTG--A
+AGTTTTCAGC-AAA----ATCAAAT--CAAGTG----GAT--CTGCT-GACGC-CAAAAT
+T-----CTAACA-A-GTCCG-------CTC--AAAATCA-C--AC-----C--C------
+------G-AA-CT--GTTG
+>100268_0:001462 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100268_0","organism_name":"Paragonimus heterotremus","pub_gene_id":"PHET_05181","description":"hypothetical protein"}
+ATGAA-TCGCGCGTA-TGAGAGTAATGAGT---T---TCATAAAGCCTCT----TGGGAG
+CTGGA------------ATT------AATGG---CC------AAAG-TG----CCAAATA
+AG--CTCTTC-GAT----ATGAACGTTGTGTTG----G-T--TTTCA-------------
+-------CTCAAAT-GACTAAGATG--CTT--GATATCT-T--GG-----A--A------
+------G-AT-CT--CGAT
+>100268_0:0024fc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100268_0","organism_name":"Paragonimus heterotremus","pub_gene_id":"PHET_10029","description":"DNA repair and recombination protein RAD54B"}
+ATGGTGTCCA-AAAC-TGAA------TCTA---TCG-TTT-TTTGCCATC---CAAGTT-
+TCTT-----------------------GCAAATTCA------GCTG-GG---AGCTA--T
+----TTTATT-GCGATGG-------------------GTG--CGGCA-AGAATTTGGTAT
+TGATGATGAACG-A-AGCCT-------CGA--GGAAACGAATTGTG---GTCAA------
+------C-AA-CA--GTGC
+>100269_0:001216 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100269_0","organism_name":"Paragonimus kellicotti","pub_gene_id":"AHF37_04971","description":"hypothetical protein"}
+ATGATGATGT-C-AC-TGAA------GGTG---CCG-TT----CGTAATC---GTAA-TA
+C--------------TGATCTTGGC-TCCAG---AC------ACCA-GT---GACAA---
+-----TCCGA-GGA----CTCTG------GAAG----GCA--CAGTTTTGCGT-GACTA-
+------TCAGCG-A-ACTGG-------A---------TA-T--CGCTGGAT--AGTGACT
+TTATATG-AA-AA--CGGA
+>100269_0:001e6a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100269_0","organism_name":"Paragonimus kellicotti","pub_gene_id":"AHF37_08707","description":"hypothetical protein"}
+ATGGGGTTG--TCAC-CAAG------TGAC---CTG-GTT-TTGGCCCT------TGTA-
+ACCT-------------------CCGGACTT---TC------TCTG-AT----TCTA--A
+----ATCCTAGGCGCTTGAACTTG----T--CC----GAG--CTTCT-TGTTA-TGCAAT
+C-----CGATTT-A-GTCACAGCT---CGTTCGAGTGCGTC--ACA---GC--C------
+------T-AT-C----GCT
+>100269_0:003175 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100269_0","organism_name":"Paragonimus kellicotti","pub_gene_id":"AHF37_10448","description":"hypothetical protein"}
+ATGCTGTCTA-C-CCGAGCT------GGTG---G-G-TT----GGGCATCAACTTAGCTA
+CCGCGGATGTGGTGATCATCTTCGA-TTCAG---ACTGGAACCCCC-AG---GTCGA---
+-----TCTGC-AGG----CTATG------GACC----GCG--C-----------------
+------CCACCG-T-ATCGG-------C---------CA-A--ACCAAGAC--AGTGCGT
+GTG-------------TTT
+>1002788_0:001cbd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1002788_0","organism_name":"Indicator indicator","pub_gene_id":"128972701","description":"probable global transcription activator SNF2L1"}
+ATGGACACCGGCAGC-AGT-------CCTGGTGGCG--C----CGCTCGG------GTG-
+GACGG------------TGA-G-GT-GCCTT---CC------ACCT-CT---GCCG----
+------CAGC-GGC----CTCTGCT--CAGGAGTCTGGCG--CCGAG-GAGAA-AAATGA
+T-----CCCCCG-T-TTCAA-------CTC--AAACTTC-T--T------C--C------
+------AAAGGCAGCTAGA

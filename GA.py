@@ -180,8 +180,11 @@ class GA:
             max_length = max(map(len, chromosome))  # Recompute length after cleaning
 
             # Compute fitness scores based on the current mode.
-            sp_score = utils.get_sum_of_pairs(chromosome, 0, len(chromosome), 0, max_length) \
+            # sp_score = utils.get_sum_of_pairs(chromosome, 0, len(chromosome), 0, max_length) \
+            #     if self.mode in {'sp', 'mo'} else None #SOSTITUITO PER I NUOVI GRPO/SSW
+            sp_raw = utils.get_sum_of_pairs(chromosome, 0, len(chromosome), 0, max_length) \
                 if self.mode in {'sp', 'mo'} else None
+            sp_score = sp_raw / max(1, max_length) if sp_raw is not None else None
             cs_score = utils.get_column_score(chromosome, 0, len(chromosome), 0, max_length) \
                 if self.mode in {'cs', 'mo'} else None
 
@@ -247,6 +250,7 @@ class GA:
         --------
             None
         """
+        #return #debug
         top_n = int(self.population_size * config.SELECTION_RATE)
 
         if self.mode in {'sp', 'cs'}:

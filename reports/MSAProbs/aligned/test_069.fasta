@@ -1,0 +1,72 @@
+>113115_0:0029f4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R08777","description":"CHD8 protein"}
+ATGGG--G----CTG---GGGAAGACCA----TCCA-----GTCCATCG-----------
+----CCTTCC---T----G----CAGGA--G----------------GTGGCCAAC----
+CTGTCT----ATCC-GGGGGC-C-CTTCCT-G------GTCATCGCC---CCCCTCTCCA
+CCAT--CA-----CCAACTGGGAGCG--------GGAGTTC-------AGCACC----TG
+-GAC------------TGAAAT--GAACTC-CATT
+>113115_0:002ac6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R04979","description":"SMCA4 protein"}
+ATGAG--G----CGG---GACA----CG-------G-----CGCTGGAG-----------
+----ACAGCC--CT----C----AATGC--C----------------AAGGCCTAT----
+AAGCGC----AGCA-AGCGGC-A-GTCCCT-G------CGCGAGGCC---CGCATCACCG
+AGAA--GCTGGA-GAAGCAG----CA--------GAAGATCGAGCAGGAGCGCA----AG
+-CGC-C---GGC----AGA-------AGCA-CCAG
+>113115_0:002aca {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R04983","description":"SMCA4 protein"}
+AAGTT--C----------------AACG-------T-----G-CTGCTC-----------
+----ACCACA---T----------ACGA---GTACATCATCAAGGACAAGCACATC----
+CTGGCCAAG-ATCC-GCTGGA-A-GTACAT-GATAGTGGACGAGGGC---CACCGCATGA
+AGAA--CC-----ACCACTGC--------------AAGCTC---------ACCC----AG
+-GTC------------CTCAA---CACCCA-CTAC
+>113115_0:0030e9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R15962","description":"SMCA2 protein"}
+--GGC--A------C---A-----ACAA----AATC-----AGAGGATC-----------
+-GA-GCTGCT--CT----A----TTGAA--GAA---------------------------
+----------ATTT-A----A-T-GAACCTGG---CT-CACAATACTTTATCTTTTTACT
+GAGCACAA--GGGCTGG-AG----GACTGGGCTTAAATCTCCA-----GGCTGC----TG
+--ACAC---TGTTATCATCTT---TGACAG-TGAC
+>113330_0:000c48 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113330_0","organism_name":"Mellicta athalia","pub_gene_id":"MYH3"}
+ATGTC--A------A---A-----AA-T----GATTATTAAAACTTATC-----------
+-GATACTTA---CT-T-TT----TTCAA--AAT---------------------------
+-------GT-TATA-A----T-T-GTTTAT-T---AC-TACAAAATC---CCCTTTCTCA
+-AAA--AG--TT-TTCACAA----AA--------AAATTTCAT-----AACACC----AA
+TTACATAAATGCAAAAATGTA-TAT--GGA-GAAT
+>113330_0:0026ca {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113330_0","organism_name":"Mellicta athalia","pub_gene_id":"ENSMAHG00005001890.1"}
+ATGAC--C------A---A-----GA-T----GATT-----GACTTATTAGAAGAATATA
+TGTGGCATC---GT-A-AA----CACAA--ATA---------------------------
+-------CA-TGCG-G----TTA-GATGGT-T---CG-AGCAAAATC---TCA--GCTCG
+-ACG--AG--AT-ATGGTTG----CA--------GACTTTCAG-----GCCCGT----GC
+TGACATCTTCGTATTC-------CT--GCT-GTCG
+>113334_0:000927 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113334_0","organism_name":"Melitaea cinxia","pub_gene_id":"123670191","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATGTC--A------C---A-----ACCA----GACG-----AACCGATG-----------
+-GATGCTGCA--GA---TG----TGGGT--GAT---------------------------
+-------AA-TTCT-A----A-T-GCTTCT-T---CG-AGCGACACG---CCGTCTTCCA
+GAGG--GA--AGGAAGG-TG----ATTTCGAAAGTAAAATCGA-----AACTGA----TC
+GTGCAA---AGAGATTTGATT---T--TTT-GTTG
+>113540_0:000f1f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113540_0","organism_name":"Scleropages formosus","pub_gene_id":"SMARCA5","description":"SNF2-like, N-terminal domain superfamily"}
+--AAC--G------G---A-----TCCT----TTCC-----GGCATGTG-----------
+-GACTCAGTT--CAAAAAA----TCTGA--AAG---------------------------
+-------AA-TACC-A----A-A-GGGAGA-A---AA-CTCATCGAC---CCCTAAACCA
+GTTG--AA--AAAAAGG-AG----CT-----CTTCCCACTCCC----GGGCTATGAGGAG
+--AAGA---TGGTACCTCCTC--CT--GTC-TCCT
+>113540_0:003ba5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113540_0","organism_name":"Scleropages formosus","pub_gene_id":"SMARCA1","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGCACCG----------------TTCAACACTGGT-----GAACACAC-----------
+----ACATTCTTCA----GCACCACAGCTGT---------CAAAACCGGCAGCCAC----
+--GTGATCG-AGAC-A----C-ATGTTTC------GTT-TACTCGCC---CCCTAAGCCT
+GCTG--CA---------AAGA--------------TAGAAG---AAGTGGATCC----TG
+-AGT-A---TGA----AGAA------------AAA
+>113540_0:0041b7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113540_0","organism_name":"Scleropages formosus","pub_gene_id":"SMARCA5","description":"Helicase superfamily 1/2, ATP-binding domain"}
+ATGAT--G----------------TCCG-------G-----GACCGAAG-----------
+----GCTGCC---T----G----GAGGA--GGAACAGCAGCAGCGGCGCGCAGAACAGCG
+CGAGCCCGGCGCCC-GCGAGG-A-AGATGA-GGTGGAAGACGATGAC---GACGACGAGG
+AGGG----------------G--------------GAGGAG---------GAGG----AG
+-GAG------------GAGGA---CGACGA-CGAC
+>113540_1:000fee {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113540_1","organism_name":"Scleropages formosus","pub_gene_id":"108936633","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTC--GGAGGCGGAGAGGAG----CG-------G-----CG-----------------
+-----CAGCG--C-----C----GGAGC--A----------------GGAGCCC------
+GAGCGC----CGGATGGAGGA-T-GAG-CT-C------GGAGAGGAT---GACATGTCTG
+--AT--CCTGAA-GATGGAG----GG--------GAGGAGGGAGCATCGACCCC----TA
+-AAC-C---AGT----TGAAAA--AAAGGA-GCTC
+>113540_1:003a46 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113540_1","organism_name":"Scleropages formosus","pub_gene_id":"108920060","description":"probable global transcription activator SNF2L1"}
+ATGTC--G----------------GACGAAGA--GG-----GACCGTCC-----------
+----ACGTCC---A----G----GGAGC--G---------CGAGGACGAGGAGCAC----
+--GAGAAAG-ATCC-G----C-C-GTTCCT-G---CTG-AAGTCGCC---CCCTAAGCCT
+GCTG--CA---------AAGA--------------TAGAAG---AAGTGGATCC----TG
+-AGT-A---TGA----AGAAAAAAGGAAAGCTGAT

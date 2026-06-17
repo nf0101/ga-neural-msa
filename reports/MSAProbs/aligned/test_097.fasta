@@ -1,0 +1,60 @@
+>13151_0:005127 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13151_0","organism_name":"Micromys minutus","pub_gene_id":"GCA_963924665.1:g2959.t1"}
+ATGGA-G----CCGGACACGGCCACAGAGG--CAG---------------------C---
+CA--CCG-TGGCAGTCTCGGA-TGCCAGAG-CCACAATC-----GT--GG--T--CC-TA
+GAGGATGAACTG-----CC--CGG---GCCGT-CCACCTT-TAAAGAGGAGGGAGC----
+-GG------CTGCTGCCGCCACTGAAGCCACCACGGCCA---CT
+>131577_0:0028c7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"131577_0","organism_name":"Agelastica alni","pub_gene_id":"ENSMYVG00000007128.1"}
+ATGAA-TGAA-ATTAAAGAGGA-AATGAAA--ATGAAACGGTT------AGAGGAAAAGA
+AA--ATT-------GCTGAAGAAGAACACATTAGA---AAGCGAAAGGAG--AAAGCTTT
+AAAAGGAATGAA---------GTATTTACTTAGTG----T------CAGCACAAAA--TA
+CTCTGATTT---------------------------CTT-TAGA
+>131577_0:003263 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"131577_0","organism_name":"Agelastica alni","pub_gene_id":"SMARCA5"}
+ATGGG-TCAAACCAGAAT-----AATGGAA--CTGG--G--A------------CA----
+AA--ATG-A-ATCTTCTTCTG-ATACTACT-TCAA---A------AGGGG--AAGAATTT
+GAAGTCAAAGTG---------GCT---TCTGA-TA----G------AGGAAAAAGA--TT
+CGATTTTTTATTAAAACA-AACTGAA-ATTTTTT-CCCA-CTTT
+>13164_0:00230a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13164_0","organism_name":"Myzus persicae","pub_gene_id":"SMARCA5","description":"Gemin2/Brr1"}
+ATGGA-CAGT-CCTGACATGGAAATTGATG--ATG------------------ATAA---
+CT--ACG-A-GCCGTCTAAAA-ACACAAAA-TCAC---C------T--GG-----CA-AA
+AAAGAAAATTTA---------A-----------ATAACTC-AAAAACGGAGAATAC----
+-TAATAATTCTGGATCCGAAAATGAAGCATCTCCATCCAAAGAA
+>13164_0:002844 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13164_0","organism_name":"Myzus persicae","pub_gene_id":"LRRD1","description":"FAR1 DNA binding domain"}
+ATGGA-TGAA-AC----AAGTGGAATGG-ATTCTT---CTGAT-GAAATA---GATATTC
+TA--ATGGA-GGAATCA----------CCT-ACA--------------GACACAGAA---
+--GACTCTATACAAAAAAACAATA---AC--T-C-----T-T-CGTTACACAATAT----
+GGA----TAATGAAGAAA-GGGAGAA-AAGATACAAC----AAT
+>13164_0:0028eb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13164_0","organism_name":"Myzus persicae","pub_gene_id":"LOC111037515","description":"Glycoside hydrolase family 1"}
+ATGAA-CCAA-GA----AAGAAAAATGAGT--GAA---CAATTGAAATTA---AATGGTC
+AAGACAG-T-GGTGACA----------TTG-GTA--------------TGA-TCAAAGTT
+AAAGAAGAAGA-------TG-AGT---TACGT-GAAACAAAATATGATGTAAGTG-----
+-------TACATGA------ACATTT-TAATAACGCCGA-TGAA
+>13191_0:000b8e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13191_0","organism_name":"Pectinophora gossypiella","pub_gene_id":"LOC126366500"}
+ATGTC-ACAA-ACAGAAGAAGC-CATGGAT--GTGG--CAGAT---GTTGGAGATAATTC
+AA--ATG-G-ATCGTCCAGCG-ATACGTCT-TCTA---AGGGTAAAGAAG--GCGACTTT
+GAAAGCAAAATT---------GAA---ACAGA-CC----G------CTCAAAGAGA--TT
+CGAATTTTTATTGA----------------------------AG
+>13204_0:00070e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13204_0","organism_name":"Phlebotomus perniciosus","pub_gene_id":"SWI5"}
+AAA---CAAC-AA--GAGTGGCCAAAGGGGATCTT---CT-AC-AAACTG---GATAGTC
+GT--GGA-T-TTTTACA----------AAA-ACA--------------GAAACTGGAATT
+TATGCTAATCCA-GCTGCGCAAGG---TC--A-C-----G---AATCACCCGTACT----
+TGT----TCCAGGAG-----GCAGAA-GAAGGCCCACCA--TAT
+>13204_0:00084d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13204_0","organism_name":"Phlebotomus perniciosus","pub_gene_id":"SMARCA5"}
+ATGAG-CAAC-AC----GGGCCCCAAGAGTCCCTT---GA-AG-GTGAAG---GCGGGTC
+GC--CCG-A-AGAAGCC----------CAA-GCA--------------GG--CCGAACCT
+GAACCACCACCCAC---CGATATA---TCCGA-CC----A-T-CGCCACCGGAAGA----
+CGG----AGCAGGAG-----GAGGAT-GAGGAGCTCCTG--GCC
+>132113_0:0009ca {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"132113_0","organism_name":"Bombus impatiens","pub_gene_id":"100749786","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATGTC-GAAA-CCAGATGAAAA-TGCAGAC--ACAG--GGGAC---ACAGGAGACAATTC
+GA--ATG-G-ATCTTCGGCCG-AGACCACA-TCGT------CTCGAGGTG--GTGACTTC
+GAAACAAAACTT---------GAA---ACCGA-TC----G------TAGTAAACGA--TT
+CGATTATTTACTAAAGC-------------------------AA
+>132113_0:000f6b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"132113_0","organism_name":"Bombus impatiens","pub_gene_id":"100743664","description":"lymphoid-specific helicase-like isoform X1"}
+ATGGAAAGTA-ATAATTGTGGC-ACAAAAA--T----TCTTAT--TTCTA---GCAATAC
+GA--GTT-T-AGTTACAGGCAA--TTCT--------------------AG--AAGCA-TT
+GTAGACAATGTC---------AAA---TTTAA-CA----A-TGAACCACTGGAAGAATCT
+AAAATAAATCAAAA-----------G-AAAAGAAAACGA--CAG
+>1323400_0:000cc8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323400_0","organism_name":"Molorchus minor","pub_gene_id":"NQ317_014306","description":"hypothetical protein"}
+ATGGC-AGAA-TGCCTTGAGAA-TCTAACT--A----ACGGAT--GTCTA--------TC
+GT--CAA-A-TTCTTCTGACCAAGAGCA--------------------TG--ACGAATTT
+GAAGAAAAAATC---------AAT---AACAA-CAGCCTTTTAAATAACTCAGAGT--TT
+GGAAATATTGATGA-----------A-CAAGTCAAGCTA--GAA

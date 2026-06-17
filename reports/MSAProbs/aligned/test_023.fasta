@@ -1,0 +1,72 @@
+>61616_0:003002 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"61616_0","organism_name":"Pelobates cultripes","pub_gene_id":"PECUL_23A009027","description":"zinc finger 300 isoform X2"}
+ATGGGA---G-----ACCACTTGGAAA------A-----------------A--GACTGT
+CC--------T--CTTCTTACTGTCGGTGG--GG---CAGAACTCGGTGGTGTTTTTGAG
+ACG---G-----CA-C-CACAGAAG------------G---ACATAGAGCAAGGGACACA
+AGCATTGGAG---------------AAC------AGTGTGTTCATC-TGCTCTGAATG--
+-----------------------TC-----------CCA------TA
+>61616_0:006f82 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"61616_0","organism_name":"Pelobates cultripes","pub_gene_id":"PECUL_23A018045","description":"zinc finger 420-like isoform X12"}
+ATGA-T---T-----CACACTGGAGAA------------------------A--AACCCT
+TTA-------A--ATGCCCAGAG----TGT--GG---GAA----AG-------GTTTTAC
+CCG---AG---TTAAA-CTGCTTGCCGTTCATAAAATGG-TTCACACTG-----GGGAAA
+AACCCTTTA------------------AATGCCCAGAGTGTGGGAAAGGTTTT---AC--
+-----------------------CCGAG-----TT---A------AA
+>61616_0:007d53 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"61616_0","organism_name":"Pelobates cultripes","pub_gene_id":"PECUL_23A049429","description":"zinc finger 84 isoform X1"}
+ATGA-A---G-----AAATCTTTTAATAA--CCGCA-CCAA----------GG--ACTTT
+C----------------ACGCTG----AAA------------------------AATCAA
+GCA---T-----TT-T-CTCAGATTCCT----AT--ATT-TTCTCAAAGGAGATAGTA--
+AACATAAACCCCAA-----ACCTTTCTCATGTTCTGAAAGTGGAAGATGTTTT---AG--
+-----------------------TC-----------ATA------AA
+>61862_0:004032 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"61862_0","organism_name":"Plecotus auritus","pub_gene_id":"GCA_963455305.1:g17598.t1"}
+ATGG-AGATG-----AACTTTGAGGA------TG-----------------T--GGCCAT
+CA--------C--CTTCTCTGAG---GAGG--AG---TGG----GG-------GCTCCTT
+GAT---G-----AG-G-CTCAGAGACGT----CT--GT---ATTGCAAGATGATGGTAGA
+AGTTTTTGCACTGG-----CCT--CATC------TGTAGGTTGTTG--GCATA-AAAC--
+-----------------------GC-----------ATG------AT
+>61862_0:004076 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"61862_0","organism_name":"Plecotus auritus","pub_gene_id":"GCA_963455305.1:g17666.t1"}
+ATG------------AACTTTGAGGA------CG-----------------T--GGCCAT
+CG--------C--CTTCTCTGAG---GAGG--AG---TGG----GG-------GCTCCTT
+GAT---G-----AG-G-CTCAGAGACTT----CT--GT---ACTGCAAGATGATGGTAGA
+AATTTTTGCACTGG-----TCT--CATC------TGTAGGTTGTTG--GCATA-AAAC--
+-----------------------GC-----------ATGATGTGGAG
+>64176_0:000a3b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114592577","description":"zinc finger protein OZF-like"}
+ATG------------GCCTCAGAGGC--A--CCGTT----T----------G--GACCGT
+CT--------C---ATCTTAGGG---GTGG--GA---TGGAAAGAG-------GTTCCAG
+GCA---G-----CT-CCCTCAGGCCCTC----TT--GA---CCTTTGAGGAGGTGGCTGT
+GTTTTTTACGGAGGAGGAGTGG--GCTC------TGTTGGATCCAG--GC----------
+------------------------C-----------AAA------GA
+>64176_0:000b6a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114591049","description":"zinc finger protein 665-like"}
+ATGG-C---G-----GCCTCTGCTGCTCT--CCGCTTCCAC----------AGCCACCAT
+CA--------CAACAACCCTGTG----AGA-----------------------GGAACAG
+ACT---A-----CA-A-TCCAGAATCCT----TT--GC----GTCTGAGGAAAGGGAAGA
+AGCGAAGGGGCAGG-----ACG--TCTC------A---AGAGGA---GGCGTC---CG--
+-----------------------GC--------ATCGCG------AT
+>64176_0:000e27 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114590879","description":"LOW QUALITY PROTEIN: zinc finger protein 420-like"}
+ATGA-C---ATCCGTCAGACTGGATC-------------------------G--TGCCAG
+ACGAGGGAAAC--GTTCTCTGTG----GGA--GG---AAG----GT-------G--AAGA
+TCT--------CCTCT-CTCAGTTCCCATCAACA--GAATTCCATACAG-----GGGAGA
+AAACCTATC------------------AGTGTGTGGAATGTGGAAAAAGCTTC---AG--
+-----------------------GC--------------------AG
+>64176_0:000f50 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114592603","description":"zinc finger protein 418-like"}
+ATG------------C--------------------------------------------
+---------------------AG----TGT--GG---AAA----GA-------ATTTCAG
+TCG---CAGTGAAGGC-CTTAATTTACATCAAC---AAA-CTCACACAG-----GTGAGA
+AAACTTTTA------------------AATGTATGGAGTGTGGAAAGAGCTTC---AGTA
+GGCATGGAAATCTTAATATACACCAGCAAACTCACACAG------GG
+>64176_0:000fab {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114593433","description":"zinc finger protein OZF-like"}
+ATGA-C---T-----GACCTTGGAGATGGAGTGGATTCCAGGATTGAGCAAG--ATCCAT
+TCCAGATA-AA-----AGCCAAG----CAATATGTCAATG----GT-------G--ATGA
+ACTGGAAGGGAAGAAC-AAGGGGGAGC-ACAACA--GAA-TCCACATAG-----TGGAGA
+AGTCATATA------------------A--------------------------------
+-------------------------------------AT------AT
+>64176_0:002c84 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114603031","description":"zinc finger protein 420-like"}
+A----C---T-----CATACAGGGGAG------------------------A--AACCAT
+ATC-------A--CTGTGTGGAA----TGT--GG---AAA----GA-------GCTTCAG
+TCA---GAGGGCCAAG-CTCACTTCCCATCGTA---GAA-TTCATACAG-----GGGAGA
+AACCATATC------------------ACTGCGTGGAATGTGGAAAGAGCTTC---AC--
+-----------------------CTGGA-----AAAAGT------GT
+>64176_0:005157 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114589644","description":"zinc finger protein 883-like"}
+TCA------------ACCTCT-GAGC-------------------------G--TTCCCT
+CCCAGGGA--C-----CTCCGAG----AGATCTG---ATG----GT-------G--ATGA
+ATTGGAAGGGAACAAA-AAGGGGGGCC-ACAAGA--GAA-TCCACATAG-----TGGAAA
+AGTCATATA------------------AACATTCAGAGTGTGGAGAGAACATC---CG--
+-----------------------TC--------AGAGCT------CC

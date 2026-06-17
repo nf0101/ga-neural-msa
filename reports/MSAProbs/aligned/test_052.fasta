@@ -1,0 +1,72 @@
+>108931_0:001faa {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108931_0","organism_name":"Nilaparvata lugens","pub_gene_id":"111048405","description":"chromatin-remodeling complex ATPase chain Iswi isoform X2"}
+ATGAA-GCA---CTACAGAAACATTGAGGGCCCA--CATAT---GGTAATA--------G
+T-GCCG-----AAA--------TC---CACCT----------------------------
+TGGCCAAC-TGG-A------T-GGGC-GAAT--TCAAA-A-AATGGTGT-CCATCTT---
+-----TGCGA-TCGGTTTGCCT-TA-T-----TGGAG---ACC-A---AGAA------TC
+--------ACGAAA----TGC----TT------TCATC
+>108931_0:0044e6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108931_0","organism_name":"Nilaparvata lugens","pub_gene_id":"111052572","description":"chromodomain-helicase-DNA-binding protein Mi-2 homolog"}
+ATGAACACAT---ATAAATATTATCATTATTCA-----ATC---GT---AATATATTTCT
+T-GAAACC---CAA--------GT---T-TCGTTTATTTAATAG-CG-------------
+AAGGAAAG-AAG-GAGAAGAAACGA------------A-A-GAAG--AAGAAGA------
+----------------A---AT-CC--------GATA---GCG-C---CGAT------GA
+GGAGGACTT--TGG----AG-------------GAGGA
+>109042_0:0008fe {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109042_0","organism_name":"Tympanuchus pallidicinctus","pub_gene_id":"128076135","description":"probable global transcription activator SNF2L1"}
+ATGGA-GCAGG-GAGCCGCAGCCGCCTGTGCCCG--CTTGG--ACGGCGAA--------G
+T-GCCC-----TCC--------AC---CTCCG----------------------------
+CGGCCTCC-GCG-CAGGAGCC-CGGC-GCCGAGGAGAA-A-AATG--AT-CCTCCAT---
+-----TTCAACTCAAGCTTCCT-CC-T----AAGGCA---GCC-A---GGCC------TG
+---------------------------------AAAAA
+>109042_0:001f0f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109042_0","organism_name":"Tympanuchus pallidicinctus","pub_gene_id":"128084227","description":"LOW QUALITY PROTEIN: SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTGTGCC--------TCGGCTGA--GCTACC----AGCC---GG---CT--------T
+T-GCCTGC--GCGCCCGTGA-CGC---CGCCG-------CGCTGGTCCCGCCTCCTTCCC
+CCGCCCCC-CCA-C------C-GCG--------------C-GCGG--CCCTCGGCAC---
+------GC------GGCG--CT-CCGT-----TACCG---GCC-C---GCAC------AG
+--------CC-TTT----CGC----G-------CGCGC
+>1090488_0:001497 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1090488_0","organism_name":"Pogonophryne albipinna","pub_gene_id":"JOQ06_013167","description":"hypothetical protein"}
+ATGTCCGAA----CTCCTAAGCTGCGTGGAACA-----GCG---GG---AA--------G
+A-ACCGAC---TGAAGTTCC-AAA---ACCCG----------------------------
+AAGCAGCG-GAG-GAGAAGAC-CGA------------GTCTTCAG--ATGAAGGGAA---
+-----AGA------GTCGGCCT-CAGA-----GGCTG---GGC-C---TGAT------GT
+--------ACAAGA----TGC----CACTT---CCTCT
+>1090488_0:001f98 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1090488_0","organism_name":"Pogonophryne albipinna","pub_gene_id":"JOQ06_027538","description":"hypothetical protein"}
+ATGTTAACTGGTGTCCTGAAGCACACT----CCA--CCTCCGGCCTCCGCT--------G
+CAGCC------TGC--------TCCTCCGCCT----------------------------
+CGGACCAA-AAG-A------A-TAAC-GCA----CAAAAC-ACAG--TT-CCCACAA---
+-----TCCCA-CGGGGCCACCT-GG-T-----TGTGG---GCC-C---CAA-------AG
+--------ACCAGC----TCC------------GCCTC
+>109280_0:0050ea {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109280_0","organism_name":"Hippocampus comes","pub_gene_id":"109511378","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCGGAA----ATATTAAGCTGCGTGGAACCG--GAGCG---GG---AA--------G
+A-GCAGAC---CGAAATTGA-AGA---AGCCG----------------------------
+GGGGAGCT-GAG-GAAAAGTC-TGA--------------C-TCGG--ATGCCGGCAA---
+-----AGA------GTCGTCCT-CCGA-----TGCAG---GAC-C---TGAT------GG
+--------ACAAGA----TGC----GTCCT---CTTCC
+>109293_0:00342c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109293_0","organism_name":"Hippocampus zosterae","pub_gene_id":"127612814","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCGGAA----ATATTAAGCTGCGTGGAACCG--GAGCG---GG---AA--------G
+A-GCAGAC---CGAAATTGA-AGA---AGCCG----------------------------
+GGGGAGCT-GAG-GAAAAGTC-AGA--------------C-TCGG--ATGCCGGCAA---
+-----AGA------GTCGTCCT-CCGA-----TGCAG---GAC-C---TGAT------GG
+--------ACAAGA----TGC----TTCCT---CTTCC
+>1093978_0:00c481 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1093978_0","organism_name":"Elysia marginata","pub_gene_id":"ElyMa_005030500","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATGTCAGAT---------TCGGAACATGAAAGCC--ACGCT----G---AT--------G
+A-GCAGAT---GAAAC---A-AGA---CGACG----------------------------
+----AGCT-T---GAAGATTC-GCC--------------C-CCTG--C-CCCAGCAAGTC
+-----AGA------GTGGCCCATCCGTTCTGTTGAAAACTCCCCCAAAGGCT------GG
+--------AAAAGA----TGA----TGCAT---ATGAA
+>1093978_0:00c6bd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1093978_0","organism_name":"Elysia marginata","pub_gene_id":"ElyMa_005088200","description":"transcription termination factor 2"}
+ATGAGTGTG---------GTGGA---------------ATG---GG---CT--------A
+A-ACAAAC--TCTCACTCAC-TAT---AGCCG----------------------------
+CT--CGCTTGTA-GGGTTGTC-TGACCG-----------C-ACAG--CT-TCGGCTGCTC
+CTCCTCTCAT-------CTCCA--CGA-----TGAAG---GTC-C---TCCTTCAAACAA
+--------ACAGGAATTTTAA----AAAAA---TTTGT
+>1094192_0:00115b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1094192_0","organism_name":"Motacilla alba alba","pub_gene_id":"119700551","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCCGCC---------GGGCAGC----CGCCG--CAGCC---GG---AC--------G
+A-GCGGCC---CGC--------GC---CGCCG----------------------------
+CTGCCGCC-GGGCGCCAACAC-CGG--------------C-GAGG--CCGCGGGGAC---
+-----AGG------GCCGCCCT-ACTC-----CGCCG---GCC-T---TGCT------GG
+GGGTGACATCAAGA----TGGAGGAGTCTTTTGATGAT
+>1094192_0:003775 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1094192_0","organism_name":"Motacilla alba alba","pub_gene_id":"119694946","description":"probable global transcription activator SNF2L1"}
+ATGATCTTT---------ATGGCGCGTTCCACCCCACCGCG----G---CT--------G
+T-GCCGCTGCGCGGCTCTGTGGGC---AGCCG-------CGCTG-CCCCGGGGC-GGCCC
+GCGCAGCT-ATC-GCGAGATC-CG---------------C-GCAG--CTATCGC--G---
+-----AGA------GCCGCGCG-GCGC-----GGGCC---GGC-C---GGAG------GG
+-----------------------------------GCG

@@ -1,0 +1,72 @@
+>1118524_0:00030e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R02621","description":"CHD2 protein"}
+ATACGTGAATATGAGTGGATCCACTCTCAGTCTAAAAGGTTGAAATTCAATGCA--CTTA
+TCACAAC---ATATGAGA-TCCTC-----------CTCAA-G--GA-TAAGGCTGTTT-T
+GGGAAGTA-TTAACT--GGGCCTTTC-TAGGC----GT------GGATGAAGCCCATC-G
+GTTG--------------------------------------------------------
+--A-AA
+>1118524_0:0005d9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R12669","description":"SMCA1 protein"}
+------------------------------------------CAGAAAAATGATCCCCCG
+TTTCAAC---TCAAGCTT-CCTCC-AAAGGCAGCTAGGCCTGAAAAAGAAGTTGACAC-A
+------GAATATGAAGAGAAGATGAA-A--------GC------AGAT-CGAGCAAAAAG
+GTTTG---AATTCCTCCTGAAGCAG--ACA-GAACTTTT--CTC-----------A----
+--C-AT
+>1118524_0:0008ab {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R04101","description":"SMCA4 protein"}
+------------------------------------------AAATTTAATGTT--CTTT
+TAACTAC---TTATGAGT-ACATA-----------ATAAA-G--GA-CAAACATATTC-T
+TGCTAAGA-TTCGAT--GGAAATACA-TGATA----GT------AGACGAGGGCCATC-G
+AATGA---AGAACCATCA-TTGCAA--GCT-GACTCAGGTGTTGA---ACACTCAC----
+--T-AT
+>1118524_0:0008ac {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R04100","description":"SMCA2 protein"}
+------------------------------------------ATGCGT-C-------GTG
+ACACAAC---ACTAGAGA-CAGCA-CTAAACTCCAAAGCCTACAAGAGAAGCAAGCGCCA
+------GACTCTGAGG-G-------A-G--------GC------CCGT-ATGACAGAAAA
+GCTTG---AGAAACAGCAGAAGATAGAACAAGAGA-GGAAACGTAGACAAAAACAC----
+--C-AG
+>1118524_0:001939 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R06659","description":"SMCA5 regulator"}
+------------------------------------------CAGGAATCTTTT--GATG
+ATACATC---ACCAGGAAAACA-A-A---------AAGAA-ATCCAGGAAGCAGATCC-T
+------ACGTACGAAGAGAAAATGCA-A--------AC------AGAC-AGAGCAAACAG
+ATTTG---AGTATCTGTTGAAGCAG--ACT-GAGCTGTTTGCTCAT-TTCATTCAG----
+--C-CT
+>1118524_0:002001 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R15275","description":"SMCA4 protein"}
+------------------------------------------GGGACC-ACGAA-----G
+GCAGAGG---ACCGGGGC-ATGTT-------GTTAAAGACTTTCAATGAGCCGGGCTC-C
+------GAGTACTTCATTTTCTTGCTGA--------GC------ACT--CGGGCCGGCGG
+GCTGGGTCTGAATCTCCAGT--CTG--CCG-ATACTG--TGATTAT-CTTTGACAG----
+--CGAC
+>1118524_0:0023fb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R12599","description":"ATRX regulator"}
+------------------------------------------CCCGACTTTGTT--GTTT
+---GTGA---TGAAGGGC-ACATA-----------CTAAA-A--AATGAAGCATCTGC-T
+------GT-TTCTAA--GGCAATGAA-TTCTA----TTCGATCTAGGAGAAGAATAAT-T
+CTTAC---CGGAACACCA-CTGCAA--AAT-AATCTTATAGA-------ATATCATTGCA
+TGG-TT
+>1118524_0:0025cc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R12820","description":"CHD1 protein"}
+ATAAGAACTCATGAATGGATGCATCTGCAGACCAAACGGTTAAAATTTAACATA--CTTC
+TAACAAC---ATATGAAA-TTTTA-----------CTGAA-G--GA-TAAGTCATTCC-T
+TGGTGGTC-TGAATT--GGGCATTCA-TAGGA----GT------TGACGAAGCTCATC-G
+TTTA--------------------------------------------------------
+--A-AA
+>1118524_0:002998 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R05341","description":"SMCA1 protein"}
+------------------------------------------TTGAG--C-------ATG
+ATGGAATGGATAGAGCCT-CCAAAACGAGAACGCAAAGCT-AATTATGCAGTTGATGC-T
+------TATTTCAGAGAGGCCCTACG-TGTTAGTGAAC------CAAA-AGT-CCCAAAG
+GCTCC---ACGACCTCCA-AAACAA--CCA-AATATT----CAG---------GAT----
+--T-TC
+>1118524_0:002fce {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R14185","description":"SMCA4 protein"}
+------------------------------------------AAATTCAATGTC--TTGC
+TCACTAC---GTACGAAT-ATATC-----------ATCAA-A--GA-TAAGCACATCC-T
+GGCCAAGA-TCCGCT--GGAAGTACA-TGATC----GT------GGACGAGGGCCACC-G
+CATGA---AGAACCACCA-CTGCAA--GCT-CACCCAGGTCCTCA---ACACGCAC----
+--T-AC
+>1118524_0:002fcf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R14183","description":"SMCA4 protein"}
+------------------------------------------ATGAGG-C-------GAG
+ACACGGC---CTTGGAAA-CGGCC-CTCAATGCCAAGGCCTACAAGCGCAGCAAGCGGCA
+------GTCCCTGCGC-G-------A-G--------GC------TCGC-ATCACCGAGAA
+GCTGG---AGAAGCAGCAGAAGATTGAGCAAGAGC-GGAAGCGCAGGCAGAAGCAC----
+--C-AG
+>1118524_0:00332e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R12795","description":"SMCA4 protein"}
+------------------------------------------AAATTTAATGTT--CTTT
+TAACTAC---TTATGAGT-ACATA-----------ATAAA-G--GA-CAAGCATATCC-T
+TGCTAAGA-TTCGAT--GGAAATACA-TGATA----GT------AGATGAAGGCCATC-G
+AATGA---AGAACCATCA-CTGCAA--GCT-GACTCAGGTCTTGA---ATACTCAT----
+--T-AC

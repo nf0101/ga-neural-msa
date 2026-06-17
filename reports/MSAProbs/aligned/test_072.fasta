@@ -1,0 +1,72 @@
+>114331_0:0031a0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R11860","description":"SMCA1 protein"}
+CT-GAG-CAT-GA------------TGGAATGGATTGAA--CCTCC-AAAA---------
+---------------------------------------AGAGAACGCAAAGCTAATTAT
+GCAGTTGATGCTTATTTCA---GAGAAGCC-CTG-CGTG--TTA----GTGAG---CCAA
+------AAGT---------C---CCAA-AGG-C-TC-CA-CGACCTCCAAAACAA---CC
+AAAT-ATT-CAGGAT--TTT
+>114331_0:00326a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R15330","description":"EP400 protein"}
+AT-GAT-CCT-GA-----G-CTTG------GTTCAGCAA---CAGGAATCTC--------
+--------------------------------------TAAAGGAT--G-TTGTT-----
+-AACAGGGCTCT--CTTCG-TGTTG--CCAGCTG-CAGT-----TGCTGCTCC---CCCA
+-TGT--------TTGTA--TGTAGCAA-ATC-C-TC-CCCCTTT-CTATAGTCACAG-AC
+TGAA-ACT-C--C-TC-AAG
+>114369_0:000ccf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R12671","description":"ATRX regulator"}
+-------CCT-GA-----C-TTTG-TGGTTTGTGATGAAGGACACA-TTCT---------
+---------------------------------------GAAGAAC--GAAGCAT-----
+-CTGCTGTCTCTA-AGGCA---ATGAATTC-T-ATTCGGTCTAG----GAGAA---GAAT
+------AATT---------C-TTACAG-GAA-C-AC-CA-CTGCAAAATAATCTTAT-AG
+AATA-TCA-CTGCATG-GTT
+>114369_0:00129a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R14763","description":"CHD2 protein"}
+AT---A-CGT-GA-----A-TATG----AGTGGATTCAT--TCTCA-ATCTAAA-AGATT
+GAAATTTAATGCACTTATCACAACATATGAGATCCTCCTCAAGGAT--A-AGACT-----
+-GTTTTGGGAAGT-ATTAA---CTG--GGC-CTT-TCTA--GGCGTGGATGAA---GCCC
+--AT--------CGG-T--TG---------------------------------------
+-----------------AAA
+>114369_0:0018f4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R15238","description":"EP400 protein"}
+AT-GAT-CCT-GA-----G-CTTG------TTTCGGCAA---CAAGAATCTC--------
+--------------------------------------TAAAGGAT--G-TTGTT-----
+-GACAGGGCTCT--CTTCG-TGTTG--CCAGCTG-CAGT-----TGCTGCTCC---CCCA
+-TGT--------TTGTA--TGTAGCAA-ATC-C-TC-CTCCTTC-CTATAGTCACAG-AC
+TGAA-ACT-C--C-TC-AAG
+>114369_0:00272d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R15219","description":"SMCA2 protein"}
+ACTG-A-CGTTGT-----A-TTTA----TATTATTTCAG-TTCACA--TCTTTG-TT---
+---------------------------------------ATGGGAT--A-TTCAT-----
+-ATTTTT---TT--CTTTG---CAG--GCA-CAA-CAAA--ATCAGAGGATCG---AGCT
+-GCT--------CTG-T--TGAAGAAG-TTCAA-TG-AACCTGG------ATCACAATAC
+TTCA-TCT-T--CTTG-CTG
+>114369_0:00273b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R11249","description":"SMCA4 protein"}
+AA----------------------------------------------------------
+---ATTTAATGTTCTTTTAACTACTTACGAGTACATAATAAAGGAC--A-AACAT-----
+-ATCCTTGCTAAG-ATTCG---ATG--GAA-ATA-CATG--ATAGTAGATGAG---GGCC
+--AT--------CGA-A--TGAAGAACCATCAC-TGCAAGCTGA--------CTCAGGTC
+TTGA--AT-A--CTCACTAT
+>114369_0:002748 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R11235","description":"SMCA2 protein"}
+AT-GCGTCGT-GACACAAC-ACTG-GAGACAGCACTGAACTCCAAA-GCCT---------
+----------------------------------------ACAAAC--GAAGCAA-----
+GCGCCAGACTTTG-AGG-------GAGGCC-C-G-CATG--ACA----GAAAA---GCTT
+------GAGA---------AGCAGCAG-AAG-ATAG-AA-CAGGAGAGGAAGCGTAG-GC
+AAAA-GCA-C-------CAG
+>114369_0:002b7f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R06865","description":"SMCA1 protein"}
+CT-GAG-CAT-GA------------TGGAATGGATTGAA--CCTCC-AAAA---------
+---------------------------------------AGAGAACGCAAAGCTAATTAT
+GCAGTTGACGCTTATTTCA---GAGAAGCC-CTA-CGTG--TCA----GTGAA---CCCA
+------AAGT---------C---CCAA-AGG-C-TC-CA-CGACCTCCCAAACAA---CC
+AAAT-ATT-CAGGAT--TTT
+>114369_0:002ba5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R06848","description":"SMCA1 protein"}
+CA-------G-GG-----G-CTTGGTA-AGACTCTGCAA--ACAAT-AGCATTACTA---
+-GGCTAT----------------------------------CTG----A-AACAT-----
+-TACCGA---AAC-ATTCC---TGG--GCC-ACA-CATG--GTCCTG-GTGCCAAAATCA
+-ACTTTGCACAACTGGA--TGAATGAG-T-----------TCA-------AGCGCTGGGT
+TCCA-TCGT-----TA-CGT
+>114369_0:002c8c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114369_0","organism_name":"Piprites chloris","pub_gene_id":"PIPCHL_R09739","description":"SMCA5 regulator"}
+CA-------G-GA-----GTCTTT----TGATGATGCAA--CC-CT-GGCAAAACAGAAA
+GAACTCC----------------------------------AGG----A-AACAG-----
+-ATCCTA---CAT-ATGAA---GAG--AAA-ATG-CAAA--CAGACA-GAGCA---AACA
+-GATTTGAGTATCTG-T--TGAAGCAG-A-----------CTG-------AGCTCTTTGC
+TCATTTCATT--C-AG-CCT
+>114398_0:002bae {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114398_0","organism_name":"Parasteatoda tepidariorum","pub_gene_id":"LOC107445457","description":"Chromatin-remodeling complex ATPase chain Iswi"}
+AT-G---TCA-GA-----A-GTTG------AACCTGAAG--TCGAGGAT--G--------
+--------------------------------------TAGAAGAA--A-CTGTT-----
+-GAGTCGGATAA--CATCGCTAATG--ACA-CGG-CGTC-----TTTGGATCC---TGAA
+GAGT--------CAGAAGGTGAAGCTG-AAG-A-GG-CAGATG---GGGATGCAGAA-GC
+TGAA-GGA-GAAA-AT-GAT

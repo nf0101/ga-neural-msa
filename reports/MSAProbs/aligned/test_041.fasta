@@ -1,0 +1,72 @@
+>103600_1:0042a2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103600_1","organism_name":"Sousa chinensis","pub_gene_id":"GCA_007760645.1:g17059.t1"}
+ATGGATC-CAG-AATATGAAGAGAA----AAT----GAAAG------------CA-GATC
+G-----AGCAAAGAGAT-TTGA---------ATT-TTT---AC-TG-AAGCAG--ACA--
+-GAA-C-----------TTTTT----GCACAT-T---TCA--TTCAAC-CTT--CAGC-A
+CAGA----------AATC-------------TCCAACATCTCCTCTGAACAT--GAAATT
+GGGAC-------GCC---------CT
+>103695_0:000c4b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103695_0","organism_name":"Pogona vitticeps","pub_gene_id":"110073636","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGATGT-CTG-CG---GTGGGGCAAGAGGAT----GAGAACGGG--AG-------CTGC
+---------CTCCCTAC-CAGCCCTTCCGTGCCC-GGCACGGA-GA-ACGC-G--GGA--
+-GG-GC-----------CCCCG----CCGCTG-GCCGCCGA--AGGG----A--CGC--C
+C-GG---------CAGAG-------------ACGCCGAA------------GGA---GCG
+GATGT-------GGT-------TGAT
+>103695_0:000e63 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103695_0","organism_name":"Pogona vitticeps","pub_gene_id":"110074280","description":"probable global transcription activator SNF2L1"}
+ATGGACGCCGA-CG-CCGCCTC--A----GCC----TCAGCCGT---------CG-AGGC
+T-----GGCCTGGCTCC-CCCA-----------------------A-GCGCCG---CC--
+-GCTGC-----------TGCCG----CCGCCTCG---ACG--ACCAGC-CCGGCCCGC-T
+CGGA----------AGGCGAGGAGGAGCCCTCCACCTCG------------GCCGCCTTC
+GCGCC-------CTC-------CGCC
+>103775_0:0020df {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103775_0","organism_name":"Drosophila gunungcola","pub_gene_id":"LOC128255051","description":"Chromatin-remodeling complex ATPase chain Iswi"}
+ATGTCCA-AAA-CA---GA-----A----ACC----GCCGCCGTG--------GA-GGCA
+ACGGAGGAGAACTCGAA-TGAG----------ACAACTTCGGA-TG-CGGCCA---CCAG
+TTCATCC---GGCGAAAAGGAGGCCGAGTTCG-ACAACAAAATCG------A--GGC---
+---------------GGA-------------TCGC------A------GCAGGCGCTTCG
+ATTTC---------C---------TG
+>103827_0:000055 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103827_0","organism_name":"Thelazia callipaeda","pub_gene_id":"TCLT_LOCUS88","description":"Armadillo-like helical"}
+ATGGAAA--AA-CA---GATAA--A--T-AGTATTGAACGACTTG-----------GTTC
+ATTGTTGTCATCACGTAATGCG----------TT-AATACGTCATG-AAGCAG---CA--
+-CAAGCT-----CTTGGTCGCT----TCCCCT-TATC--AAATCC------T--CAC---
+---------------GTA-------------TCTGAT----A------TCTTAAGAAGTA
+ATTTC---------C------AATCA
+>103827_0:000f44 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103827_0","organism_name":"Thelazia callipaeda","pub_gene_id":"TCLT_LOCUS3910","description":"Helicase ATP-binding domain-containing protein"}
+TTGCTTT-T-T-CA---GAA----T----TAT----AACTTCTTA--AACGATCATCTTC
+A-----AA--ATAAGCG-TTTG---------TTC-TTAACGGA-TA-GTGA-G--TCA--
+-GAATC-----------TGGTA----ACAAAG-ATAAAAAAGAAGAG----A--AACT-G
+CG-----CACTAAAAGTT-------------TCAAAAAT------------GGCGACAAA
+AAAAA--------GA---------AC
+>103827_0:00107f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103827_0","organism_name":"Thelazia callipaeda","pub_gene_id":"TCLT_LOCUS4239","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGGAAT-CGA-CA---GGAGATAT----GAT----TGAAGCACG--------TG-AAGC
+A-----GGCATAGATAC-TGGA---------TTC-GAAACAGA-TG-AAAAGGAAGAG--
+-GAA-T-----------TTATT----GCTCTA-GAAAACG--AAAAAT-ATG--CTGATT
+CAGC----------TATT-------------TCAAATTTAAA------TCTT--GAAA--
+---GC-------CAC--------TGC
+>103933_0:00100c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103933_0","organism_name":"Bombus bifarius","pub_gene_id":"117207091","description":"lymphoid-specific helicase-like isoform X1"}
+ATGGAAA-G-T-----------AAT----AAT----TGTGGCACAAAAATTCTTA-TTTC
+T-----AGCAATATGAG-TTTA---------GTT-ACA---GG-CA-ATTCTA--GAA--
+-GCA-T-----------TGTAG----ACAAT--G---TCAAATTTAACAATG--AACC-A
+CTGG---------AAGAA-------------TCTAAAATAAA------TCAAAAGAAAAG
+AAAAC-------GAC---------AG
+>103933_0:001975 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103933_0","organism_name":"Bombus bifarius","pub_gene_id":"117210318","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATGTCGA-AGC-CA---GATGA--A----AAT----GCAGACACA--------GG-GGAC
+ACAGGAGACAATTCGAA-TGGA-------------TCTTCGGC-CG-AGACCA---CA--
+-TCGTCT-----CGAGGTGGTG----ACTTCG-AAACAAAACTTG------A--AAC---
+---------------CGA-------------TCGT------A------GTAAACGATTCG
+ATTATTTACTAAAGC---------AA
+>103944_0:000114 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103944_0","organism_name":"Protobothrops mucrosquamatus","pub_gene_id":"107303108","description":"probable global transcription activator SNF2L1"}
+ATGGGTA-AGAGCA-A-GAAAA--A----TGA----TCCTCC------------------
+---------ATTTCAAC-TCAA-------------ACTTCCCC-CAAAGGCAA---CT--
+-AAGTCTGAAAAAGAAATTGATCCGGAATATG-AAGAGAAAATGA------A--AAC---
+---------------GGA-------------TCGA------G------CCAAACGATTTG
+AATTCCTGCTAAAGC---AGACAGAA
+>103944_0:002e03 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103944_0","organism_name":"Protobothrops mucrosquamatus","pub_gene_id":"107292174","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGAAGA---------------AAA----AAT----GGTGGCAAA--------CT-GATC
+G-----AGCAAACAGAT-TTGA---------ATA-TCT---GT-TG-AAGCAG--ACA--
+-GAA-T-----------TGTTT----GCACAT-T---TCA--TTCAGC-CTG--CTGC-T
+CAGA----------AAAC-------------TCCAACTTCACCCTTAAAAAT--GAAACC
+AGGAC-------GACCAAGAATAAAA
+>103944_0:0048df {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103944_0","organism_name":"Protobothrops mucrosquamatus","pub_gene_id":"107300033","description":"chromodomain-helicase-DNA-binding protein 3-like"}
+GA-CCGG-G-C-CA---CAA----G----AAG----CGGAGCAAA--AGCCCCCG-CGTC
+C-----CGG-AGGTGAA-G-----------------AGGAGGA-TA-AAGG-G--GAA--
+-GAAGA-----------TGGCG----CCTCTG-AAGATCAAGCTGGGC-ATG--ATCG-G
+CGGGAAGCGGAAA-AAGA-------------GCAGCTCT------------AGCGACGAG
+GTGGC-------GGA---------CC

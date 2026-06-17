@@ -1,0 +1,72 @@
+>115618_0:0023e3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R14064","description":"EP400 protein"}
+CT-----------------------T---------TTAAAACCA-GTAT-TC---G-TTT
+GTTCTGATGCT---------G---T--TCA----CAGG--------GCT---CTCTTCGT
+ATTGCC------A-GCTGCTGTTGCT-GCTC---CCCCATG-TTTATATGTAGCAAATCC
+TCCC------------------------------------------GCT-----TCGT-A
+---TAGT-CAC--------AGA-TTGAAACTCCTTAAGCACAGTCTGAAG
+>115618_0:0025e1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R14091","description":"CHD6 protein"}
+-T--GCAG-----------------GA----------AGAAC-T-GCATCCTGGCT-GAC
+GAGATGGGGCT---------GGGGAAGACA----ATACAGTCAATCACCTTCCTCTCAGA
+-----A------A-TATTCC--TGAT-GGGC---ATCCATGGCC--------CC--TTCC
+TCAT------------------------------------------CA------TCGCAC
+CTCTCTC-CAC--------CAT-CACCAACTGGGAGAG--------GGAG
+>115618_0:002df2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R02751","description":"SMCA4 protein"}
+AT--GCGGCG------C--------GA------------CAC-G-GCG------------
+CTGGAGACGGC---------G---C--TCAACGCCAAG--------GCG----TACAAGC
+GCAGCA------A-GCGGCAGTCGCT-GCGCGAGGCCCGGA-TCACCGAGAAGCTGGAGA
+AGCA------------------------------------------GCAGAAGATCGA-G
+---CAGG-AGCGGAAGCGGCGA-CAGAAGCAC---------------CAG
+>115618_0:002e4a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R13825","description":"SMCA4 protein"}
+-------------------------GGCACGAC-GAAGGCGG-A-GGAC-CGGGGG-ATG
+CTGCTGAAGAC---------G---T--TCA----ACGA--------GCCGGGCTCCGAGT
+ATTT-C------A-TCTTCC--TGCT-GAGC---ACCAGGG-CC---GGGGGCCTGGGCC
+TGAA------------------------------------------CCT-----GCAG-T
+CGGCCGA-CAC--------CGT-CATCATCTTCGACAGC--------GAC
+>1160851_0:00076a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R15865","description":"EP400 protein"}
+ATGATCCT-----------------GA-----G-TTTGGTTC-A-GCAA-CAGGAA-TCT
+CTAAAGGATCT---------GG--T--TAA----CAGG--------GCT---CTCTTCGT
+GTTGCC------A-GCTGCAGTTGCT-GCTC---CCCCATG-TTTGTATGTAGCAAATCC
+TCCC------------------------------------------CCT-----TCAT-A
+---CAGT-CAC--------AGA-CTGAAACTCCTT------------AAG
+>1160851_0:000dc2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R16117","description":"SMCA4 protein"}
+AT--TCCA-----------------GGGACCAC-GAAGGCAG-A-GGAC-CGGGGA-ATG
+TTGCTGAAGAC---------G---T--TCA----ATGA--------GCCAGGCTCCGAGT
+ATTT-C------A-TCTTCC--TGCT-GAGC---ACACGGG-CC---GGGGGGCTAGGCC
+TCAA------------------------------------------CCT-----CCAG-T
+CGGCCGA-CAC--------CGT-CATCATCTTCG--------------AC
+>1160851_0:000dc3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R14633","description":"SMCA4 protein"}
+A-----------------------------------------------------------
+----------A---------A---T--TCA----ATGT--------CTTGCTTACAACAT
+ACGA-G------T-ACATCA--TCAAGGACA---AGCACAT-CC--TGGCCAAGATCCGC
+TGGAAGTACATGATCGTGGACGAGGGGCACCGGATGAAGAACCACCACT-----GCAA-A
+---CTGA-CAC--------AGGTGCTCAACACCCAC-----------TAC
+>1160851_0:000dc5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R14631","description":"SMCA4 protein"}
+AT--GCGGCG------G--------GA------------CAC-A-GCG------------
+CTGGAGACGGC---------G---C--TCAATGCCAAG--------GCC----TACAAGC
+GCAGCA------A-GCGGCAGTCATT-ACGCGAGGCCCGGA-TCACGGAGAAGCTGGAGA
+AGCA------------------------------------------GCAGAAGATCGA-G
+---CAGG-AGCGGAAGCGCCGG-CAGAAGCAC---------------CAG
+>1160851_0:000faa {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R04848","description":"CHD5 protein"}
+-T--ACGAAGGCTACAAGTACGAGCGGATCGAC-GGGGGCA----TCAC-CGGCGGCCTG
+CGCCAGGAGGCCATCGACAGG---T--TCA----ATGC--------TCCTGGGGCTCAGC
+AGTT-C------T-GCTTCC--TCCT-CTCC---ACCCGTG-CC---GGTGGTCTGGGCA
+TAAA------------------------------------------CCT-----T-----
+-------------------------------GCT---A----------CG
+>1160851_0:001c10 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R08887","description":"CHD2 protein"}
+AT--ACGT-----------------GA--ATATGAATGGATCCATTCT--CAGTCT-AAG
+A---GATTGAA---------A---T--TCA----ATGC--------ACTTATCACAACAT
+ATGA-G------A-TCCTTC--TGAAGGATA---AGACTGT-TT--TGGGAAGCATTAAC
+TGGGCCTTTCTAGGCGTGGACGAAGCCCATCGGTTG------------------------
+-----------------------------------------------AAA
+>1160851_0:001e81 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R08349","description":"SMCA5 regulator"}
+C---AGGA-----------------GT--CTTTTGATG-ATGCA-TCT--CTGGCA-AAA
+CA--AAAAGAA---------A---T--CCA----GGAG--------ACAGATC-CTACAT
+ATGA-AGAGAAAATGCAAAC--AGACAGAGC---AAACAGA-TT--TGAGTATCTG----
+--------------------------------------------TTGAA-----GCAG-A
+---CTGAGCTC--------T-TTGCTCATTTCATTCAG---------CCT
+>1160851_0:001eca {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160851_0","organism_name":"Platysteira castanea","pub_gene_id":"DYACAS_R02465","description":"SMCA2 protein"}
+AT--GCGTCG------T--------GA------------CAC-A-ACA------------
+TTGGAGACAGC---------A---C--TGAACTCTAAA--------GCC----TACAAAC
+GGAGCA------A-GCGCCAGACTTT-GAGAGAGGCTCGTA-TGACAGAAAAGCTTGAGA
+AACA------------------------------------------GCAGAAGATAGA-A
+---CAGG-AGAGGAAGCGTAGG-CAGAAGCAC---------------CAG

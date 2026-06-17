@@ -1,0 +1,60 @@
+>100784_0:003172 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104640623","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+--------CACC---ATC--ACGCCCGT-------GGTGGGC----AAGAAACGGAAGCG
+CAACGCCTCCT----CCGACAACT-CCGAC----GCCGAGGTGATG-CCG--GCGCAGTC
+GCC----GCG-GG--AGGAAGAAGA-AACCAGCG--TCCAGAAGCGACGATC-G--AATC
+GGCAG------GTCAAACGG-AAGAA
+>100819_0:001789 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100819_0","organism_name":"Falco tinnunculus","pub_gene_id":"SMARCA1","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGGA---CACT---G-GCGGTGCCCCC--------CGTGCG----GATG---G----CG
+AGCTGC--CCTCCACC--TCTGCC-GCGGC--------------CG-CCTCCGCGCAGGA
+GCCCGGTGCT-GAGGAGAAAAATGATCCCCCGTTTCAACTCAAACTTCCTCCAA--AGGC
+AGCTA------GACCTGAAA-AGGAA
+>100819_0:002d06 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100819_0","organism_name":"Falco tinnunculus","pub_gene_id":"SMARCA5","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGTC---CGCC---G-G--GCAGCCGCCGCCGCAGCCGGAC----GAGATGCC----CG
+CGCCGCCGCCAGGCGCGAACGGCA-GCGAG----GCCGCGGGGACGGCTT--CCTCCGCC
+GCC----CCG-CC--CGG--------AGCCGACG--TCGAGATG-----GAG-G--AATC
+TTTTG------ATGATGCAT-CACCA
+>10089_0:002700 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10089_0","organism_name":"Mus caroli","pub_gene_id":"110300244","description":"LOW QUALITY PROTEIN: SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCGTCCGCGGTGG-A--GCCTCCGCCGCCCCCGCCTCCC----GAGA---G----CG
+CGCCTT--CCAAGCCC--TCGGCG-GCGGG--------------CG-CCG--GCG--GGA
+GCA----GCA-GCGGCAACAAAGGCGGCCCCGAG--GGC-GGCGCGGCGCCC-G--CGGC
+TCCGT------GTGCTGCGG-GCTCG
+>10089_0:004d7a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10089_0","organism_name":"Mus caroli","pub_gene_id":"110286566","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGA---GCCG---GAC--ACGGCCACAGAGGCAGCCAC-C-GTGGCAG---T----CT
+CGGATG--CCAGAGCC--ACAATC-GTGGTTGTAGAGGATGAGCAG-CCC--GGGCCGTC
+CACCTT-TAAAGAGGAGGGAGCAG--------------CTGCCGCCGCCACCGA--AGGC
+A-------------CCAAGG-CCACT
+>100897_0:0032cf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100897_0","organism_name":"Microtus fortis","pub_gene_id":"126513242","description":"LOW QUALITY PROTEIN: SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCGTTGGCGGCCG-A--GCCTCCGCCGCCCCCGCCTCCC----GAGA---G----CG
+CGCCTT--CCAAAGCC--GCGGCG-GCGGG--------------CG-CGG--GC------
+CCC----GCG-GACGCCGAGATGGAGGAAGTGTTT-GAT-GATTCATCACCT-GGAAAGC
+AAAAA------GAAATTCAAGAACCA
+>100897_0:0042d9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100897_0","organism_name":"Microtus fortis","pub_gene_id":"126489628","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGA---GCCG---GAC--ACGGCCACAGAGGCAGCCAC-C-GTGGCAG---C----CT
+CGGATG--CCAGAGCC--ACAATC-GTGGTCATAAAGGATGAGCAG-CCC--GGGCCGTC
+CACCTT-TAAGGAGGAGGGAGCGG--------------CTGCCGCCACCACGGA--AGCC
+A-------------CCTCGG-CCACT
+>10090_0:0016af {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10090_0","organism_name":"Mus musculus","pub_gene_id":"SMARCA1","description":"Tetratricopeptide repeat"}
+ATGGA---GCCG---GAC--ACGGCCACAGAGGCAGCCAC-C-GTGGCAG---T----TT
+CGGATG--CCAGAGCC--ACAGTC-GTGGTTGTAGAGGATGAGCAG-CCC--GGGCCGTC
+CACCTT-TAAAGAGGAGGGAGCGG--------------CTGCTGCCGCCACCGA--AGGC
+A-------------CCACGG-CCACT
+>10090_0:00326d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10090_0","organism_name":"Mus musculus","pub_gene_id":"mSnf2h","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCGTCCGCGGTGG-A--GCCTCCGCCGCCCCCGCCTCCC----GAGA---G----CG
+CGCCTT--CCAAGCCC--TCGGCG-GCGGG--------------CG-CCG--GCG--GGA
+GCA----GCA-GCGGCAACAAAGGCGGCCCCGAG--GGC-GGCGCGGCGCCC-G--CGGC
+TCCGT------GTGCTGCGG-GCTCG
+>10091_0:00107a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10091_0","organism_name":"Mus musculus castaneus","pub_gene_id":"ENSTCUG00005013022.1"}
+ATGAA---ACCA---G-G--GCGCCCAC-------GGGTAAAAAAGGATG---A----AA
+AACAGA--ATTTGCTT--TCAGTTGGAGAT--------------TA-CCG--ACACTGTA
+GAACAGAGCAAGAGGAGGATGAAGAGC-----TATTAACAGAAAGTTCC----A--AAGC
+AACTAATGTTTGTACTCGAT-TTGAA
+>10091_0:0017e8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10091_0","organism_name":"Mus musculus castaneus","pub_gene_id":"SMARCA1"}
+ATGGA---GCCG---GAC--ACGGCCACAGAGGCAGCCAC-C-GTGGCAG---T----TT
+CGGATG--CCAGAGCC--ACAGTC-GTGGTTGTAGAGGATGAGCAG-CCC--GGGCCGTC
+CACCTT-TAAAGAGGAGGGAGCGG--------------CTGCTGCCGCCACCGA--AGGC
+A-------------CCACGG-CCACT
+>10091_0:002f7f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10091_0","organism_name":"Mus musculus castaneus","pub_gene_id":"SMARCA5"}
+ATGTCGTCCGCGGTGG-A--GCCTCCGCCGCCCCCGCCTCCC----GAGA---G----CG
+CGCCTT--CCAAGCCC--TCGGCG-GCGGG--------------CG-CCG--GCG--GGA
+GCA----GCA-GCGGCAACAAAGGCGGCCCCGAG--GGC-GGCGCGGCGCCC-G--CGGC
+TCCGT------GTGCTGCGG-GCTCG

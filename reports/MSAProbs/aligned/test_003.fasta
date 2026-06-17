@@ -1,0 +1,72 @@
+>103944_0:002851 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"103944_0","organism_name":"Protobothrops mucrosquamatus","pub_gene_id":"107290503","description":"zinc finger protein 883-like"}
+GATTGTTGCCGAAGCCC-TGCT-G--G-AGGAGAGAAACA--AGATGA---A--------
+-----AGC--A-G---GCAA-------------------------TGCTCCAGA--AGGA
+CCCTTC-CTC-TTTCTT-TACATCAGAGAACACAAGAACGAGGGAAACTGTACA-A--AT
+G-TAC------AGA-GT-GT-------GCAGAAAGCTTTGGTA---------------C-
+--------------------------A-AGC
+>176946_0:004807 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"103057872","description":"zinc finger protein 883-like isoform X1"}
+-ATG----------------CT-GGAAAACGCAAGCAATG--CAG-------T-------
+----CTCCTTA-GCAGGTGATCGATGGGAGATGGAGGATTC----TGGCAGTG-----AG
+ACAGCAGCAC-CTTTGC-CAGAA--GGACAA-----------AG-ACCTTTTGA-G--AC
+A-GCCA-GAAAGGAAGTTGTGGAAA--GGTTGTTTC------------------------
+--------------------------GAAAG
+>35005_0:000a82 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"35005_0","organism_name":"Thamnophis elegans","pub_gene_id":"116504238","description":"zinc finger protein 420-like isoform X1"}
+-ATG---------TTCATTGTTAGGAATATTCATGGAATACATGG-------TATTTTTT
+CCTTCTCCCTG-T---GTCA----------------------------------------
+---------GGAATTGG-TAGCGCTTGAGGA-----------TGTAGCTGTGTT-T--TT
+C-TCCG-TGGAGGA-GT-GGGCTCT--GCTGGATTCTA---AGCAAAAAGCCTTATACC-
+--------------------------AAGAG
+>35005_0:000c89 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"35005_0","organism_name":"Thamnophis elegans","pub_gene_id":"116502876","description":"zinc finger protein 883-like"}
+-ATG----------------CT-GGAAAACGCAAGGAATA--TGG-------C-------
+----CTCCTTA-G---GTGATGGATGGAAGATGGAGGATTC----TGACAAAG-----AG
+GCAGCAGCAC-CTTTGC-CAAAA--GAGAAA-----------AG-GGAAGTTG-------
+----CA-GAAAAAATGT-ATGGAAA--GCAAGGTTCTG---AGGAA---------AACC-
+--------------------------TGTTA
+>35005_0:000f7b {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"35005_0","organism_name":"Thamnophis elegans","pub_gene_id":"116502802","description":"zinc finger protein 883-like"}
+-ATGG---A-GGATTCT-GGCA-AAGAGGCAGCAGCACCT--TTG-------C-------
+----CAAAAGA-G---AAAA-----------GGGAAGTTGC-AG-AAAAAATGTATGGAA
+AGCAAA-GTT-CTGAGG-AAAACCTGTTAAC-----------AATTGAGCTGGA-G----
+---AAT-TGGTATA-GT-TTCCCATGTGCAGACACCA-----------------------
+-----------------------------AT
+>35019_0:0030dc {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"35019_0","organism_name":"Thamnophis sirtalis","pub_gene_id":"106549524","description":"LOW QUALITY PROTEIN: zinc finger protein 420-like"}
+-ATGA---TAGAGCACT-TGCC-ATCAGTCAAAAATGAAA--TTG-------G-------
+----A-----------GAA------------AGGATGTTCC-AA-TGTCAATGG--GGAG
+TCCAAA-GTC-CTGAGG-AAAAGCAGTTAAA-----------AGTAGAGCCAGA-A--AT
+A-GCCCTTGCTTTT-----CATCAT--GTAGATAACAAT-GCG---------------C-
+--------------------------TTCTG
+>35670_0:0018a2 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ENSNNAG00000001678.1","description":"Zinc finger protein 883-like"}
+-ATG-------TGTTCATTGTTAGGAATATTCATGGAATA--------------------
+------------------------------------------------------------
+---------TGATTTGG-TATCATTTGAGGA-----------TGTAGCTGTGTT-T--TT
+C-TCTG-TGGAGGA-GT-GGGCCCT--GCTAGTTTCTG---AGCAAAAAGCCCTGTACCG
+AGAGGTCATGCTGGAAAACAAGAGGAACGTG
+>35670_0:00193d {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ENSNNAG00000001712.1","description":"C2H2-type domain-containing protein"}
+-G------AAGAGGTCA-TGCT-GGAAAACAAGAGGAACG--TGG-------C-------
+----CTCCTTA-G---GTAA-----------GGGA--TTAT-TG-TGTTCAAGG--TGTG
+GCAAAA-CACTCTTTGA-TGAATCTGGATTA-----------TGTGACTGTGGC-G--AA
+A-GCCC-TGCTGGA-GA-GAAACAA--GATGAAAGCAG----G---------------C-
+-----------------------------AA
+>499056_0:000e47 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"499056_0","organism_name":"Ahaetulla prasina","pub_gene_id":"131193426","description":"zinc finger protein 678-like isoform X1"}
+-ATGG---GAGGAG-CT-GGAT-GGGG-AGGGGAGGAGCT--AGAAGA---GC-------
+----TTCC--A-G---GTTG-------------------------GGCTCT-GC--AAAG
+TCTTGC-CTG-GGGCAG-TTCTGAGAAGGGCG-ATCCACGTGCGTGGCTGGAAAGG--AA
+GGGAG------GGA-GG-GA----G--GGAGGGAGGGAGGGAG---------------C-
+--------------------------G-TGG
+>499056_0:000e51 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"499056_0","organism_name":"Ahaetulla prasina","pub_gene_id":"131193418","description":"zinc finger protein 493-like isoform X1"}
+-ATGG---C--TGC-CA-AACC-G---GCGGGGAGGAAAG--GGG-GAGATCC-------
+----CTCCCGT-G---ATCT---GTTGTTTCGGGGAGTTGC-------TCAAGA--GGAG
+CCGC---CTC-CGGAGAGAGCATCGG-ACAC--------TCTCATGGCCTCGTC-TTCAT
+C-TCC-----TGGA-------AC-T--TCAGG--TCTT---TG-----------------
+---------------------------TAAT
+>499056_0:000e9c {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"499056_0","organism_name":"Ahaetulla prasina","pub_gene_id":"131193434","description":"gastrula zinc finger protein XlCGF57.1-like"}
+----------ATGGCCT-TGCC-TTC-ATCTCCTGGAACC--TCG-------G-------
+----TTCTTTGTA---GCAG-----------AGGA--TTAAGAGCTGTTCAAC-----TT
+CCAACT-CAGGAATTGA-TATCGCTTGAGGA-----------TGTAGCTGTGTT-T--TT
+C-TCCG-TGGAGGA-GT-GGGCCCT--GCTGGATTCTG---AG---------------C-
+--------------------------AAAAA
+>499056_0:000fb2 {"pub_og_id":"1000114at33208","og_name":"zinc finger protein 420-like","level_taxid":33208,"organism_taxid":"499056_0","organism_name":"Ahaetulla prasina","pub_gene_id":"131193429","description":"zinc finger protein 345-like isoform X1"}
+-ATGG---A--TGCTCA-GGC--G---GCCGGAGGGACCG--GGG-GCGATCC-------
+----CCCCCAG-G---AGCC---GTTGTTTCGGGGCGTTGC-------TCAGGA--CGAG
+CCAC---CTC-AGGAGGGAGCATCAG-ACAC--------TCTGATGGCCTTGCC-TTCAT
+C-TCC-----TGGA-------AC-C--TCGGT--TCTT---TG-----------------
+---------------------------TAGC

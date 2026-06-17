@@ -1,0 +1,60 @@
+>107213_0:000322 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107213_0","organism_name":"Diabrotica balteata","pub_gene_id":"SMARCA5","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGTCA---C-------AAA-----CTGAAGGCTCGACAG-AGGC---GAGCGTAAGTGC
+C--TC-------AGAACCAATGGA-G------------GAA-GCAG--AA-AACTCAGAA
+T-TGG-GTCAAAA-TG-------AATCTT----CTTCA-GATACTACC-----TCC-AAG
+G---GTGAAG-ATTT--TGAGATAAAAGTGGCT--TCTG---AT-AGA
+>107213_0:002a34 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"107213_0","organism_name":"Diabrotica balteata","pub_gene_id":"DIABBA_LOCUS12355","description":"SLIDE domain"}
+ATGGCA--AG-------ATA-----TCG---TGCACCTTTTCATC---A-G---CTAAGA
+ATTTC---------TTACG-GCACCA------ACA---AAG-GCAA--AA-ACTACATGG
+A-AGACGACGACA--G-------GTTTTTG---GTGTG-TATGTTGC-------AC-AAG
+T---TGGGTTTCGAT---AGAGAAATCGTCTAT--GAAGAGTTG-AGA
+>1086592_0:0014a8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1086592_0","organism_name":"Cataglyphis hispanica","pub_gene_id":"LOC126852237"}
+ATGTCC---A-------AGC-----CAGACGAAAATGCGG-ACAC---TGG---CGATAC
+C--GG-------AG---ATAACTCGA---A-CGGGTCTTCG-GCAG--AG-AC------C
+A-CGTCATCGAGG--------G-GTGGCG----ATTTT-GAGACGAAA-----CTC-GAG
+A---CCGATCGCAGC--AAACGAT-TCGATTACTTACTGAAAC---AG
+>108790_0:000cc6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108790_0","organism_name":"Phymastichus coffea","pub_gene_id":"131664477","description":"lymphocyte-specific helicase-like"}
+ATGATG---G-------ATG-----TCG---AGGTGAAAGTCATT---A-G---AACAGA
+TTCGCCGGTGTCGGGTGCGTGCTCCG------AAA---AAG-ATGA--GA-AA---ATAA
+A-AATCGTCCCGA-AG-------GAAAAT----ATTAA-TAGGGAGA-------TC-A--
+----TGGATATCGTG---GAAGACTCAGGCTTT--TCT-AG--C-ACC
+>108790_0:0019dd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108790_0","organism_name":"Phymastichus coffea","pub_gene_id":"131668676","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATGTCA---A-------AGG-----AAGAAGAGAAT-------AC---AAG---CGATGC
+C--GG-------AG---AAAACTCCA---A-TGATTCCTCG-GCGG--AG-AC------T
+T-CGTCGTCACGA-GG----CG-GTGGCG----ATTTC-GAGACAAAG-----CTT-GAA
+A---CTGATCGCAGC--AAACGAT-TCGAATTCTTGCTCAAGCAAACT
+>1088129_0:000e3b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1088129_0","organism_name":"Rusa alfredi","pub_gene_id":"GCA_038501445.1:g3644.t1"}
+ATGTCG---T-------CCG-----CGGCCGACCCT-CCG-CCAC---CCC---CGCCTC
+C--CG-------AG---AGCGCGCCT---TCCAA------G-CCCG--CA-GC------C
+T-CGGCCGCCGGC-AG----CG-GGAGCA----ACAGCAGCAACAAAGGCGGCCCC-GAG
+G---GCG-TCGCAGC-----CCAG-GCGGCTCCCTCC-GTGGCC-AGC
+>1088129_0:003204 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1088129_0","organism_name":"Rusa alfredi","pub_gene_id":"GCA_038501445.1:g12805.t1"}
+ATGGGA---C-------AGAGTATTCTGACATCT-----T-ACTC---A-G---TAAAGC
+C--TC-------C-ACCCTCTGTCAC------------ACA-GCGC--AA-CAAACAGCC
+T-TGGCATCCAGA-TG-------AGGATG----ATGAA-GAGTTTACT-----GCC-AAT
+G---AGGATG-AAGC--GGAGGATGAAGAGGAT--ACCATAGCA-GCT
+>1088129_0:004d9e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1088129_0","organism_name":"Rusa alfredi","pub_gene_id":"GCA_038501445.1:g19871.t1"}
+ATGGAGCCGG-------ACA-----CCGCCGCAGTGGCGG-GCAC---C-G--TGGCAGC
+C--TC-------TGATGCGACCGCCG------CGA---TCGTGCTC--GTAGAGGAC---
+--GATCAGCCGGG-GC--CGTCCACCTCTAAGGAGGAG-GGAGCGGCC-----GCC-GCG
+G---CCA------------------CCGAAGCC--ACCGTGGCC-ACG
+>108914_0:0020cb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108914_0","organism_name":"Gerris lacustris","pub_gene_id":"BRAKERPZDG00000010065.1"}
+ATGAAA---GGATACTTACC-----TGGACGTA-TTGAAG-AATC---AG----CTAAAA
+T--GA-------TG---G-TATTCTT---T-TGCATACT-----TG--AA-GA------A
+T-CGATTGCTT---TG----GG-GGATCG----TATCT-TGGTCTTCT-----CACAGAG
+T---CTGTTCACTCT--TAACTTG-ATGGAAGA--ATTGTTGC---AA
+>108914_0:003d60 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108914_0","organism_name":"Gerris lacustris","pub_gene_id":"BRAKERPZDG00000017099.1"}
+ATGGCA---G-------AGC-----CCGAAGAAAGTATGG-ATACCGCTGA---GAATTC
+C--AA-------TG---ATGAATCAGGGGA-GGAGGATACG-ACACCTGC-AC------C
+A-AAGCTCCCAGGAAG----AC-CTGAGG----ATTTT-GACAAGAAA-----ATT-GCT
+G---TTGACAGGAGC--AAAAGAT-TTGATTA---------------C
+>108914_0:003db6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108914_0","organism_name":"Gerris lacustris","pub_gene_id":"BRAKERPZDG00000016765.1"}
+ATGTCT---A-------AAC-----TAGA-GTTA---CCT-CATC---CTA--ATTCTGA
+T--TC-------TATTGCTTCTACAG-------AC---TCT-GGT--------TTTATGG
+AAAATAACCCCTC-TGTTAATG-ATAGTA----TTGCT-GGCTCGAGC-----AAA-GCA
+GGCTCAGTTTACAGC--GA----T---GTGATT--GAAGATGAA-ACT
+>108931_0:0006cc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"108931_0","organism_name":"Nilaparvata lugens","pub_gene_id":"111050423","description":"lymphocyte-specific helicase-like"}
+ATGGAG---A-------ACA-----AAGAAGTGGTGGAAG-AATC---AAG--TGACAGC
+G--GT-------CGATTCT--CTCCC------AGT---TCA-GCTG--GT-GATTCA---
+--AATCTGCCAGT-TG-------ATTTAT----TTGAT-GATGCTGCC-----CAC-ACA
+G---TCGATAGCATTAATGAGG---TCGGTGAC--GAAGATTCC-ATG

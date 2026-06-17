@@ -1,0 +1,72 @@
+>104508_0:001d6b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104508_0","organism_name":"Euphydryas editha","pub_gene_id":"EEDITHA_LOCUS7740"}
+ATGTC-------------AC--------AACCA-----GAA--G--AA-CCGA--TGGAT
+GCTGCAGATGTGGGTG-----------ATA--ATTCTAA-----TGCTTCC-TC---GAG
+--T--GA---CA--CG---------CC--GT----CT---TCCAG-----AGGA-AAAGA
+AGGA---G----ATTTCGA-AACTAAAATTGAGACAGATC--GATCTAAGAGATTTGATT
+TT-----TTGTTG
+>104508_0:002b95 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104508_0","organism_name":"Euphydryas editha","pub_gene_id":"EEDITHA_LOCUS10675"}
+ATGTTAAG-CGAAATAAAGACGGAAGAAGGCGGCGTG------A--TCCCGGTG--GTGA
+--CGCGACCGGCGG-A-------GC-TGCC-----CGAG-TTCGAGC-----AC---GAG
+GAGCGGC-C-----GC---------CCGCCG----TCT--ACC-------GGGA-CGTGC
+CCAC---GC-CGCTGCCGG-CCTTCCTGTTCA---------------CGG---C-----T
+----------CAG
+>104688_0:002ba5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104688_0","organism_name":"Bactrocera oleae","pub_gene_id":"106617884","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATGTC-------------CA--------AAGAA-----GAA--G-----------TGAAA
+GCTGAAGTAATGGAAG--CTA--AC-GACA--ATTCGAA-----TGAAACC-ACTTCGGA
+--G--GC---AA--CA---------AC--TT----CG---TCTGC-----TGAA-AAGGA
+AGTA---G----ATTTCGA-CAACAAGATTGAAAATGATC--GAGGCAAACGTTTTGATT
+TT--------TTG
+>1047088_0:004b82 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1047088_0","organism_name":"Arvicola amphibius","pub_gene_id":"119802160","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTC-------------GT--------CGGCG-----GCC--G--AG-CCTC-------
+-C----------GCCG--CCC--CC-GCCT---CCCGAG-----AGCG-CG-CCTTCCAA
+--G--GC---CG--CG---------GC--GGCGGGCG---CCGGC-----GGGA-GCGGC
+AACA---A-----AGGCGG-CCCCGAGGGCGGCGCGGCGCCGGCGGCC-CCGTCGTGTGC
+TTCGGGCGCGGGG
+>1047088_0:00510b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1047088_0","organism_name":"Arvicola amphibius","pub_gene_id":"119804846","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGA-------------GCCGGA-CACGGCCACAGAGGCA--G-----CCACCGTGGCA
+GCCTCGGATGCCAGAG-----------CCAC-AATCGTG-----GTCATAG-A----GGA
+--TGAGC-AGCCCGGG---------CC--GT----CC---ACCTT---TAAGGAGGAGGG
+AGCG---G----CTGCCGC-CACCACGGAAGC--CACCTC--GGC---------------
+------C---ACT
+>104711_0:00118d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104711_0","organism_name":"Lamellibrachia satsuma","pub_gene_id":"LSAT2_011052","description":"hypothetical protein"}
+ATGAACAT-TATCATAGAGCTGAAGAAATGCTGCAAT------C--ACGCCTTC--GTAG
+--TGCGACCGCCAG-AT------GC-TGCT-----GAT-----GACC-----AC---AAG
+GA-CGGG-T-----CC---------AC--AG----CCT--TCCTA-----GTGC-GACCG
+CCAGAT-GC-TGCTGATGA-CCACAAAGACCC---------------CTT---C-----G
+--------AGGTA
+>104711_0:003bc6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104711_0","organism_name":"Lamellibrachia satsuma","pub_gene_id":"LSAT2_023285","description":"hypothetical protein"}
+ATG---------AGTG---------G-----ACCGTT------T--CT-CCTTG--TCAT
+GCCGCTGTCCACTA---------TC-GCCACCTGGCAGAACGAGTTCAAACTGT---GGT
+--TACAGTGTCT--CA---------AC--TG----TGTCAATAA------GATT-CGAGA
+GTAC---GA---GTGGTGT-CACCCAAGTAAC---------------AAGAGGTCGAAGT
+--------TCAAT
+>104711_0:005340 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104711_0","organism_name":"Lamellibrachia satsuma","pub_gene_id":"LSAT2_029675","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTC-------------GG--------AATCC-----GAA--T------CT-----GAA
+CCAGAAAGTCAGGAAT--CCTCTGC-TTCA--GATCAGC-----AGCCGCC-ACCACCAC
+--C--GA---CT--CTGATGCTTAAAA--AG----CC---TCCAA-----AGGGGCACGA
+GGAG---G----AACCTGG-AACTTCGGAAGG--GACCAA--GAT--AA--------ATA
+--------AAGAT
+>104711_0:00768c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104711_0","organism_name":"Lamellibrachia satsuma","pub_gene_id":"LSAT2_006216","description":"hypothetical protein"}
+ATG-------------GAGATAGG-GAGGGAGACTAG------A--CT-CCAAG--GAAG
+--GGAAGTAGACAGGGAGG----GA-GACTGGACTCCAAGGAAGGGAAGGAGAC---AGG
+--GAGGG-------AG---------AC--TG----GAT--TCCA------AGGA-AGGGA
+GGAA---GA-C-AGGGAGGGAGAC-TGGACTC--------------CAAG--GA-----A
+--------GGGAG
+>104759_0:000e10 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104759_0","organism_name":"Porites lobata","pub_gene_id":"PLOB_00042981"}
+TTTTTTCTTCTGCAGGCTGCTG-A-CAAGGCCACAAGGTTTAAT--TA-CCTGC------
+--TACAACAGACTGAGAT----------CTTTGCTCATTTTATGAACAC--AAC---AAG
+ATCAAAG-------AA---------AC--AG----CCT--TCCAGTCCTTTGAA-AATGA
+AGGC---A--------------CCGCAGTTTC--------------CAAG----------
+---------CAGA
+>104759_0:001b20 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104759_0","organism_name":"Porites lobata","pub_gene_id":"PLOB_00011455"}
+ATG---------CGTGAAGTTGGA-GATGGCTTCTTT------C--TA-CCTAC------
+--AGAAATTCACCAGAAAT----TA-TACCCATATCAATTACAGGGCATACTGT---GGT
+--TCTGG-------CG---------CC--TG----CATCAGCAG------GGGA-AGGGA
+GGGA---TT-C-TTGGTGA-TGACATGGGAT----------------TAG--GA-----A
+--------AGACT
+>104759_0:0021ef {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"104759_0","organism_name":"Porites lobata","pub_gene_id":"PLOB_00017734"}
+ATGCGGCG-AAACAGCGAATCGTCGCAATATCACGAT------GAAACTC-CTC--GCAG
+-AAGAGTTCGCAGG-AC------GCCTTCT-----CAT-----GAC-----------TTG
+GAAAGAC-A-----TC---------AT--AG----CAA--TGATA-----TTAA-AGTGG
+CCAGGTCGTTGGATGGTGT-AGAAAATGTACC---------------GAC---C------
+----------TCG

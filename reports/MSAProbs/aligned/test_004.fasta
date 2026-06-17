@@ -1,0 +1,72 @@
+>10212_0:000bcb {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"10212_0","organism_name":"Bugula neritina","pub_gene_id":"EB796_001803","description":"hypothetical protein"}
+ATGGAAGA--GTT-GATTGAGTTTA---T----CCGTC-ATG----AAAATGATCT----
+--TTTAGATC-------------------AGCATAT--G---------G--AAGAG-CGG
+---CAGGA-----GA-GGTGGAATG--TCT-T----C-T-GGCA---T----------GG
+CTT------CAG-----GT-CACACAC-----TTCGGTGGT--------GA----AAATT
+TCT---GGCCAAC--CTATTCTAG--CACC------T
+>137246_0:005b44 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"137246_0","organism_name":"Chiloscyllium punctatum","pub_gene_id":"chiPu_0023582","description":"Small EDRK-rich factor-like N-terminal domain-containing protein"}
+ATGTTGCTTTATT------TGT--ATAAT------------C----TGCA----------
+------------------------------CTT-T---G---------T--CTTTC-TTG
+ATCTTAAA-----CG-AGCTT-TTT--CAC------C-GTTAC----TGC---AGGAAAA
+ATGGAAGAGCCCTAA--AG-AA-CGA------G-GAGCTCTT-TCGA--TT----GCGAC
+ACAGAAGTCTTTA--GACAGAAAAA-GGCA-G--ATT
+>147828_0:0008a6 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"147828_0","organism_name":"Opisthorchis felineus","pub_gene_id":"CRM22_002224","description":"hypothetical protein"}
+ATGT------------------------------------------------------CC
+AGCGAGGACGCTTACTTGTCATTCAAACGTGCCTTT--GATGAGCATCG--TTGTG-AAA
+---TAGAC-----CG-TCTAT-ATG--ACC-G----CGT-GGCA---A----------AA
+CTT------GAA-GA--GG-CAAACGC-----CAGGGTTCTG-ACAT--AT----GTGAA
+ACA---GACAGGC--------AAC--CTTCCT--TTG
+>1529436_0:003edf {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"1529436_0","organism_name":"Anneissia japonica","pub_gene_id":"LOC117122914"}
+ATGGAAGA--AAT-CAAAAGACTAC---T----CAATC-TTT----ATCAAGAAAT----
+-----------------------------GGTAATT--G---------A--TTGTG-AAG
+---CTGAC-----CA-TGATG-ATG--CCA------A-G-GACA---T-----------G
+CAA------CCC-----AG-CTCAAAC-----TTTGAATCTC-AAAT--CA----GATTG
+TAT---GGCTGCC--CTATATTAC--CACCCTTAATG
+>154827_0:006a51 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"154827_0","organism_name":"Xyrauchen texanus","pub_gene_id":"127626465","description":"centriolar coiled-coil protein of 110 kDa isoform X1"}
+ATGATCAT--ATC---GAGAGAAATGG-A----GAGTT-ATG----AGCA----------
+------------------------------GTT-CT------------G--CAGTA-GAA
+CA-CTGAA-----CA-CGCTG-ATG--CCC-C----C-T--GCC---TGC---AG---TA
+CAC------CCCAAC--AA-CAACAG------G-GGGCGCTG-TCCA--CAATGCACTTC
+TAT---GGCAGGA--GACTGTTAC--AGCC-T--GTG
+>1606681_0:005ec9 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"1606681_0","organism_name":"Puntigrus tetrazona","pub_gene_id":"122333562","description":"uncharacterized protein LOC122333562"}
+ATGGACAC--GCT---CCCGTCTGACCCCGAATCCCCC-GAATCCAGCCT----------
+------------------------------GT------G---------T--CTGAGTCTG
+A--CGGGCTCCTACG-CCCCG-TTA--CCCGGCCCTC-A--GCCC---GC---CG---GA
+CAC---ATCCTCATC--TC-CAGCCCC------------GTC-TCAG--AGAT-C-----
+GGT---GACG---------GACA----GCT-G--TCA
+>163118_0:0007d1 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"163118_0","organism_name":"Coryphaenoides rupestris","pub_gene_id":"CRUP_002998","description":"hypothetical protein"}
+ATGCCAA---AAA---GGAGGCAGAGG-A----GAGG--AGG----TGCG----------
+------------------------------GCG-AT--G---------G--CAGAG-GAG
+C--CGGAC-----CA-CTCGT-CTA--TCC-A----C-G-CTCATA-TGC--GAG---TA
+CTC-------CCAAC--GG-CGTTGGC-----C-GGGCGCTA-CCGT--CT----CCTTC
+AGA---GGGTGTCCTCGCTGTTCC--CGCC-G--TCT
+>27706_0:000759 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"27706_0","organism_name":"Micropterus salmoides","pub_gene_id":"119889601","description":"centriolar coiled-coil protein of 110 kDa-like"}
+ATGCCTCT--GGG------GGA--TCGAT----TAGCATTGC----TGCA----------
+------------------------------GCA-G---G---------A--CAGG--GAG
+CTCCGAGC-----AG-AGAGG-AAG--CTA------C-GAGACA---TGG---AG---AA
+AGCCAAGGGCCCCAA--GG-AG-AGA------G-TGGTTCTG-TCTG--CT----GCTAC
+ACAGAGGACTCTG--GACAGGAAA----AA-G--AGA
+>27845_0:000ec5 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"27845_0","organism_name":"Fasciolopsis buski","pub_gene_id":"FBUS_07605","description":"hypothetical protein"}
+ATGAATAA--TATTCTAGTGTCAAA---T----TCT-T-TTG----AGCACGAAATGTCT
+CCAGAAGACCCGTATTCGACTTTCAGAACAGCCTTC--GAAGTTCAGAA--GTCTG-AAA
+---TTGAG-----CG-GCTTC-AAA--ATA-G----AGT-TTCC---G----------AG
+CTA------GAA-AA--GG-TCAACAC-----C---------------------------
+----------------------------------GAA
+>27848_0:001c8e {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"27848_0","organism_name":"Echinostoma caproni","pub_gene_id":"ECPE_LOCUS7316"}
+TTGCAGGA--TAC------GGC--TAAAT----TA------------GCT----------
+------------------------------CTT-TCGAT---------TCACACA--GAA
+CGACAAAA-----TTCTTCTT-ATT--TAT------C-ATCACA---TGA---TG---GA
+AACTT----ACCAAC--ACATG-TGG------G-TAA-TTTT-GCGAACCA----GAAAC
+CCGAAGGTCTTTC--ACCTGAAGAACTAGT-G--CTG
+>291819_0:0060c0 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"291819_0","organism_name":"Paracanthobrama guichenoti","pub_gene_id":"ENSPGCG00000004939.1"}
+ATGGCT----------GAAGACAGACGCA----CAGCC-GTG----GACA----------
+------------------------------GA------G---------A--CAGGAGGAG
+A--CGGACGC-GGCA-CACAG-ATG--CTCTTC-TGC-A--GCGCG-TGC---AG---GA
+CA-----TTCTCAAC--AA-CATCCAC------------CTG-AAAA--AGATGCA-GAA
+TGA---GTCTGATAACGCAGTCAC---GTC-C--ACA
+>291819_0:006ba3 {"pub_og_id":"1000128at33208","og_name":"Centriolar coiled-coil protein","level_taxid":33208,"organism_taxid":"291819_0","organism_name":"Paracanthobrama guichenoti","pub_gene_id":"ENSPGCG00000003624.1"}
+CTGAGAAC--AGA-G-AAAGTCAAACAC-------------C----TGCG----------
+------------------------------TCA-A-------------A--CCG----TA
+---CAAGA-----CA-CGCAA-GAGTTTAT-T----C-G-GTCATTCAGCACTAA---TG
+CTC------CTCAAAGAAA-CGACCGACTGTCA-GAGCAAGATCTGT--CTCTGCAAGAG
+CGC---GTCAGA--GCTCAGTTAC-----------GT

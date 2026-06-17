@@ -1,0 +1,1111 @@
+File: board_0.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 72
+Exact Matches (EM): 14
+Column Score (CS): 0.467
+Alignment:
+ATGCCAGTGAATTTCCAAGAGGTTGCTGCA
+ATGCCGGAGAGTGCTGGGAATGTGGCCTTT
+ATGCCAGTGAATTTCAAAGAAGTTGCTATG
+
+File: board_1.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -72
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+TATTTCCCAGATGACCAAGCGCCTGTTCTG
+CTGGGTGATGGGCAGGACATGCAGATGCAA
+TATTTTCCAGAGGATCAAGACCTGATGTCG
+
+File: board_2.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -80
+Exact Matches (EM): 7
+Column Score (CS): 0.233
+Alignment:
+GATCCAGACCAAAGTATCCTGTACAACAAG
+AGTTCTGAGCAAGAAAAACAAACAGGGTCA
+GATATAAATCAAAGGAGTCTCTACGAAAGT
+
+File: board_3.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+AGCATC---ATCACCCAGGAGCATGCTGGT
+TCACCGGG-ATTAGC-AGGAG-AAGCAGTT
+GGCATGCAGGAGAATGCAGG-TGGTGGGCA
+
+File: board_4.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 27
+Sum of Pairs (SP): -100
+Exact Matches (EM): 5
+Column Score (CS): 0.185
+Alignment:
+AA-ACAAATGAATGAGAATAAGGAG-G
+CAGTGCCTTGA--GAGAAGAGAGACTG
+ATCCATGAGAAGAAGGAAGATGTGTTA
+
+File: board_5.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -88
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+CAGACACAAAAATCTGAGCAAAAGCAACAA
+AATCATCACAGGGCTGAGAAGGAGCTGGAC
+CAAAACTATAACCAAAATCAACAAACTGGA
+
+File: board_6.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 2
+Column Score (CS): 0.067
+Alignment:
+ACTGGGATGTCACTGGGATTAGCAGGCGAA
+CACCACCTATCAAAGAGAAGGGCTAGCGCC
+ACATCCCCGGGCGCGGCGGGCAAAGTGGTT
+
+File: board_7.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 56
+Exact Matches (EM): 12
+Column Score (CS): 0.400
+Alignment:
+ATGTTCAAGTACCA-ATTGTTTGTTTGT-T
+ATGCGGATG--CCAGTGAATTTCAAAGAGG
+ATGCGGATG--CCAGTGAATTTCAAAGAGG
+
+File: board_8.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -80
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+TATCTAGCAGGGGACAGGCAGATCCATGAG
+GCGGTGCATTTCCCCGGCGATCAAGGGCCG
+GCGGTGCATTCTCCCAGCGATGAAGGGCCT
+
+File: board_9.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 40
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+AGGAAGGAAGGTGTTCTAGGGCAAA--ACT
+CTGCTGGATCCAGATCAAAG--AATCCTGC
+CTGCTGGATCCAGATCAAAG--AATCCTGC
+
+File: board_10.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 8
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+--CAGCAAAATCAACAAATTGGAAC-ATCC
+AACAGCATCATGGCGGAGAATGATG-A--G
+AACAGCATCATGCCGGAGAACGATCGAA--
+
+File: board_11.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 24
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+GAC---ATGGTGGGTGACGTGGTTTCCTTG
+CTGGCCTTTCTGGGTGATGGGC--AGGCAG
+TTGGCCTTTCTGGGTGATGGGCA--GGCAG
+
+File: board_12.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 40
+Exact Matches (EM): 10
+Column Score (CS): 0.333
+Alignment:
+TTTGAAGGAGGAGAGCCAGCTGTGAAGCAT
+GTGAACGAAGGGGATATGCAGATGCAAAGT
+GTGAACAAAGAGGATATGCAGATGCAAAGT
+
+File: board_13.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 29
+Sum of Pairs (SP): -52
+Exact Matches (EM): 8
+Column Score (CS): 0.276
+Alignment:
+ATG--CCGGA-GAACGATCGGA-ATTTG-
+ATG--CCAGT-GAA-TTTC--A-AAGAGG
+ATGAAAGGGAGGGACGGGGCGAGACAACG
+
+File: board_14.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 27
+Sum of Pairs (SP): -124
+Exact Matches (EM): 3
+Column Score (CS): 0.111
+Alignment:
+CTGGGTGATGG--GCAGGCAGATGT--
+CA---T-TTCC--CC--GGTGATCAAG
+TTC----TTGCAGGCAAAGTCAAGAAC
+
+File: board_15.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -168
+Exact Matches (EM): 1
+Column Score (CS): 0.033
+Alignment:
+GAGGATATGCAGGTGCAAAGTTCTGAGCAA
+GATCCAGATCAAAGAATCCTGCACAACATC
+AAAGAGGAAGCGAGGCTGTTGCAAATGCCG
+
+File: board_16.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -168
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+GACAAA--CC-----ATCACCGGGATTAGCAA
+ATCATG--CCGGAGAATGAT-GGGAAT--GCC
+GTGAATTTCAAAGAAGTTGCTATGTT--TTTC
+
+File: board_17.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -176
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+GCAATTTCCCAGTGCCTTGAGAGAAGAGAG
+TTTCTGGGTGATGGGCAGGCAGATGTGAAC
+CCAGAGGATCAAGGACTATTGTTGGATGTA
+
+File: board_18.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+ACGGTGCTAAATCATCGCAGGGCTGAGAGG
+GAAGAGGATATGCAGGTACAAAGTTCTGAG
+GATCAAAGGAGTCTCTATGAAAGTGGCATG
+
+File: board_19.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -80
+Exact Matches (EM): 7
+Column Score (CS): 0.233
+Alignment:
+ATGC-CAGTGA--ATT--TCAAAGACATGG
+ATGC-CGGAGTCCTCAGGTGAGAGTGAA--
+ATGGACACTGCCATTCCTTGTGT-GGAGGC
+
+File: board_20.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -168
+Exact Matches (EM): 2
+Column Score (CS): 0.067
+Alignment:
+TATCTCCCG-GATGGTCAAGGG-CCTCTGT
+AAAGA-----CTT--TCAGCCCTCCTCTGA
+TCCCGGGGTTCTGGCA-AAGGCACAGTCCG
+
+File: board_21.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -192
+Exact Matches (EM): 3
+Column Score (CS): 0.094
+Alignment:
+GAACCGGATCCGAGAACCTTGT-ACAAGA-GC
+ACTGCT-GCCAGCCAGAGGCCTGGA-GGACCA
+AAGCGAATCTGCA-AATCTCAGAGTCCGA-GG
+
+File: board_22.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -184
+Exact Matches (EM): 1
+Column Score (CS): 0.033
+Alignment:
+ATCATGGAGGGTGACGGACAGGCAAATGAG
+GGAGAGTCCCACACCCTGCTGGGCCTGGAT
+ACATGCAATGAATGTGGGAAAACCTTTGCC
+
+File: board_23.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -136
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+AA--CAAAGAAGGACTCCA-GACACAACGA
+-G--GAGACA--CTCTGCAGGTCTCTGGGA
+CAGGCTTCGAACCTTTTGGCGCATAA--AA
+
+File: board_24.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -112
+Exact Matches (EM): 6
+Column Score (CS): 0.188
+Alignment:
+G-AGCAAAAGCTGC-AAACCAGGACATCACTG
+GGAGACTCTTCTGGGA-CACTGAAAG-AAGAG
+ATCCATACAGGTGAGAAGCCAT-AT-AAATGT
+
+File: board_25.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -128
+Exact Matches (EM): 5
+Column Score (CS): 0.156
+Alignment:
+G-GGTTAGCAGG-AAAAGATGACCCCTTGTGT
+ACCGT-GGATG-AAGAGGATGGCGGTTTGGAA
+T-CACACTGTGGGAAAAG-CTTCACTGAAAGG
+
+File: board_26.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -136
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+TTTGAGAAAGGGGAA-AGCGTTGTG---A-AT
+GGA-TG---GCGGCA-GCGCTTCAGGAAT-GC
+TCC----AACCGTAACAGGCATCAGAGAACAT
+
+File: board_27.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -96
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+ATGTTGCCGAGAAGAGGGGAA--ATGT-TG
+ATGTCTGCCAGT-GACCACAG--TGCTATC
+ATG-----GACA-CTGCCGTTCCTTGTGTG
+
+File: board_28.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -72
+Exact Matches (EM): 7
+Column Score (CS): 0.233
+Alignment:
+TCTCA-GTATAATGAGAAAGGACCAACT--
+TTCAA-CATGGATGCC--TGCA-GAAGATT
+TCCCAAGATCTATG-CAAAGGCGCAGTTCA
+
+File: board_29.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -120
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+GTG--AATCA-TCACACAGCAGAGAGGCAT
+TTC--T--CT-TCTCAGA-GAGTGAAGGAA
+AAGCGAATGTATAAATCT-CAGACTGC--A
+
+File: board_30.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 28
+Sum of Pairs (SP): -104
+Exact Matches (EM): 6
+Column Score (CS): 0.214
+Alignment:
+GGAA--ATACTGT-AGCAAAGAA-A---
+---C--TGGGTG--AGGACAGAACTGGC
+ACATGCAATGAGTGTGGAAAAAACTTCG
+
+File: board_31.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -168
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+ACCGTTCCTTGTGCAGAAGC-TTCCC-AGAAT
+-GGGCGCCAGCATTTCAGGCAGTTCTGCT-AC
+CAGGCTTCGAACCTTTTGGCACA--TAAAAGA
+
+File: board_32.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -136
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+CTTGCCAAAATCACAGTCCGCAAG--CGA-
+AA--GGAGGCCGAGGGGCCCCAACATGCT-
+AT--CCAT----ACAGGCGAGAAACCATAT
+
+File: board_33.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): 24
+Exact Matches (EM): 11
+Column Score (CS): 0.344
+Alignment:
+ATGCCGACTCAGAACAATTCCACTGCC---TG
+ATGCCGACTCAGAACAATTCCACTGCC---TG
+ATG---TTTCTCATTAAATGGA-AGGGCAAAC
+
+File: board_34.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 24
+Exact Matches (EM): 9
+Column Score (CS): 0.300
+Alignment:
+CATAAACGCCAAAAAGTAGCGAGCAGACCA
+CAAGAACGCAAAAAAGTAGCGAGCAGACCA
+ATAAAAAGCACCTGGGAATCTATTGACAAA
+
+File: board_35.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 32
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+AAAAATCTTATTCCAATGGCCAT--AGAAA
+AAAAAGCTTATTCCAGTGGCCAT--AGAAA
+TTAAAA--AA---CTATCCCGATTTACTTA
+
+File: board_36.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 32
+Exact Matches (EM): 10
+Column Score (CS): 0.333
+Alignment:
+TTTAAGTATGAATTCGGCAGGGAACTGTTT
+TTTAAGTATGAATTCGGCAGGGAACTATTT
+TATGTGATATACTTAGAACTTCGGCACTGT
+
+File: board_37.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 72
+Exact Matches (EM): 13
+Column Score (CS): 0.433
+Alignment:
+TATATTAAATGGTATGGCGAAA--ATTTAA
+TATATTAAATGGTATGGCGAAA--ATTTAA
+GAACAAATA--GAAAAGATAAAGAATATTA
+
+File: board_38.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 88
+Exact Matches (EM): 13
+Column Score (CS): 0.433
+Alignment:
+AATTCTTGGGAAACGCTCGACAAAGTCGAT
+AATTCTTGGGAAACGCTCGACAAAGTCGAT
+TCCTTTGAGGACTTACTTAGCGAAGCAAAT
+
+File: board_39.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 40
+Exact Matches (EM): 12
+Column Score (CS): 0.400
+Alignment:
+ACATACCCCTATTTACTAAA--AAG-TTT-
+CCATACACCTATTTACTAAA--AAG-TTT-
+ATATTGCC---TAGAGTTAAGGAAGCTAAA
+
+File: board_40.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 104
+Exact Matches (EM): 15
+Column Score (CS): 0.500
+Alignment:
+GTAAAACTAGAGCTAAAATACGGCGAAT--
+GTAAAACTAGAGCTAAAATACAGCGATT--
+TTAAATCTTGT--AAAACTACACATAATGC
+
+File: board_41.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 64
+Exact Matches (EM): 15
+Column Score (CS): 0.500
+Alignment:
+ATGGATGAGGTTGATGAGGAAACTGT---A
+ATGGACGACATCGTAGACGAAACGGA---T
+ATGGAAGA---TCTCGACGAAACGGATACT
+
+File: board_42.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -120
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+GTTC-GGAC-AGTGAATAAC-GGATCTC-G
+ATAG--AAG-T-ACAAGCGG-GGAATAGTG
+GAAGTGCAGGAAAGTAATAGTGGAAGCCG-
+
+File: board_43.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -152
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+---AGA-AGA--G---TGACAGGAGGAAAA
+CGTAAA-AGA--CGTATCACTGGTGGAAAA
+AAGAGACGTGTTACTGGTGGAAAAC---GA
+
+File: board_44.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -144
+Exact Matches (EM): 1
+Column Score (CS): 0.033
+Alignment:
+AACAAAAAGGCAAAGTACTCTGCACCTAGG
+ATTGCTGCCATAAAGATGAAGTATTCAAAA
+GCAGCTAAAACGGCGAAGTATTCACGACTC
+
+File: board_45.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -144
+Exact Matches (EM): 2
+Column Score (CS): 0.067
+Alignment:
+GTTTCGCTGTATTATC--CTTGCCAGCACA
+CTTTATAATTCTAATG--TTATTCACC-CT
+CACAAT-AGTAATGTCATCAACCTTTGTG-
+
+File: board_46.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -144
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+ACCAA----ACA---ATTTCAGTGCTGTAA
+-GCAC----AC--------GACACGAAAAT
+CACAACACGACAGCCTTTCGT-TGCTCAAA
+
+File: board_47.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -216
+Exact Matches (EM): 2
+Column Score (CS): 0.067
+Alignment:
+CCAAATGATGTGAACTCCATGCGCCGCGAA
+AAAGTTACACCAAAGCACGTTATGCATATG
+GTCACACCAAATCAAGTCGCAAAAGTTCGA
+
+File: board_48.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -144
+Exact Matches (EM): 5
+Column Score (CS): 0.156
+Alignment:
+ATGCCCGGC-GGCCGT-CTAGTCCGGTCCGTT
+ATGAGCTCGAT-CCAC-CTCATGTTTACACCG
+ATGTGTGATTGTTGGAGCGGTGTCGGTC-G-T
+
+File: board_49.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+CCGTTG---GACGTCAAGCCAAG-ATTGGT
+TTCAACTCAGACGAC--GCGTA---TTCTT
+GTGGTGATTAAGGTGGCTTCCTGCGCTGC-
+
+File: board_50.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -176
+Exact Matches (EM): 2
+Column Score (CS): 0.062
+Alignment:
+GTTT-TTGGGGCACTCGAGC-CGGTGAGTCGC
+CCATGGTGGAA-GCCCCTAG-TTCAACATCAG
+TGCCGTCGCTCCGAGCG-GCCCGTAATA-GAG
+
+File: board_51.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -128
+Exact Matches (EM): 6
+Column Score (CS): 0.188
+Alignment:
+TGCGCCGCTC-CGGTGTCGGTGATTAAGGT-G
+G-AGACGTTAGTGTTCCAGG-ACGAAAGTGGG
+GC-AGCGGACG-GCCTCACGGAAGGTCGACCG
+
+File: board_52.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -72
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+GCTTCCTGCGCTTCGCTCGCCGGACTCGTA
+CGTCTTCCCGGTGGGGCGACTCTCGCCGAC
+CCTCTCGCCCGCGCCCTCTCCCGCGCCTTC
+
+File: board_53.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -192
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+----ATAGCT---GCGCT-GAT-GGCGCGG
+CGGAAATCCAATTCCCG--GAT-GCGGCCG
+GCCCG-CGCCTCTTGCACTCCCTCGCTC-G
+
+File: board_54.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -104
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+CCGGACGCGGACGGCCTCACGGAAGGTCGA
+GGGGAGGGGTCTCGCCGGAAGCTTGATAAA
+GCTCGACCGCTACGTGGAATTTTTGACGAA
+
+File: board_55.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -128
+Exact Matches (EM): 5
+Column Score (CS): 0.156
+Alignment:
+ATGGAGCCTGCTGG--CGAAGTTTACCAGACT
+ATGAGTTGTG-TCTATGTAA-ATAAAAATATA
+ATGAACTACACGAAGTTG-AAACTTCTA-TTG
+
+File: board_56.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -152
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+TTCTTCTCGC-TTACTGAAA-ATGTTAGATTT
+GTTT-ATAGCGTTGTA-GTTCTATATCTATTA
+ATTAGGT-CGGTCGGTAGTAGCCGTTACG-GG
+
+File: board_57.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -136
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+GTAACTTCACAGGACGAA---AGT-GGGCG
+-AGGGGACACA-TTGGTTCC-TGT-GAGGT
+ACGA-AAGTG-GGTGGTATCCTGGTGGAGC
+
+File: board_58.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -184
+Exact Matches (EM): 0
+Column Score (CS): 0.000
+Alignment:
+GGTTTGACTCTCGCCGACCGGAAACCTAAT
+ACTGCAGTTTTTTGTGGAAGAGGAGTACAT
+CTCTCGCCGACCGGAAACCCAATTCCCGGA
+
+File: board_59.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -152
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+TCCCG-GATGCGGCCGC-GGGGATCTCACCGG
+--AGTTGTTGCAGGACGAAAGTGGGCGGTATC
+TGCGGCTGTGCGGGGGGATCT--CGCCGGAAG
+
+File: board_60.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -48
+Exact Matches (EM): 8
+Column Score (CS): 0.267
+Alignment:
+AAGCTCGATAAACGAGCACA-TCC---GCC
+CCGGTGGT-----G-CGACACTCG---CCG
+CT--TGGT-AAACGAGCACATCCGCTGCCG
+
+File: board_61.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+TCGCCCGCGCCGCAAAATTTGGCACCGCGA
+CCAATTCCCGGATGCGGCTGCGCGGGGGGA
+CCCGCGCCGCAAAATTTGGCACCGCGAGCG
+
+File: board_62.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -8
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+ATGATAGTAGGTACTCACGCA-TCCCG---
+ATGGCTGGCGCTACTTACGCA-TCGCG---
+ATG--AGTTGGAA---AGGCAATGGGCAAG
+
+File: board_63.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): 8
+Exact Matches (EM): 10
+Column Score (CS): 0.312
+Alignment:
+GTGC--GTTCATCCCAAAACTTCTCCCAAAAG
+GTGC--GCTCGTCCCAGAATTTCTCCCAAAAG
+TCCCTCGTAGAATCGATAAC--CATGGAAGAA
+
+File: board_64.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 40
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+GAGGATCTGTTCTTGATGCGGAGCAC-GCT
+GTGGATCTGTTTTTGATGCGGAGCAC-GCT
+GAAGAA-TGGAGTAGTGAGCAAAAACTGGA
+
+File: board_65.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 0
+Exact Matches (EM): 8
+Column Score (CS): 0.267
+Alignment:
+GTGCTGAGAGTGCGGGGAAGCGTGCCGCCG
+GTGCTCAGGGTGCGCGGCAGCGTGCCGCCG
+GTCCGATCGCGGCAGGCCGCAGTATGCGGC
+
+File: board_66.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 48
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+CTGCTACTGGCTGACACGCCGGTCG-ACAT
+CTGCTGCTGGCTGAGACGCCGGTCG-ACAT
+GAGCCAC-GCGATACTCACGCGTCGCGGCG
+
+File: board_67.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 96
+Exact Matches (EM): 15
+Column Score (CS): 0.500
+Alignment:
+CTGTGCTCCGAGGCGGAGCTCTTGGC-GAT
+CTGTGCTCTGACGCAGAGCTTTTTGC-GAT
+GTGCGCTC-GTCCCAGAATTTATCCCAGAA
+
+File: board_68.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -96
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+AAACCGCTGCTAGAGCTGCCCAGCCGCTCC
+AAAGAGGCGACTCCGCCGGCGGCGCCCAAC
+GTAGAGCGGTTTTTGATGCGGAGTACGCTG
+
+File: board_69.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -112
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+ATGTGCC-ACAACTATGATTTGA-GATG-C
+ATGA----ACTTCAAGCTCGAGC-GAACTC
+ATGTTGGTTGGTGATACTGATGATGAA--A
+
+File: board_70.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -144
+Exact Matches (EM): 2
+Column Score (CS): 0.067
+Alignment:
+TCGAATGGTTTTCCATATATTATTATATCT
+ATGGAGTCTAGGCTCCATCCAAATATGTTA
+ACAGCTAATTTTACTCACGCATCGCGCCTG
+
+File: board_71.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -176
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+CAAGGATCTACTCAC-GCATCCCGC-CTAGTG
+-CAAACTA-TGCTAAGATCTGAAGCGTTCCAG
+GTGCGTTCGTCCCAGAATTTCTCCCAAA-A-C
+
+File: board_72.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -176
+Exact Matches (EM): 3
+Column Score (CS): 0.094
+Alignment:
+C-GTTCGTCCCAAAACTT-CTCCCAGAAAGAG
+ACAGACCTG-GAGGACCGATTT-ACAGCCGTG
+GTGGATCTGTTTTTAATTCTGAGC-A-CGCTG
+
+File: board_73.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -152
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+GATCTATTTTTGATCCGAAGCACGCTCGTG
+AAAACCACAAATGACGTAGACCAGGAGCTC
+GTGCTGAGCGTGCGCGGCAGCGTGCCGCCG
+
+File: board_74.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -128
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+CTGAGCGTCCTGGGCAGCGTCCCGCCGCTG
+GACCAAATGGTGGACATCCTCAAGGAGGAA
+CCGCTGCCGGCCGCCACGCCGGTGGACATG
+
+File: board_75.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 2
+Column Score (CS): 0.067
+Alignment:
+CTGCTCGCTGACATGCCGGTGGACATGCTG
+GCTAGTTTTACTTACGCATCGCGCCTGGTT
+CTGTGTTCCGACGCAGAGCTCTTGGCGATG
+
+File: board_76.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -16
+Exact Matches (EM): 8
+Column Score (CS): 0.267
+Alignment:
+ATGAAAATAACAGCTAATTTTACTCACGCA
+ATGAGAACGATATGCAGGCAAGTAACTTAC
+ATGATGACGAAATTTAGGCAAGTAACTTAC
+
+File: board_77.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 176
+Exact Matches (EM): 21
+Column Score (CS): 0.700
+Alignment:
+TCG---CGCCTGGTGCGTTCGTCCCAGAAT
+GCGTCCCGCCTAGTGCGCTCGTCCCAG---
+GCGTCACGCCTTGTGCGCTCGTCCCAG---
+
+File: board_78.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 208
+Exact Matches (EM): 21
+Column Score (CS): 0.700
+Alignment:
+T---CCCAAAACGTGGATCTGTTTTTAATT
+TTCTCCCAGAAGGTGGATCTGTTCTTGAT-
+TTCTCCCAGAAGGTGGATCGGTTCTTGAT-
+
+File: board_79.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 112
+Exact Matches (EM): 16
+Column Score (CS): 0.533
+Alignment:
+AGCACG---CTGGTGCTGAGCGTGCGCGGC
+CGCAGCACGCTAGTGCTCAGAGTCCTGGG-
+CGCAGCACGCTTGTGCTCAGAGTCCTAG--
+
+File: board_80.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 48
+Exact Matches (EM): 12
+Column Score (CS): 0.400
+Alignment:
+GTGCCGCCGCCGCTGCCGGCCGCCACGC-C
+AGGGTGCCGCCGCTGCTGCTGC-TACCAGA
+AGAGTGCCGCCGCTGCTGCTGCCAGACATG
+
+File: board_81.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -120
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+GTGGAC----ATGCTGTGCTCCGACGCGGA
+ATGGCGGCC-ATGC-CTGTAGCCATGCTAT
+GCGGCCATGCCTGTCG--CCATGCTATGCT
+
+File: board_82.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -160
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+TTGGCGATGAACGTGACGCCGGCGCCCGCG
+TCAGAGGCTGAACTCTTCGTGATGAAGCTC
+GAGGCTGAACTCTTCGTGATAAAGCTCAGC
+
+File: board_83.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -24
+Exact Matches (EM): 9
+Column Score (CS): 0.300
+Alignment:
+CTTCCTAGTCC-CTCCGACTGGGACCCT--
+AGCCCGCC-GC-CT-CCACTGGAACCCATG
+CCGCCGCCTCCACTGGAAC-CCATGCCTTC
+
+File: board_84.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -128
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+ATGAAATCTT--TTAGTAATATTATCCATC
+ATGAA-TGTACCCAGCGAGGAGCGAGG-AG
+ATGC-GTGAAATATTCGATCATGCCATCTG
+
+File: board_85.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -136
+Exact Matches (EM): 4
+Column Score (CS): 0.125
+Alignment:
+CGAGATACTT-ACGCATC-GCGTCTAGTGCGT
+A-GGATCTT-GATGAAAATTCTTATTAAGGTT
+TT-CCCACATGAT-AAGCCATATATTGCTATC
+
+File: board_86.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -128
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+TCGTCCCAGAACTTGTCCCAGAAGGTGGAT
+AAAGCCGACGTACTTCGTACATACTTGCTA
+GCGTACGTTTTGGTTGGTGATAATTTGTGT
+
+File: board_87.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -120
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+CGGTTTTTGATCCTGAGAAC--CGAGGTG-
+GAAAATTTCTCCCA-A-AACGTGGATCTG-
+GC-----TGATGATGAAAAAACAGCTTATT
+
+File: board_88.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -96
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+AGAGTGCGGGGGAGAGTGCCACTGTTGGTG
+TTAATCCTGAGCACGCTGGTGCTGAGCGTG
+CACGCATCGCGCCTGGTGCGTTCGTCCCAG
+
+File: board_89.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -192
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+ACGCCCGTGGCCATGCTGTGCTCGGAGGAC
+CGGGGCAGCGTGCCGCCGCTTCCGGCCGCT
+AATTTCTCCCAAAACGAGGATCTGTTTTTA
+
+File: board_90.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -128
+Exact Matches (EM): 3
+Column Score (CS): 0.100
+Alignment:
+GAGCTCTTGGCGACGAAGGCCCCACTGGCC
+ACGCCGGTGGACATGCTGTGCTCGGACGCC
+ATTCTGAGCACGCTGGTGCTGAGCGTGCGA
+
+File: board_91.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -24
+Exact Matches (EM): 9
+Column Score (CS): 0.300
+Alignment:
+ATGCGCAAAACA-CTAGTGCTCAGAGTACG
+ATGCGGAGCACG-CTCGTGCTTAGAGTGCG
+ATGATGTTTATAACTTACGCA-TCTCGCCT
+
+File: board_92.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): 16
+Exact Matches (EM): 11
+Column Score (CS): 0.367
+Alignment:
+GGCAGCGTGCCGCCACTGCTGCTCCC-AGA
+GGCAACGTTCCTCCACTGCTACTTCC-GGA
+GTG-CGTTCATCCCAAAACTTTTCCCAAAA
+
+File: board_93.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -40
+Exact Matches (EM): 7
+Column Score (CS): 0.233
+Alignment:
+ATGCCGGTTGCCATGCTGTGTTC--TGATG
+ACACCGGTAGCCATGCTGTGTTC--CGACG
+CTAG---ATCTGTTTTTGA-TTCGAAGTAC
+
+File: board_94.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -8
+Exact Matches (EM): 9
+Column Score (CS): 0.300
+Alignment:
+GAGCTTTTGGGGATGAAAGTCACGGCTCCA
+GAACTTTTGGCTATAAAGTTTACGCCTCCG
+GTGCTGAGCGTGCGAGGCAGAGTGCCTCCA
+
+File: board_95.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -64
+Exact Matches (EM): 6
+Column Score (CS): 0.200
+Alignment:
+CTGCCGGTGCCCAGTCGATCTGACTGGGAC
+CATCCAGCGCTGAGTTTCTCCGACTGGGAC
+CTGCTGCTGCCTGAGACTCCAGTACACATG
+
+File: board_96.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -120
+Exact Matches (EM): 5
+Column Score (CS): 0.167
+Alignment:
+TCCGATCGCTGCATGTCG---CTTGT-CTC
+TCTGAACGTTGCATTTTGA--GAT-A-CAG
+CT--AT-GCTC--TGAGGCAGAACTCTTCG
+
+File: board_97.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 31
+Sum of Pairs (SP): -84
+Exact Matches (EM): 7
+Column Score (CS): 0.226
+Alignment:
+ATCCACTATGTGGCG-CAACGTCGCGCAATC
+TGCCACTTCGACAAT-CTACATTACAGATAT
+AACC-CTGAGCCGCCACACCCGCCGCCCATC
+
+File: board_98.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 32
+Sum of Pairs (SP): -24
+Exact Matches (EM): 11
+Column Score (CS): 0.344
+Alignment:
+ATGTGGCGTAAAC-GGT----TTACT-CACCG
+ATGTTG--AAAACAGCTAATTTTACT-CACCA
+ATG----CTACACTGTTCAACCATCCTGAACA
+
+File: board_99.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -104
+Exact Matches (EM): 4
+Column Score (CS): 0.133
+Alignment:
+CGCCTAGTTCTCTCATCC---CAG-AATTT
+TCGCGCCTGGTGCGTTCGTCCCAG-AATTT
+TCCGATAATGTCCCTAAC-ACTTACAAGTC
+
+File: board_100.fasta
+Number of Sequences (QTY): 3
+Alignment Length (AL): 30
+Sum of Pairs (SP): -72
+Exact Matches (EM): 7
+Column Score (CS): 0.233
+Alignment:
+-CAGAAA---CTGGAT--CTGTTTTTGAGC
+TCCCAAAAC-GTGGAT--CTGTTTTTAATG
+CGCTTGGTTCGCTGCTCCCAGAATTTA--C
+

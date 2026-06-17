@@ -1,0 +1,60 @@
+>1160894_0:002f52 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1160894_0","organism_name":"Machaerirhynchus nigripectus","pub_gene_id":"MACNIG_R15755","description":"EP400 protein"}
+ATGATCCTGGGTTTGGT--TCA--GCA-ACAGGAATCTCTAAAGGATCTGGT-TAA-C-A
+GGGCTCTCTTCGTGTTG----C---CAGCTACAGTTGCT---------------------
+--GCTCCCCCATGTTTGTATGTAGCAAATCCTCCCCCTTCATACAGTCACA---------
+----GACTGAAACT---CCTTAA---------G
+>116121_0:001230 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116121_0","organism_name":"Carcina quercana","pub_gene_id":"SMARCA1"}
+ATG----------------TCG---CAAACAGAAGAAGCCAT-GGAGGCAGTGGAC-GTT
+GGCGAAAATTCGAACGGTTCATCTAGTGACACCACG--TCGTCT----AG----------
+----------GGGTAAAGAAG-GAGACTTTGA-GAGC-AA-AATTGAAACAGATCGCTCG
+AAGAGATTTGACTT---CTTGTT---------G
+>116126_0:0012a2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116126_0","organism_name":"Cosmia trapezina","pub_gene_id":"BRAKERCTPG00010016296.1"}
+ATG----------------TCT---CAAACAGAGGAACCTAT-GGACGTTGCAGAT-GTT
+GGTGAAAATTCAAATGGATCCTCGAGCGATACTACG--TCCTCG----AG----------
+----------GGGCAAGGAAG-GTGACTTCGA-AAGT-AA-AATTGAAACTGACCGTTCT
+AAGAGATTCGACTT---CTTATT---------G
+>116130_0:001a1f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116130_0","organism_name":"Eupsilia transversa","pub_gene_id":"BRAKERETSG00005014162.1"}
+ATG----------------TCT---CAAACAGAGGAACCTAT-GGACGTTGCAGAT-GTT
+GGTGAACATTCAAATGGATCCTCGAGCGACACTACG--TCCTCG----CG----------
+----------GGGCAAGGAAG-GTGACTTCGA-AAGT-AA-AATTGAAACTGATCGTTCG
+AAGAGATTCGAATT---TCTATT---------G
+>116138_0:0027e9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116138_0","organism_name":"Tortricodes alternella","pub_gene_id":"BRAKERNTAG00005015854.1"}
+ATG----------------GCA---CAAACAGAAGAACCCAT-GGAAGTGGCAGAT-GCC
+GGAGAAAATTCTAACGGCTCCTCGAGTGATACCACG--TCGTCG----AG----------
+----------AGGTAAAGAAG-GAGATTTCGA-AAGT-AA-GATTGAGACCGACCGTTCT
+AAGCGATTCGACTT---TTTGTT---------G
+>116150_0:000b18 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116150_0","organism_name":"Pararge aegeria","pub_gene_id":"120623642","description":"chromatin-remodeling complex ATPase chain Iswi isoform X1"}
+ATG----------------TCA---CAAGCAGAAGACCCGAT-GGATGCTGCAGAT-GTG
+GGTGATAATTCAAATGCATCCTCAAGTGACACGCCG--TCATCC----AG----------
+----------GGGTAAAGAAG-GAGACTTCGA-AAGT-AA-GATTGAAACCGATCGCTCC
+AAGAGATTTGACTT---CTTGCT---------G
+>116153_0:0016b2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116153_0","organism_name":"Aethina tumida","pub_gene_id":"LOC109595303","description":"Cytochrome P450"}
+ATG------------GATATCGAAACTTGCAGCAGAGATTCG-GGATTCAGC-GAC-ATT
+GAAAAAAAGTCGAATAC---CC---CAGAAGCGGAT--TCTTCT----GA------TGA-
+------AATGGAAACTAGACGTAAAGCTAAAA-CCGT-TG-GAAGGAAACCGTCGGTTGC
+AAAAAGTGC-----------GAA---------G
+>116153_0:002f0b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"116153_0","organism_name":"Aethina tumida","pub_gene_id":"LOC109595444","description":"Ion transport domain"}
+ATG----------------TCC---AAGCCGGAAGACAGCAC-GGAAACTGGCGAC-ACC
+GGTGAAAATTCCAATGAATCCACCTCTGACACGATG--TCG-------AA----------
+----------AGG------TG-AGGAGTTCGA-GGCG-AA-ACTAGAAACGGATCGCAGC
+AAAAGGTTCGATTA---TCTGTTGAAACAAACC
+>1163345_0:0014d0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163345_0","organism_name":"Diorhabda carinulata","pub_gene_id":"130896043","description":"lymphoid-specific helicase-like"}
+ATG------------GA--TCT--ACATTCAGAAGAAAGTAA-TGATATGGC-AAT-A-A
+-----ACCTTCCTGATA--------TAGAAACAGTAGAACGTATAAGGAAAAGAGCAAAA
+TTAA-ATAA------TGTACAAAAAAAATCA--CCACTAAAGAAAGTTACTAATC-----
+----GACAAGAACA---GATAGA---------G
+>1163345_0:0018f4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163345_0","organism_name":"Diorhabda carinulata","pub_gene_id":"130896817","description":"chromatin-remodeling complex ATPase chain Iswi isoform X1"}
+ATG----------------TCA---AAAACTGAAGATTCTAC-AGAAGCAAT-TGCAG-A
+-----AGCTTC-T--------------GAAACAATGGAA-GAAGTTGAAAATGTGAGTAA
+TTTATTTAAGGTACTTGGTCAAAATGAATCAT-CCTC-AGATACAACATCTAAAG-----
+----GTGAAGAATTTGAAGTTAA---------A
+>1163346_0:001e6a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163346_0","organism_name":"Diorhabda sublineata","pub_gene_id":"130448177","description":"lymphoid-specific helicase-like"}
+ATG------------GA--TCT--ACATTCAGAAGAAAGTAA-TGATATGGC-AAT-A-A
+-----ACCTTCCTGATA--------TAGAAACAGTAGAACGTATAAGGAAAAGAGCAAAA
+TTAA-ATAA------TGTACAAAAAAAATCA--CCACTAAAGAAAGTTACTAATC-----
+----GACAAGAACA---GATAGA---------G
+>1163346_0:0024de {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1163346_0","organism_name":"Diorhabda sublineata","pub_gene_id":"130449699","description":"chromatin-remodeling complex ATPase chain Iswi isoform X1"}
+ATG----------------TCA---AAAACTGAAGATTCTAC-AGAAGCAAC-TGCAG-A
+-----AGCTTC-T--------------GAAACAATGGAA-GAAGTTGAAAATGTGAGTAA
+TTTATTTAAGGTACTTGGTCAAAATGAATCAT-CCTC-AGATACAACATCTAAAG-----
+----GTGAAGAATTTGAAGTTAA---------A

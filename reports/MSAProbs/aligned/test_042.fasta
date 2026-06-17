@@ -1,0 +1,60 @@
+>103944_0:004b72 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103944_0","organism_name":"Protobothrops mucrosquamatus","pub_gene_id":"107300819","description":"transcription termination factor 2-like"}
+ATGTCA-CC--TCAGTATCTGAGCAC-AAC-GCCT--C-----AG---CTA-CCC--TCC
+TCTT--TGTTGGCCT-TG--CTGCTC--CC-------A-ACTGT-----CGTTTGC-T-G
+TC-TTCTTTCTCCGTCTGCTG---ACGA-GGCT-------TGCT-CAGCTTGGCCCTATG
+T---GAGTGTTG-TTGTATCTCA---GT----------------GG
+>103944_0:004c18 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103944_0","organism_name":"Protobothrops mucrosquamatus","pub_gene_id":"107301011","description":"chromodomain-helicase-DNA-binding protein 2-like"}
+ATGC-T-AGTGCTT--GATCA-GGTA-AAT-ATCT--A-----TC--ACTT-GGT--TAC
+A-AA--GGGA-------ACAGTGGAA--GA-------GGAGATT--ATAGAAAG-AGC-G
+AA-GA-AGAAGATGG---TGCCGGACCA-------------TCC-CATGATACAACAGAT
+GGACACCACCAG--A--CAGACGGTTTTG-G---A-CA------AT
+>103954_0:0005b3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R13429","description":"EP400 protein"}
+ATGA-T-CC--TGA--CTTTG-GTTC-AAC---AA--C---A-AGAATCTCTAAA--GGA
+T-GT--TGTTAACAG-GGCTCTCTTCGTAC-------T-GCCA-----------------
+GC-TGCAGTTGCTGC---TCC---CCCA-TGTTTGTATGTAGCA-AATCCTCCCCCTTCA
+T-ACAGTCACAGATTGAAACTCC------------TTA------AG
+>103954_0:001874 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R05459","description":"CHD2 protein"}
+ATCC-G-TGATTAT--GAGTG-GATC-CAC--TCT--C-----AG--TCTA-AAA--GGC
+T-GA--AATT--CAA-TGCACTTATC--AC-------A-ACATA-----CGAGATC-C-T
+CC-TCAAGGATAAGG---CTG---TTTT-GGGA-------AGTA-TTAACTGGGCCTTTC
+T---AGGCGTGG-ATGAAGCCCA---TCG-G---TTGA------AA
+>103954_0:001d85 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R08103","description":"SMCA2 protein"}
+ATGC-G-CC--GCT--CCCTT-GTT-------CCT--C-----AG--CTTC-GAA--GTG
+G-AA--AATT--TAA-TGTTCTTTTA--AC-------T-ACTTA-----CGAGTAC-A-T
+AA-TAAAGGACAAAC---ATA---TCCT-TGCT-------AAGA-TTCGATGGAAGTACA
+T---GATAGTAG-ATGAAGGCCA---TCG-A---ATGAAGAACCAT
+>103954_0:001d86 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R13779","description":"SMCA2 protein"}
+CATT-G-TA--TTT--GTATTATTTC-AGT--TCA--CATCTTTG--TTAT-AGT--GTT
+T-GG--GTTT--TTTTATTTCTTTTC--AG-------G-CACAA-----CAAAAT-----
+-C-AGA-GGATCGAG---CTG---CGCTGTTGA-------AGAAGTTCAATGAACCTGGG
+T---CACAATAC-T-TTAT--CT---TCTTG---CTGA------GT
+>103954_0:001d87 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R08102","description":"SMCA2 protein"}
+ATGC-GTCGTGACA--CAAC----AC-TGG-AGAC--A-----GC--ACTG-AAC--TCC
+A-AA--GCCT-------ACAAACGAA--GCAAGCGCCAGACTTT--AAGGGAGG-CCC-G
+CATGA-CCGAAAAGC---TGGAGAAACA-------------GCA-GAAGATAGAACAGGA
+GAGGAAGCGTAG--G--CAGAA------G-C---A-TC------AG
+>103954_0:001f31 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R10014","description":"CHD1 protein"}
+ATTA-G-AACTCAT--GAATG-GATG-CAT--CCA--C-----AG--ACCA-AAC--GAT
+T-GA--AATT--TAA-TATACTTCTA--AC-------A-ACGTA-----TGAAATT-T-T
+GC-TGAAGGACAAGT---CAT---TCCT-TGGT-------GGTC-TGAATTGGGCGTTCA
+T---AGGAGTTG-ACGAAGCTCA---TCG-T---TTGA------AA
+>103954_0:001fb2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R03563","description":"ATRX regulator"}
+CCCG-A-CTTTGTT--GTTTG-TGATGAAG-GGCA--C-----AT--ACTA-AAA--AAC
+G-AA--GCAT----C-TGCCGTTTCT--AA-------G-----G--CAATGAATTCTATT
+CGATCGAGGAGAAGA---ATAATTCTTA-------------CAG-GAACACCG--CTGCA
+AAATAATCTTAT--AGAATATCA---CTG-C---ATGG------TT
+>103954_0:0027c2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R13379","description":"CHD6 protein"}
+-TGC----A----G--GAA---GAAC-TGCATCCTGGC-----TG--ACGA-GATGGGGC
+T-GGGGAAGA--CAA-TCCAGT-CAA--TC-------A-CCTTCCTCTCAGAAATA-T-T
+CC-TGATGGGCATCC---ATG-GCCCCT-TCCT-------CATC----ATCGCACCTCTC
+T---C------C-ACCATCACCA---ACTGGGAGAGGG------AG
+>103954_0:002af2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103954_0","organism_name":"Corythaeola cristata","pub_gene_id":"CORCRI_R12397","description":"SMCA1 protein"}
+CTGA-G-CATGATG--GAATG-GATAGAGC-CTCC--A-----AA--ACGA-GAA--CGC
+A-AA--GCTA-ATTA-TGCAGTTGAT--GC-------G-TATTT--CAGAGAAG-CCCTA
+CGTGT-TAGTGAACC---AAAAGTCCCA-------------AAG-GCTCCACGACCTCCA
+AAACAACCAAAT--A--TT-------CAG-G---A-TT------TC
+>103956_0:00017f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103956_0","organism_name":"Corythaixoides concolor","pub_gene_id":"CORCON_R07710","description":"CHD2 protein"}
+ATAC-G-TGATTAT--GAGTG-GATC-CAC--TCT--C-----AG--TCTA-AAA--GGC
+T-GA--AATT--CAA-TGCACTTATC--AC-------A-ACATA-----CGAGATC-C-T
+CC-TCAAGGATAAGG---CTG---TTTT-GGGA-------AGTA-TTAACTGGGCCTTTC
+T---AGGCGTGG-ATGAAGCCCA---TCG-G---TTGA------AA

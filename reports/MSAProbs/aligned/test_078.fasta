@@ -1,0 +1,72 @@
+>117165_0:0015fb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R08576","description":"CHD1 protein"}
+-ATAAGA-----ACT----CATG-AATG------------GATGCATCCACAG-A-----
+--CCAAACGA-TTA--AAATTTAA----------CATACTT--CTAACAACATACG---A
+--AATTT-TGCTG----------AAGGATAAG--TCATTC--C----TTG---G---TGG
+T-CTGA---ATT-----GGG---------CA-TT-----CATAG--GAGTTGAC--GAAG
+CTCAT----CG--TTTAAAA
+>117165_0:001a98 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R00218","description":"SMCA1 protein"}
+-CTGAGCATGATGG-----AATG-GATTG--------AACCTCCAAAAAGAGA-G---CG
+CAAA-GCTAA-TTATGCTGT-TGA----------TGCC--T--ATTTCAGA----G---A
+--AGCCC-TACGT--------GTC-AGTGAACCAAAAGTC--C--------------CTA
+A-GGCT---CCA-----------------CG-AC-----CTCCA--AAACAACCA-AAT-
+--ATT----CA--GGATTTT
+>117165_0:001ab3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R00209","description":"SMCA1 protein"}
+-CAG-------GGT-----CTTGGTAAGA--------C----TCTGCAAACAA-------
+-TAG--CCTTATTGGGCTATCTGAAGCATTACCGAAAC--ATTCCTGGGCC----ACACA
+--TGGTC-CTGGT--------TC----------------------------------CAA
+A-ATCA---ACTTTGCACAACTGGATGAATG-AG-----TTCAA--GCGCTGGG--TTC-
+--CAT----CA--TT-ACGT
+>117165_0:002863 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R10878","description":"CHD2 protein"}
+-ATACGT-----GAA----TATG-AGTG------------GATCCACTCTCAG-T-----
+--CTAAAAGA-TTG--AAATTTAA----------TGCACTT--ATCACAACGTATG---A
+--GATCC-TTCTC----------AAGGATAAG--ACTGTT--T----TGG---G---AAG
+T-ATTA---ACT-----GGG---------CCTTT-----C-TAG--GCGTGGAT--GAAG
+CCCAT----CG--GTTGAAA
+>117165_0:00338f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117165_0","organism_name":"Grallaria varia","pub_gene_id":"GRAVAR_R02541","description":"ATRX regulator"}
+CCTGACT-TTGTGGTTTGTGATG-AAGGA--------CACATTCTGAAAAATG-A-----
+-----AGCAT-CTG--CAG---------------TCTC--T--AAGGCAAT----G---A
+--ATTCTATTCGG--------TCTAGGAGAAGAATAATTC--T---------TA---CAG
+G-GACA---CCACTGCAAAA---------CA-AT-----CTTATAG--AATATCA-----
+--CTG----CA--T--GGTT
+>117903_0:0003e1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS994","description":"SLIDE domain-containing protein"}
+-ATGTC--------A----CGTT-ATCG------------AGCCCCCTTTCAT-C-----
+--AGCTACGA-ATC--CAATATGG----------TACGA----AT---AAAGGGAA---A
+--AATTA-CACGG----------AAGAAGAAGA-TCGTTT-TCTTATTTGTATG---CTG
+C-ATAA---ACT-----TGG---------CT-TTGAGCGCGATA--GTGTTTAT--GACG
+ATCT------------CCGA
+>117903_0:000645 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS1606","description":"Helicase ATP-binding domain-containing protein"}
+-ATGTCC-T-ATGA-----AAT------G--------TTTCTTCAACATGCAG-ACACCG
+TTAG-TTCAA-TTGACCAGATTGA--C-----CTTGTC--G--TCTGCGAC----G---A
+--GGGCC-ATCGA--------TTA-AAGAATGCTGAAAT------------------CAA
+A-ACCA---CCG-----------------CG-GC-----CCTGAAGAATCTTCCT-GCC-
+--AAG----CG--CCGCCTC
+>117903_0:00097f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS2436","description":"Helicase C-terminal domain-containing protein"}
+-ATGGAA---GAGT-----CCTA-TATGT--------CTATTTCTAAAGGGGA-------
+-TGA--ACAATCGGGCCCATCTAAATCTG--AAGGGTC--G--CCTGAGCC----A---A
+--TTGCC-ATCGG--------TT----------------------------------TTA
+A-ATCC---CCGCAGCATAGTTTT-AAATCG-AT-----CTCTG--AACCTGTCT-GTC-
+--TAT----CT--TC-CCCT
+>117903_0:000c2b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS3121","description":"Helicase C-terminal domain-containing protein"}
+-ATGTTT---AAGGC----TCTG-GTGAA--------CGCTTCCGGAAAACTG-G-----
+-----TTCTC-GTG--CAT---------------AAAT--T--ATTGCCAA----A---G
+--CTTCGT-TCTGATGGCC--ACAAGGTTCTCATTTTTTC--T--------------CAG
+ATGATT---CGTGTTCTCGA---------CA-TT-----CTTGAGG--ACTACCTTGTC-
+--CAT----CA-----GAGC
+>117903_0:0010c3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS4298","description":"DUF1087 domain-containing protein"}
+-ATGCAA---GAGAA----GATG-ATGGA--------GATGAACGACTATCTG-A-----
+--G--TTCAT-TTA--AAGTGGCC----------CATTATG--AGCGCAAGG-AGG---T
+--CATTA-AGCAG----------GAGA-------TCGA-C--C----CAG---C---AGA
+T-CCAACCTATT-----GGG---------AA-A---------AG--CTGCTTAG--GCAC
+CACTTCGAGCA--GGCTCAA
+>117903_0:002b5a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS11116","description":"Helicase C-terminal domain-containing protein"}
+-ATGAC---------------TA-TCAACCTCTTATCAGAAGACGAGGAGTTGCATA-AT
+GAAG--CCTC-ATTAGG-----GT----------TTTC--T---CTTGAGA----C---T
+GTTGGC-----TG----CTCTAGC-CGTGGAAAAAGGGACATT---------AGCAGTGT
+C-AAAA---ATA-----------------AT--G-----ATCA----CATTGAGG-A---
+--AGT----TAAGTC-TTCT
+>117903_0:002c92 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"117903_0","organism_name":"Protopolystoma xenopodis","pub_gene_id":"PXEA_LOCUS11428","description":"SNF2 N-terminal domain-containing protein"}
+-ATGGTT-------------CTA-ACAAA--------AAACTACGAAGAGCTGCGTTCCG
+GTAG--CCTC-ATGAACACATTGG----------TGCA--T---CTACAAA----A---A
+GTTTGCA-ATCAT----CCCTACC-TGATGCCCGCTGG--------------TGCAGCGA
+T-TGCC---CCT-----------------CG--C-----CTCT----CACTGCCA-G---
+--AAT----CAGATCGCTCT

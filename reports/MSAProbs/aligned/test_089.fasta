@@ -1,0 +1,72 @@
+>1240228_0:003d9b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1240228_0","organism_name":"Cairina moschata domestica","pub_gene_id":"ENSCMMG00000007876.1"}
+A----------------TGG--GTCT-----TGAAAAT-GC------C-ATGGAAGAGAT
+C--CA-G---CAGTTCTC--CAAGA-A-GGAGATCGAGGACCT------CCTGCGCAAGG
+GGGC-----------------------------------------C-TA-CGCGGCCATC
+ATGG-AGGAG-GACGAC-GA---AGGC-TCCAAG-TTCTGCGAGG-----AAGA------
+---------------CA-TCG---ACCAGA-TC--C---T--GCTG
+>124745_0:0025a5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"124745_0","organism_name":"Corynorhinus townsendii","pub_gene_id":"GCA_026230055.1:g9638.t1"}
+A----------------TGTCGTCCG-----CGGC-C------------GAGC-----CT
+CCGCC-ACCCCCG-CCTCCCG-AGAGCGCGCCTTCCAAGCCCGC--A--GCTTCG-----
+-------------------------GCCGCT-AGCAGCGGGAGCGG-TA-ACA-------
+---------G---CAAC-AA---AGGCGGCC-CC-GAGGGCA-AC-----GCGG------
+---------------CC-CAG---G-CGGCTCCCTCCGCGGCCGTC
+>124745_0:0040b1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"124745_0","organism_name":"Corynorhinus townsendii","pub_gene_id":"GCA_026230055.1:g16562.t1"}
+A----------------TGG--AGCA-----GGACACC-GCT---GCA-GTGG-----CA
+G--CC-GCT---------------------------------------------------
+-----------GTG----------GCAGTCTCAGATGCGACCGCCACGATCGTGG---TC
+GTAG-AGGGTGAGC----AGGGGCC-G-TCCAC--CTCTGAG-GAAGGAGCGGCCGCCGA
+AGCCACCGTGGC---CA-CGG---AGCAGA-GA--G---A--GAAG
+>1250792_0:000f69 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1250792_0","organism_name":"Melanotaenia boesemani","pub_gene_id":"121638567","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+A----------------TG----TCT-----GAA-AGC-GCAAACTGC-GAGG-----AA
+C---A-G---CGG-GAAGA-ACCGACT-GAACTTGAAGAAGCCGGAGGAGCGGAGGAG-A
+AGTCTGACTC---------------------------------TTC-A-----GA---TG
+GTGGA---------AAA-GA---G----TCCTC--ATCAG-A-TG-----CTGGAGCTGA
+TG--------GACAAGATGCA---T-CATCAT------------CT
+>125297_0:00044e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R11224","description":"SMCA5 regulator"}
+A----------------TT----TCATCTCAGGAGTCTTTT--------GATG-----AT
+G--CA-TCT-CTG-GCAA--AACAAAA-AGAAATCCAGGAAACA--GACCCTACATATGA
+AG------------------------------------------AG-AA-AATGC---AA
+ACAG-ACA-GAGCAAACAGATTTGAGT-A---T--CTGTTGA-AG-----CAGA------
+---------------CT-GAG---CTCTTT-GC-TC---A--TTTC
+>125297_0:0008c0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R14218","description":"SMCA4 protein"}
+A----------------TGC--GGCG-----GGAC------------------------A
+CGGCG--CTGGAG-AC------GGCCCTCAACGCCAAGGC-CTA--C-----AAGC----
+-------------------------GCAGCA-AGCGGCAGTCACTA-CG-CGAGGCCCGC
+ATCA-CGGAG---AAGC-TG---GAGAAGCAGCAGAAGATCG-AG-----CAGGAGCGGA
+AG-------------CG-CCG---G-CAGAAGC-AC-------CAG
+>125297_0:0008c1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R14220","description":"SMCA4 protein"}
+A----------------A------------------------------------------
+-------------------------------ATTCAATGTCCTG--CTCACAACCTACGA
+GTACATCATCAAGGACAAGCACATCCTGGCCAAGATCCGCTGGAAG-TA-CATGA---TC
+GTGG-ACGAGGGGCACC-GCATGAAGA-ACCAC--CACTGCA-AA-----CTGA------
+---------------CG-CAGGTGCTCAAC-AC-CC---A--CTAC
+>125297_0:0008c2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R15705","description":"SMCA4 protein"}
+A----------------TT----CCA-----GGG-ACC-ACGAAGGCA-GAGG-----A-
+C---C-G---GGG-AATGT-TGCTGAA-GACGTTCAACGAGCCG--GGCTCTGAGTATTT
+CATCTTCCTG---------------------------------CTG-A-----GC---AC
+GCGGGCTGGG---GGGC-TG---G----GCCTC--AACCT----C-----------CAGT
+CG--------GCCGACA-CCG---T-CATCATC--T---T--TGAC
+>125297_0:000c9f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R04877","description":"CHD2 protein"}
+A----------------TA-----CG-----TGAATAT-GA--------GTGG-----AT
+C--CATTCT-CAG-TCTA--AAAGATT-GAAATTCAATGCACTT--ATCACAACGTACGA
+GATCCTCCTCAAGGATAAGACTGTTTTGGGAAGCATTAACTGGGCC-TT-TCTCG---GC
+GTGG-ACGAAGCCCATC-GGCTG-------------------------------------
+-------------------------------------------AAG
+>125297_0:00140e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R04484","description":"ATRX regulator"}
+CCTGACTTCGTGGTGTGTGA--TGAA-----GGACACA-TAT--TGAAAAATG-----AA
+G--CA-TCT---------------------------------------------------
+------------------------GCTGTCTCTAAGGCAATGAATTCTAT-TAGA---TC
+TAAG-AGAAGAATA-AT-TCTGACAGG-AACAC--CACTGCA-GAATAATCT--TGTAGA
+-------------------AT---ATCACT-GC--A---T--GGTT
+>125297_0:001716 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R15032","description":"EP400 protein"}
+A----------------TGA--TCCT-----GGGT-T-------------TGG-----TT
+CGGCA-ACAGGAA-TCTCTAAAGGATCTTGTTAACAGGGCTCTC--T-----TCGT----
+-------------------------GTTGCC-AGCTGCAGTTGCTG-CT-CCT---CCAC
+GTTT-CTATG---TAGC-AA---A----TCCTCC-CCCTTCA-TA-----CAGT------
+---------------CA-CAG---A-CTGAAAC-TC--CT--TAAG
+>125297_0:001c58 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R13150","description":"SMCA4 protein"}
+A----------------A------------------------------------------
+-------------------------------GTTTAACGTTCTT--CTAACTACCTACGA
+GTACATAATAAAGGACAAACATATCCTTGCTAAGATTCGGTGGAAG-TA-CATGA---TC
+GTAG-ATGAGGGCCATC-GAATGAAGA-ACCAT--CACTGCA-AG-----CTGA------
+---------------CT-CAGGTCTTGAAT-AC-TC---A--CTAT

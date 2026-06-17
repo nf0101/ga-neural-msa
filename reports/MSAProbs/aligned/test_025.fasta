@@ -1,0 +1,72 @@
+>75939_0:001d98 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"75939_0","organism_name":"Dallia pectoralis","pub_gene_id":"DPEC_G00090120","description":"hypothetical protein"}
+ATGCAG-AGG------------GAG-GACAAACCCAGTCTGC------TAC-TCA---C-
+CTT-CCAT---ACTGAGAT-----------------------CAAAC--AA-GAGTCACT
+GGA---T-TCTGATTGT--A--A--------CAGTG-G-AGCTCAG--TGTG--GATTGG
+TGGATTCAGAGATGGCA---TCAGTGAAG-CTGGAA----------------G-ACTGC-
+------------AGTC-CA-A----CT
+>76066_0:004c50 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"76066_0","organism_name":"Engystomops pustulosus","pub_gene_id":"GDO81_023633","description":"hypothetical protein"}
+ATGATGTCTGCTG-C-------AAT-GTTA----GGGACGG-------TCC-CCGTATT-
+----CTTT---GATGAGGT--GGC--GG---TATAT----TTCTCAG--AG-GA-TGAAT
+GGCGCCA-TCTAGAGGA--G--TG-------GCAGA-A-AACGCT-----GT--A-CAG-
+--AGAG-------GT-----CACGCG----GGAGAA------------------C-----
+------CTG--GACCTGGT-GCTGTCT
+>7830_0:004e94 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7830_0","organism_name":"Scyliorhinus canicula","pub_gene_id":"119960318","description":"gastrula zinc finger protein XlCGF26.1-like"}
+A-GCCA-CAA-AT---------GCA-GTCA------CACTG-------AGGAGAAACCG-
+----TGGA---AATGTGCG--GACTGTGGGAAAGGATT--CACTTCCC----CA-TCCCA
+-TCTGGAAACTCAT--CGAC---G-------CAGTC----ACACCG----GG--G--AA-
+--AG--ACCATTCACCTGC-TCCAAGTGT-GG-GAA----------------GGGATT--
+-------------C------A----CT
+>7897_0:0036f9 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7897_0","organism_name":"Latimeria chalumnae","pub_gene_id":"102350210","description":"gastrula zinc finger protein XlCGF26.1-like isoform X1"}
+ATGGAA-AATCAG-----------------------AACAG-------TCA-CACTCCAC
+GTACCAGT---TATGAAAG--AGA--GA---GAGGTTGTTCAGACTG--TG-TT-AAACT
+-GCACCA-CGAGGAGGC--C--AG-------AAGAG-G-AAA--GA----GA--G-CTG-
+--AGCG----CCAGA-----ACTGTGAAG-AAAGTA----------------T-AATGCA
+TTTCA----------T--A-C----AC
+>7897_0:0036fd {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7897_0","organism_name":"Latimeria chalumnae","pub_gene_id":"102348438","description":"LOW QUALITY PROTEIN: zinc finger protein 595-like"}
+ATGGAG-ATA-GT-AAATTTGGGAG-GAGAAA-CATGTAAGATCTTTGTTC-CCGATCCA
+GAA-GCAA---AGTGTGATAGAGT--CA---GTA--CCATCAGTCAG--TTGGA-GACCA
+GCA-----AG---AT--------G-------CCTGA-A-AAT-CCA----GA--C-C---
+----------------AGC-TCCAGGCA--GAAGAAACAT--------------------
+-----------------TT-G----AG
+>7897_0:0036fe {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7897_0","organism_name":"Latimeria chalumnae","pub_gene_id":"102351519","description":"zinc finger protein 708-like"}
+ATGT-----------------------------------------TTGTCT-CCCATCCA
+GAA-GCAA---TCTGTGATAGAGC--CA---GTG--CCATCAGTCAG--ATGGA-GGCCA
+GCA-----AC---AT--------G-------CCTGA-A-AAT-CCA----GA--C-C---
+----------------AGT-TCCAGACA--GAAGAAACATTTCAGGACATTAA-AATGTA
+CTTCACCAAGGATGAATGG-G----CG
+>7924_0:002f7b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7924_0","organism_name":"Amia calva","pub_gene_id":"GTO94_0019330","description":"ZN658 protein"}
+ATGTCT-CTG-TCCC------AGCGCTTCA------CACAG-------CGC-CTGTCCT-
+----CGGC---GCTGGCCG--AGCTGA----TGAGAGC--CGCTCAGTGTG-CG-GCGCG
+-GAAGGC-GCTGGCAGAGAC---G-------CTGGCGG-AGCACCG----AG--A--GG-
+--AG-----------ATGA-GCCGAAGGC-GG-CGA----------------GAG-----
+------------ACCGA-G-A----GG
+>7936_0:000a6b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7936_0","organism_name":"Anguilla anguilla","pub_gene_id":"118219948","description":"zinc finger protein 345-like isoform X1"}
+ATGATG-CAG-GC-A-------GGA-GTCTGTCTGAGACAG-------GAC-ACTGAGA-
+CAA-CACTA--CCAGAGCT-----------------------CACTG--AG-GA-GCACA
+GGG-----TCAGACCGA--A--AG-------AAGAG-G-AACTCAG----TG--GACTGG
+AGTCTGTCCACATGGCAGAGTCAGAGA---C----A----------------G-AGTGT-
+------------GCTG-CA-C----CA
+>7962_0:005c0a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7962_0","organism_name":"Cyprinus carpio","pub_gene_id":"122136718","description":"gastrula zinc finger protein XlCGF26.1-like"}
+ATGAAA-ATG-AA-A-------GAA-GAAA------GACGA---------------GAT-
+----CTG----AAAGAGGT--GGA----TGAGAAAT----ATCCCGA--T--------CA
+-GAAAGC-TCTTGATGT--CAATG-------AAGAA-AAATCAACG----AGTTG-CAG-
+--CATT-------AA-----AAAAACAGT-AGTCAA------------------GAGGCC
+TTTCAGCTG--CTCTCAGT-GTG--GA
+>7994_0:00488b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7994_0","organism_name":"Astyanax mexicanus","pub_gene_id":"ZNF623","description":"Zinc finger, C2H2C-type"}
+ATGATG-TCG------------ATA-GACT---CCAGTACCC------TAA-AAA---C-
+ATT-CCCTACTACTGAACA-----------------------CACCA--AT-GCATCTCC
+TGG-----ACAAACTAA--A--GAGAAATCTCACCA-G-TGCTCTGAGTGTG--GAA-AG
+TGGTTTACTA---G------TCAGTGTATTCTCC-A----------------A----AC-
+------------ACAC-CAGC----GT
+>8022_0:00515c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8022_0","organism_name":"Oncorhynchus mykiss","pub_gene_id":"110495076","description":"zinc finger protein 883"}
+ATGGAT-CGG-GA-C-------AAA-GCTA------GCCCG-------TCC-CCCTTCA-
+----CCCC---TCTGGAGT--CCCCAGGTCAAATGT----CTCCCTG--TA-CA-TTACT
+-GCTGGG-TCTGGTTGA--C--TG-------CAGGA-A-AACACCG----GG--G-CAG-
+--AGTG-------GA-----ACTGAGAGA-GGAGAA------------------G-----
+------AGG--AACATGGA-G----AT
+>8032_0:004555 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8032_0","organism_name":"Salmo trutta","pub_gene_id":"115149588","description":"zinc finger protein 271-like"}
+C-------AG-A----------GAA-CACA------CACAG-------GAGAGAAATCT-
+----TACA---GCTGTGGT--CAATGTGGGAAGTGTTT--TGGTCAAT----CT-AGCGA
+-TTTGACAGTGCAC--CAGA---G-------AATAC----ACACAG----GA--G--AG-
+--AA--ACCTTATAGCTGT-GATCAATGT-GG-GAA----------------AAGTTTT-
+-------GG---TCA---A-T----CT

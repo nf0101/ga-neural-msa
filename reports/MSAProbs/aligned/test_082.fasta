@@ -1,0 +1,72 @@
+>118793_0:003282 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118793_0","organism_name":"Rostratula benghalensis","pub_gene_id":"ROSBEN_R06174","description":"ATRX regulator"}
+------C------------C-T---GACTTCGTTGTTTGTGATGAAG-GG-CA-------
+CATACT---AAAAAATGAAGCATCTGCTG---------------TTTCTAAGGCAATGAA
+TTCTATTCG---------------ATCAAGGAGA---AGA----ATAAT-T-------CT
+TACA---------------GGAACACCACTG--CAAAACAATCT-TATGG---AAT-ATC
+A-CT-GCA--------TGGTT
+>118797_1:000d23 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118797_1","organism_name":"Lipotes vexillifer","pub_gene_id":"GCA_000442215.2:g3425.t1","description":"SMARCA1, N-terminal"}
+------ATGG---------A-GCCGGACA-------C--CGCCGCAGTGGC-------AG
+CCACCG---T-----GGCA---GCCT------------------CTGATG---AGACCGC
+CA--CGATCGTGGTCATAGAG---GACGAGAAGC---CGG----GGCCG-T-------CC
+AC-CTCTAAGGAGGAGGGAGCGG--CCG-C------CGCGGCCACCGAAG---CCA-CCG
+---T-G---------GCCAAG
+>118797_1:003189 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118797_1","organism_name":"Lipotes vexillifer","pub_gene_id":"GCA_000442215.2:g12702.t1","description":"P-loop containing nucleoside triphosphate hydrolase"}
+------ATGT---------C-GTCC-GCG--G----C--CGA-CCCTCCGCCA-CCCCCG
+CCTCCC---G-----AGAGCGCGC--------------------CTTCCAAGCCCGCAAC
+CT--CGGCCG----C-CGGCA---GCGGGAACAA---CAACAGCAACAA-A-------G-
+G--C---------------GGCC--CCG-AGGGCGTCTCAGCCC-AGGCG---GCT-GCC
+T-CT-GCG-------GCCAGC
+>1190790_0:000535 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1190790_0","organism_name":"Sphecodes monilicornis","pub_gene_id":"ENSSSOG00015006516.1"}
+------ATGA---------A-TAAGAATA--A----A--TTTAATCTAAGTCA-AGA-AG
+ATATTG---A-----AAATGAATTAA--------------------TTAATGATGGTGAA
+AA--TGAT------G-CAGAGAATGCTATTAATTTTAAAA----TGCCA-AAATATTTTC
+A--T---------------GGAA--ATT-TA--CGGAATTATCA-AAAGG---ATG-GAC
+T----------------TCAG
+>1190790_0:000f3d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1190790_0","organism_name":"Sphecodes monilicornis","pub_gene_id":"ENSSSOG00015010843.1"}
+ATCAAAATGT---------C-GAAG-ACA--G----A--TGAGAACGCAGACA-CAGGAG
+ATACAG---G-----AGATAATTCAAATG---------------GATCGTCGGCGGAGAC
+CA--CATCGT----C-CCGTG---GTGGTGACTT---CGA----AACGA-A-------GC
+T--C---------------GAAA--CCG-AT--CGAAGTAAACG-TTTTG---ATT-ATT
+TAC----------------TG
+>1190802_0:001029 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1190802_0","organism_name":"Andrena minutula","pub_gene_id":"SMARCA1"}
+------ATGT---------C-GAAG-ACA--G----A--CGAGACCGCGGACA-CGGGGG
+ACACCG---G-----AGATAATTCGAATG---------------CATCCTCGGCGGAGAC
+CA--CGTCGT----C-CCGAG---GCGGTGATTT---CGA----GACCA-A-------GC
+T--C---------------GAAA--CCG-AC--CGGAGCAAACG-ATTCG---ATT-ACC
+TGCT-GAA-------GC--AG
+>1190802_0:0023d0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1190802_0","organism_name":"Andrena minutula","pub_gene_id":"ASC"}
+------ATGTTTTTAGTGTC-GATG-TAT--A----A--AAAGATCGT-GAAT-CACCCG
+TATCTA---G-----TTCATTGTCCTTTA---------------GATCCAAGTGGTTTGC
+CG--AAAA--------TAGAT---GAGGATTTAA---TTAA---ATC---A-------TC
+T--G---------------GTAA--ACT-TA--TGGT--------ATTAG---ATG-CCC
+TGCTTGCA-------AAACTT
+>1190802_0:002631 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1190802_0","organism_name":"Andrena minutula","pub_gene_id":"ENSELIG00005011290.1"}
+------ATGG---------CAGATG-GAA--A----TGGCGATGTAA-AGTCT-AATAGT
+TCAATTGATA-----CGA----GTCT------------------CATCAC------AGAC
+CC--TATGCA-ATTCATTAAT---GAGCCTCTAC---AAG----AAAACGT-------GG
+T--A---------------CAAC--ACA-AA--AAAAGAAAGCG-ACACGTTGACTTAGA
+TGC----T-------GAAAAT
+>119488_0:0008dc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"119488_0","organism_name":"Siniperca chuatsi","pub_gene_id":"122873401","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+------ATGT---------C-C---GACAGCGCAAACTGCGAGGAAC-AG-CGGGAAGAG
+CAGACT---GA-ACTTGAAGAAGCCGGAG---------------GAGCGGAGGAGAAGTC
+TG--ATTCTT----C--AG-----ATGCCGGAAA---AGA----GTC-A-T-------CT
+T-CA---------------GATG--CCG-GG--CCTGATGGACA-AGATG---CAT-CCC
+C-CT---------------CC
+>1196302_0:0014ad {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1196302_0","organism_name":"Corvus moneduloides","pub_gene_id":"116444083","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+------ATGT---------CCGCCGGGCA--G----C--CGCCGCCGCAGCCG-GACGAG
+CCGCCC---G-----CGCC---GCCG------------------CTGCCAC--CGGGCGC
+CA--CCACCG------GCGAG---GCCGTGGGGA---CGG----GGCCG-C-------CC
+TG-C---------------GCCG--CCG-G------CCTGGCCGGGGGCG---ACA-TCA
+AGAT-GGAGGAGTCTTTTGAT
+>1196302_0:002675 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1196302_0","organism_name":"Corvus moneduloides","pub_gene_id":"116450872","description":"probable global transcription activator SNF2L1"}
+------ATGG---------A-CCCGGGCCCCG------GCGAGGAGC-CC-CGC-----G
+CCTCCA---CA-T-CCTCCGCCACGGCCGTCGCGCAGGAGCCCGGCGCCGAGGAGAAAAA
+TG--ATCCCC----C--A------TTTCAACTCA---AAC----TTC-C-T-------CC
+A-AA--------------GGCAG--CTA-GA--CCTGAAA---A-AGAAG---T-T-G--
+A-CC---------------CA
+>1196302_0:003e3c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1196302_0","organism_name":"Corvus moneduloides","pub_gene_id":"116438725","description":"chromodomain-helicase-DNA-binding protein 8"}
+------ATGC----------AGTTC-TTC--G----TGGAGAACCCG-AG-CG-AGGAAG
+ACGCCGCCAT-----CGTG---GACA------------------AGGTCC------TGTC
+CA--TGCGCGTGGTCAAGAAG---GAGCTGCCGT---CGG----GACAATT-------GG
+T--G---------------GAGT--CCG-AG--G-AGTTCTTCG-TCAAGTACAAA-AAT
+TACT--CG-------TACCTG

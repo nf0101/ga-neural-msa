@@ -1,0 +1,72 @@
+>1049336_0:003226 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1049336_0","organism_name":"Ephemera danica","pub_gene_id":"B566_EDAN014972","description":"hypothetical protein"}
+TTGGATG-----TT---GCTGAAT-------TGGCTGC----T----------GGT-C--
+CC-AGTGTTG-----CCCGTGCCAG-----T------GCCATG-T-TTGGACAGACCATT
+CAGAATGTCGCACCAGT--TCAAG--------CT--ACCAAGAGAGTGATTC---TAC--
+--CTGTTTTTAAGTA--T-G-TGCAGAGAC-CTA------------C-A--------C--
+AA-GTCTTG
+>1049336_0:003cce {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1049336_0","organism_name":"Ephemera danica","pub_gene_id":"B566_EDAN017785","description":"hypothetical protein"}
+ATGCCAC-----TA---GTCCAATCAG-AGATGGAAGATGGAG--------CCGGG-T-G
+TT-CACA-AGTTTTATC--TCCGAAAAAGAAACCA--CCTATT-AAACAAGAAC------
+----------C---TGGAGAAG----TAGAAGAG---GC-TGG----GT-CC-------A
+-------C--TGAAC--A-C-AGAT-GGAGTCCGATG----------------ACAGCTG
+A--T--CTT
+>1049336_0:003e5d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1049336_0","organism_name":"Ephemera danica","pub_gene_id":"B566_EDAN019151","description":"hypothetical protein"}
+ATGACAA-----CCAAGTACTA---CA-ACTTTGA-CC----A--------CATGA-A-G
+AGTGGCG-AA-----TT------TGAG--GA------GTTGTA-CAACGCCTCCAT----
+----------CTACTCG--GACGT--GAGCGCCA--ACCAGGAGAG-AACGC---AGCAG
+GG---CTTGCAGGACGCT-T-GCCG-AGCT-C--AGGG--------CTT--------C--
+CT-C--TCC
+>1049336_0:0046d9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1049336_0","organism_name":"Ephemera danica","pub_gene_id":"B566_EDAN001728","description":"hypothetical protein"}
+CTGCATCCATTTAT---GCTGAGGAGAGTTAAGGCAGA----T--------GTGGA-G--
+CT-GGATTTG-----CC--TCCAAAGA--AA------GAGATG-T-TAGTGTACACCCCT
+C------TCACACCAAT--------------------CCAGGAT-G-AACTG---TACAG
+AGCTA-TTTTGAATC--A-G-TCCATCTAC-CAG------------C-A--------C--
+AT-G--AAA
+>1049336_0:00474d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1049336_0","organism_name":"Ephemera danica","pub_gene_id":"B566_EDAN002760","description":"hypothetical protein"}
+ATGAAGG-----AA---GACGAGGAGC-CCATGGAAGA----A--------GGAGATA--
+CT-AACGAAA-----AC--TCTGTTAG--TA------GTGATA-CTCAGAATGCGT----
+----------CTTCAGG--CGAGA--CATCATCA--AGAGGA-----AAATC---TGATG
+-----ATTTCGAGAC--A-A-AACTTGAAA-CTGATAG--------AAG--------C--
+AA-G--AGG
+>105023_0:0022a2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"105023_0","organism_name":"Nothobranchius furzeri","pub_gene_id":"107389532","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCCG-----AA---AGCGAA-------AACTGT------G--------CAAAA-CAG
+CG-GGAA-GA---------GCCGACTG--AA--CTT-GAAGAAGCCGGGGTAGCGG----
+----------A---GG-AGAAATCTGACTCATCAGATGCTGGA----AAAGA-------G
+-------TC-CTCCT--CAGATACT-GGTG-CAGATGGTCAAGATGCAT-CA-TCC----
+------TCT
+>105023_0:005461 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"105023_0","organism_name":"Nothobranchius furzeri","pub_gene_id":"129154855","description":"chromodomain-helicase-DNA-binding protein 4-like"}
+ATGATCT-----AC---CGATTTGTCA-CCAAGGCGTC----AGTGGAGGAGAGGA-T--
+CA-CGCA-GG-----TC--ACC--AAG--AA------GAAGAG------GATGCTG----
+-------ACTCACCTGG--TGGTC--------CA--ACCTGGTCTC-AGATCCAAAACCG
+-----GCTCCATGTC--C-A-AACA-GGAG-CTGG--A--------CGA--------C--
+AT-T--CTC
+>1052528_0:00266f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1052528_0","organism_name":"Aphelenchoides fujianensis","pub_gene_id":"M3Y99_01129900","description":"hypothetical protein"}
+ATGTCGG-----AC---GTCGAG-------ATGGAGG-----A--------CCGGA-C-G
+AG-CGCG-GG---------CCCGTCGG--AGGCCGA-GCGGAC-GGACGAGAGCGG----
+----------C---GGG--CGGGCGGACGAGTCG---AC-GGA----AG-AC-------G
+-------CC-CGCCC--C-G-AGCA-GGAG-CCGATGGACGCGG-ACTT-CGCGCCGCCG
+AA-G--CGC
+>1052528_0:00267d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1052528_0","organism_name":"Aphelenchoides fujianensis","pub_gene_id":"M3Y99_01132500","description":"hypothetical protein"}
+ATGTCGG-----AC---GTCGAG-------ATGGAGG-----A--------CCGGA-C-G
+AG-CGCG-GG---------CCCGTCGG--AGGCCGA-GCGGAC-GGACGAGAGCGG----
+----------C---GGG--CGGGCGGACGAGTCG---AC-GGA----AG-AC-------G
+-------CC-CGCCC--C-G-AGCA-GGAG-CCGATGGACGCGG-ACTT-CGCGCCGCCG
+AA-G--CGC
+>1052528_0:002da0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1052528_0","organism_name":"Aphelenchoides fujianensis","pub_gene_id":"M3Y99_01336300","description":"BMA-XNP-1, isoform a"}
+ATGCGG------CA---ATCCAA-------GCGGCTGC----G--------CAACA-A-G
+AT-TGCC-GC---------TCCGTTGG--ATTCCTCGGCAGAG-TCTAGCGAGCAG----
+----------C---CGGAGAGGGCGGCCGAACAG---GC-GGA----AA-GA-------G
+-----AACT-CGGGC--C-G-TCCA-AACG-C------TCTCGT-CTTT-CGATCAAAAA
+ATCA--ACC
+>1052528_0:003552 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1052528_0","organism_name":"Aphelenchoides fujianensis","pub_gene_id":"M3Y99_01557300","description":"hypothetical protein"}
+ATGGGAA-----AC---TTCTA---CT-CCATTGCAAC----A--------CAAGA-A--
+CG-CGCA-AA-----CC--TCAACTGG--TT------GCGGTG-TATCGCGAGCGG----
+----------CCGCGCG--GAGGC--CCTCGACT--TCCTGC-----AGTTC----GTCG
+-----TGCACGGCGC--C-T-TCCTCTGCA-C-GATCG--------TCGCCG-CCCTC--
+TG-G--GGC
+>1052528_0:003601 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1052528_0","organism_name":"Aphelenchoides fujianensis","pub_gene_id":"M3Y99_01579100","description":"hypothetical protein"}
+ATGTCGG-----AC---GTCGAG-------ATGGAAG-----A--------CCGGA-C-G
+AG-CGCG-GG---------CCCGTCGG--AGGCCGA-GCGGAC-GGACGAGAGCGG----
+----------C---GGG--CGGGCGGACGAGTCG---AC-GGA----AG-AC-------G
+-------CG-CGCCC--C-G-AACA-GGAG-CCGATGGACGCGG-ACTT-CGCGCCGCCG
+AA-G--CGC

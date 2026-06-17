@@ -1,0 +1,72 @@
+>1676925_0:003f7b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"1676925_0","organism_name":"Paramormyrops kingsleyae","pub_gene_id":"111833213","description":"zinc finger protein 271-like"}
+------------------------ATG---------------------------------
+GGGGC----------------------------------CCTAAAGAAACA-------CC
+AGTGGATTCAC----ACAGGAGAGAGGCCCTACCATTGCTCACAGTGTGGGAATAG-CTT
+CACT----GAATTACGATCCCTAAAGAGACACCAATGGATTCACACAGGGGAAAGGCCGT
+-----------ATCAGTGCCCCCAA-TG---T
+>176946_0:003ff7 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"112542493","description":"zinc finger protein 665-like"}
+------------------------ATGAAAA---------------------------T-
+GGGTC----------------------------------CCTTACATCTCA-------GA
+AAAGAATCCAC----CCAGGAGAGAAGCCATATAAATGCATGGAGTG--GG-------TT
+TACT----CAAAATAGTCACCTCACTTTCCATAAAAGGATCCACACAGAGGAGAAACCAT
+-----------ATAAATGCATGAAG-TGTGGA
+>176946_0:0046c4 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"103049616","description":"zinc finger protein 665-like"}
+------------------------ATGGA--------------------------GTGTG
+GAAAGACCTTTAC----TAATAGCAGT----------CATCTTACTTCTCA-------TA
+AAAGGATCCAC----ACAGGGGAGAAGCCATATAAATGCATGGAATGTGGAAAGAC-CTT
+TATT----CAGAACATTCAACTTATTTCCCATAATTGGATCCACACAGG-----------
+-------------------------------G
+>176946_0:004701 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"103066027","description":"zinc finger protein 665-like"}
+------------------------ATGGA--------------------------GTGTA
+GAAAATGCTTTAC----TACTAGCAGT----------ACTCTTACTTCCCA-------TA
+ACAGGATCCAC----ACAGGGGAGAAGCCATATAAATGCATGGAGTGTGGAAAGGG-CTT
+CAGA----ATGAGGAAACAACTTATTGCCCATAAATCGATCCACACAGG-----------
+-------------------------------G
+>176946_0:004783 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"107326655","description":"zinc finger protein 665-like"}
+------------------------ATGGA--------------------------ATGTG
+GAAAGAGCTTCCG----TAAAAACAGT----------TCTCTTACTGTTCA-------TC
+AAAGAATCCAC----ACAGGGGAGAAGCCATATAAATGCACCAAATGTGGAAAAAG-TTT
+CACT----AACAACTGGTCCCTCACATGTCATAGAAGGATCCACACTGG-----------
+-------------------------------A
+>176946_0:004b98 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"112543225","description":"zinc finger protein 160-like"}
+----GGGGAAAACTATATAAATGTTTGGA--------------------------ATCCG
+GAAAGACTTTCGG----AACAAGCCGT----------CAAGTTACTTCACA-------TG
+AAAGGATCCAC----GCAGGGGGAAAACTATATAAATGTTTGGAATCCGGAAAGAC-TTT
+CGGA----ACAAGCCGTCAAGTTA----------------CTTCA---------------
+-------------------------------C
+>176946_0:004c24 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"112543286","description":"zinc finger protein 271-like"}
+------------------------ATGTGTATAAA--------------------TTGTG
+GGGAC----------------------------------AATTTCA-CTTTGAGTAGCCC
+TCTTATTTCCCAT--AAAGAGGAGGAACTGTATCA---------GTGTGGAAAGGG-ATT
+CAGT----AAGAAACGGTTACTTATTTTACCACAAAAAAATCCCCCAAGAGAGAAACCGT
+-----------ATAA----------------A
+>176946_0:004cb6 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"176946_0","organism_name":"Python bivittatus","pub_gene_id":"103049554","description":"zinc finger protein 85-like"}
+ACAAGTGAGAAATCATATGAATGCCAGGA--------------------------GTGTG
+GAAAAAGCTTCCA-----TTTTGCAAC-------A--AACCTTACTTCCCA-------TA
+ATAGGATTCAC----ACAAGTGAGAAATCATATGAATGCCAGGAGTGTGGAAAAAG-CTT
+CCAT-------------------TTTGC------AACAAACCTTAC--------------
+-------------------------------T
+>1825980_0:00397b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"1825980_0","organism_name":"Gopherus evgoodei","pub_gene_id":"ENSGEVG00005018762.1","description":"Krueppel-associated box"}
+------------------------CCC---------------------------------
+GCCCC----------------------------------CCTTACTGGGAC-------CC
+AGAG---CCCCGTTCCCAGG--CAGAGCC-----------CCACGTGGAGAGAAGGACTC
+CCCATTCCCAAACCTGA--CCT----AGTCGCCC--GGCTAGAAGCAGGGGAAGAGCCAT
+GGCTCCCGGATTTCCAGGCCTCCGAGGAAAGG
+>194408_0:000b4f {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"194408_0","organism_name":"Rhinatrema bivittatum","pub_gene_id":"115083631","description":"gastrula zinc finger protein XlCGF26.1-like"}
+------------------------ATGAGTTTTGAACACCGCATGAGAAATCTGAGAGCA
+GAGAGACCTTTCCAGAGTAATAACAGTGATCAAATGACTTCTGACTTCC-A-------GC
+AGAAAGAGGAG----GAAGGGAAGAAATCCTTTCACTGTGACACCTGTGGCAAAAA----
+----------------------------------------CTTTAATAG-----------
+-------------------------------A
+>194408_0:000d1d {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"194408_0","organism_name":"Rhinatrema bivittatum","pub_gene_id":"115085981","description":"zinc finger protein OZF-like"}
+------------------------ATGACT------------------------------
+---------------------------------------TCTGCCTTC-CA-------AC
+AGAAAGAGGAG----GAAGGGAAGAAATCCTTTCACTGTGACACCTGTGGGAAAAA-CTT
+TAAT----AGAAAATGTCATTTTGTGTTGCACCAGAGAAGTCACCCAGGAGCGAGACCTT
+-----------TTCCATGCAAACAG-AAGTTA
+>194408_0:001004 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"194408_0","organism_name":"Rhinatrema bivittatum","pub_gene_id":"115083632","description":"zinc finger protein 664-like"}
+------------------------ATGACT------------------------------
+---------------------------------------TCTGACCTC-CA-------GC
+AGAAAGAGGAG----GAAGGGAAGAAATCCTTTCACTGTGTCACCTGTGGGAAAAA-CTT
+TAAT----AGAAAATGTCATTTTGTGTTGCTCCAGAGAAATCACCCAGGAGAGAGACCTT
+-----------TTTCATGCAAACAG-AACTTA

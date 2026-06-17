@@ -1,0 +1,72 @@
+>64176_0:005158 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114589641","description":"zinc finger protein 420-like"}
+GGG---GAGAAACCCTATCAGTGCTT-CAA---ATGCGGG-AAGAGCTTCACT-GATAG-
+CTCCAGTTTCACTAGGCATCAG--------------AG-----------------AATTC
+ATACAGGGGAGAAACCCTATCAGTGCTTCAAATGCGGGAAGA-----------GCTTCAC
+TGATAGCTCCAGCCTCA----------------------------CTT------------
+------CG
+>64176_0:005162 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"64176_0","organism_name":"Podarcis muralis","pub_gene_id":"114589666","description":"zinc finger protein 420-like"}
+T-----------------------------------------------TCAGT-TCGAG-
+CTCGGATCTCACTAAGCATCAG--------------AG-----------------AATTC
+ATACAGGGGAGAAACCCTATCAGTGCATGGAATGTGGAAAGA-----------GCTTCAG
+TCAGGGCTCCTCTCTCACTAGGCATCAGAGAATTCATA-------CAGGGGAGAAACCCT
+ATCAATGC
+>65483_0:0015ce {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"65483_0","organism_name":"Podarcis raffonei","pub_gene_id":"128412075","description":"zinc finger protein 420-like"}
+ATGA-------------------------A---ATGTGGA-AAAAGCTTCAGG-AAGAG-
+CTCCACTCTCACTTCCCATCAA--------------AG-----------------AATTC
+ATACAGGGGAGAAACCCTATCAGTGTGTGGAATGTGGAAAGA-----------GCTTCAC
+AGATAGTTCCTCTCTCATTTCCCATAAAAGAATTCATA-------CAG------------
+------GG
+>65483_0:001740 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"65483_0","organism_name":"Podarcis raffonei","pub_gene_id":"128412076","description":"zinc finger protein 420-like"}
+ATGG-------------------------A---ATGTGGA-AAAAGCTTCAGG-AAGAG-
+CTCCGATCTCACTTCCCATCAA--------------AG-----------------AATTC
+ATACAGGGGAGAAACCCTATAAGTGCGTGGAATGTGGAAAGA-----------GCTTCAG
+GAATAGCTCCCATCTCACTAGGCATCAGAGAATTCATA-------CAG------------
+------GG
+>6850_0:0017bb {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"6850_0","organism_name":"Limulus polyphemus","pub_gene_id":"106460205","description":"gastrula zinc finger protein XlCGF26.1-like"}
+ATGAGGGAGAAA--CTTT----------TATATCATCTAG-TAA--ATACATTTGTCAGG
+GTAAAAACTGATGAACCTGATCA--TTCACAAGAT-AT-----------------GGTTC
+TTG------------CT---GAGTACAGTGACAGTGATGAAGATGATATATTGAATTTAC
+AGAAAGATAGTGAA---------------------TTT-------C--------------
+------AG
+>74358_0:0020dc {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"74358_0","organism_name":"Podarcis lilfordi","pub_gene_id":"PODLI_1B012727","description":"---NA---"}
+ATGG-------------------------A---ATGTGGA-AAGAGCTTCAGT-CAGAG-
+CTCCTCTCTCACTTCCCATCAA--------------AG-----------------AATTC
+ATACAGGAAAGAAACCGTATCAGTGTGTAGAATGTGGAAAGA-----------GCTTCAG
+GAGGAGCTGCGATCTCACTTCCCATCAAAGAATTCATA-------CAG------------
+------GG
+>74926_0:0039ef {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"74926_0","organism_name":"Mauremys mutica","pub_gene_id":"123345043","description":"zinc finger protein 84-like isoform X1"}
+ATGCCGGTGAC---ATTCGAG-GAAG-TG------GCTGT-GTA--TTTCACTGA-G---
+----GGGCAGGGGGCTCTGCTGG--ACCCCAGTCAGAGAGCCCTCTACAGGG---ACGTC
+ATGCAGGAGAATTATGAGACT-GTGACCTCACTGGGACTCCC-----------CATTC--
+------------CCA--------------------AAC-------CTG------------
+------AC
+>74926_0:003c36 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"74926_0","organism_name":"Mauremys mutica","pub_gene_id":"123346055","description":"zinc finger protein 160-like"}
+ATGGGACAGAAACCCTATCAATGCCT-TAA---CGGCAGG-AACTCTTTGAAT-TGGAA-
+GTCAGCACTGACTACACATCAG--------------AT-----------------AAGCC
+ACATAGGAGAGAAACCCCATAAGTGCTTGGCCTGTGGGAAAA-----------GTTTCAT
+ACATAGGTCAGCCCTT-------------------------------G------------
+------TT
+>74926_0:003cc3 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"74926_0","organism_name":"Mauremys mutica","pub_gene_id":"123345739","description":"zinc finger protein 271-like"}
+ATGG-------------------------A---CTGTGGG-GAAAGTTTCATA-CAGAG-
+TTCAGACCTTGATAAACATCAG--------------AG-----------------AATCC
+ACACAGGAGACAGACCTCACAAGTGTGTGGACTGTGGGAAAA-----------GTTTCAG
+ACGGAGGTCAGCCCTTTTTAAACACCAGGCATTGCACA-------CAG------------
+------GA
+>74926_0:003d0b {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"74926_0","organism_name":"Mauremys mutica","pub_gene_id":"123346578","description":"zinc finger protein 260-like"}
+ATGCAGGAGAA---CTATGAG-ACTG-TGACCTC-GCTGG-GAT--TTTCCATTCCCAA-
+ACCTGAGCTGATCACCCGGCTGG--AACG-AGGAG-AA-----------------GAGCC
+ATG----GG---TGCCC---GATCTCCAGGCCTGCGAGGAAAGAA-------GGCTTC--
+CGA--GATGCCCCC---------------------ATA-------CAG------------
+------GT
+>75329_0:005b79 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"75329_0","organism_name":"Misgurnus anguillicaudatus","pub_gene_id":"129427030","description":"gastrula zinc finger protein XlCGF57.1-like"}
+ATGGCAGAAATA-TCTTCTG--GTTGTTT------GCAGATGAA--AAACACTTT-C---
+----TGTCCAAAAAGAAAGCAAAAAACAGAAGACAGCAAATCTTTTAC------------
+----------------------TTGCCCTCACTGTGAAAAGG-----------AATTTAA
+AAGAAAAGGAGACCTTGTG----------------GAGCACATGAGAA------------
+------TT
+>7574_0:001584 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"7574_0","organism_name":"Lingula anatina","pub_gene_id":"fhl1a","description":"Zinc finger C2H2 superfamily"}
+ATGGAGAACAC---CTTGAAA-GAAG--A------GCAGT-GGG---GAGACTAT-G---
+----AGACA------TTTGCTGT--TTCTCTAAAAAATACTTCTGTTCATGAAAGAATTC
+AGGATGGAAAAAAAGTACACAAATGTCAGTACTGTGATATGA-----------CATTT--
+------------CCTTATA----------------AAT-------CTA------------
+------AT

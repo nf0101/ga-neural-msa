@@ -1,0 +1,84 @@
+>8238_0:0007f5 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"8238_0","organism_name":"Thunnus orientalis","pub_gene_id":"ENSTORG00005020073.1"}
+ATG------GGT-AGTAA--TTT--CTAC-AT----------------------------
+-TGGC---TGGT----TT-GCC---CATCCCATATTC-----AATGGAGACT--ACAACA
+-ATACGATGAAGACAATTGTCCGAGAG--CG---AAGT----------------------
+-------TTAGC-----------------------------------T-GCT--------
+GGTC-TGCCAAAA--T---C-TC--GG---CTGCCTGTATTCA-CTCC-----TGATGAG
+ATAA--------AT
+>27404_0:001e18 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"27404_0","organism_name":"Daphnia galeata","pub_gene_id":"DGAL_LOCUS8898","description":"Glycoside hydrolase superfamily"}
+AACAGAATAACG-AATG---CGG--CAGC-AG----TTGAACGTTCCTTACAGTTTGCTG
+GTGGC---TGGT---TC--GCC---AGTCCAAT---T-----TGGGTT------------
+-------------------------AA--CGGAGACTAT---------------------
+CC------GCA----AGTGATGATTGA------TCTGAACT--GC--T-GCA--------
+GGTC-TCCCCCAA--T---C-TC--GT---CTT---------------------------
+----CCC--GTTTC
+>33443_0:000cfc {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"33443_0","organism_name":"Heliconius sara","pub_gene_id":"ENSHSRG00005006721.1"}
+ATG------GGG-CCAA---TCG--CTAC-GTACCTCTGTG---CCAAGAATATTTTA-C
+TTGGC-CACGCT---AAA-GTA---TATCATTTATA-----------T------------
+-------------------------GA--CGGACACTAT---------------------
+AGGAGTACACAACCAGGATCAGTTGGC------AT-----A--TC--T-TTA--------
+AGTT-TCACTTGGA-T---T-GA--GC---CAT---------------------------
+----CTT--CTGAC
+>55057_0:0008dd {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"55057_0","organism_name":"Mamestra brassicae","pub_gene_id":"ENSMBAG00000000782.1"}
+ATG------CAT-------------------T----------------------------
+-TGGC---AATT---TAT-GCC---CATCCAATATTC-----TCGGAGGTCG--GTAACT
+-ATCCCA------GTTTTGTTCGTGAA--CG---GATT----------------------
+-------AACAATAT-AAG----------------------------T-CGTGAACAA--
+GGGT-TCTTGCGG--T---C-AC--GT---CTCCCAGTTTTCT-CTGA-----TGAAGAG
+ATTAAAG--CCCTT
+>61482_0:0037aa {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"61482_0","organism_name":"Timema podura","pub_gene_id":"TPAB3V08_LOCUS14291"}
+GTC------GAG----------T--CAGC-AT----CACCC---TCAACTGCGA------
+TTGGT---CAGA---GC--CCA---AGACTAAT---T-----TCAG--------------
+--------------------------A--CGAGGACAAGGCTGCAGCATTGAGGGCCAAT
+CAGTTTACGCT----GGGTATTTACGCCCACCCCATTTATA--G---T-GCA--------
+--------GAGGGT-----------GA---CTA---------------------------
+----CCCTGCTATA
+>111923_0:0032ab {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"111923_0","organism_name":"Melanargia galathea","pub_gene_id":"ENSMGTG00000007075.1"}
+ATG------AGG-ACGAGGGTCG--CGAC-TC----------------------------
+-GG------------AGC-GCT---CAGCAGGGCTTC---------------CCCAG---
+---GTCGCGGC--------------TGCCCG---AGTT----------------------
+-------CACCCCCG-AGGA--------------------G--TTGGA-ACTGATCAGGG
+GAAC-CT---CCG--ACTACTTC--GGCCTCAACCATTACACGTCGCATCTG--GTATAC
+AGG--------AAT
+>116121_0:000aab {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"116121_0","organism_name":"Carcina quercana","pub_gene_id":"BRAKERCQUG00005007361.1"}
+ATG------AAA-GAGAAGATAG--CAGC-TA----------------------------
+-AG------------AGC-GCG---GAACAAGGGTTC---------------CTGCG---
+---ATCGAGAC--------------AGCCCC---AGTT----------------------
+-------CACTCCAG-AGGA--------------------A--GTGGA-ATACGTTAAAG
+GAAC-CT---CTG--ACTTCTTC--GGCCTCAATCATTATTCGAC--TTCCTATGTGTAC
+AGA--------AAT
+>151541_0:000566 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"151541_0","organism_name":"Danaus chrysippus","pub_gene_id":"DCHRY22_LOCUS1480","description":"Glycoside hydrolase superfamily"}
+ATG------TGGGACACA--TAT--TTAC-AC----------------------------
+-AA------------------A---CACCCTAAATTC-----ACGGTGGACCATTCGAAC
+GGAGACGTGGC--------------CG--CC---GATT----------------------
+-------CATATCAC-AAATACAAACA-------A-G--AT--ATAGT-ACT--------
+GATC-AA---CTC--A---A-TCAAAG----TGGGTTTGTTCG-CTCATCCAATTTAT--
+---------T--CA
+>214277_0:0017d9 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"214277_0","organism_name":"Noctua pronuba","pub_gene_id":"BRAKERNPBG00000014572.1"}
+ATG------GGA--CAA---GAG--CTGGAAG----ATAA-----CGA---------T-G
+ATGGC---TGTTGCACGTTTCTTTACATCA-TTATTT-----TCTT--------------
+-------TATA--------------TA--CA---GCTTG----CTGCATT----------
+T------AGCAA----G---AGGAGGC------CCAGTCGTGCGC--T-CCA--------
+GGGT-GAG--CAA--T---T-AC--TC---CTTCCCG--------------GATGATT--
+---------TCATA
+>287200_0:00575d {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"287200_0","organism_name":"Apoda limacodes","pub_gene_id":"BRAKERLAPG00005013326.1"}
+ATG------A----CT-----AA--CTTC-AC----------------------------
+-GG------------------A---CTACGAGAAATCCTTAGTCAAAGGAGCATCAGACT
+TCTTTGGTGTA--------------AA--CC---ACTA----------------------
+-------CACAACAG-TTTTTGTTTCT---------G--CT--ACCGTGAAT--------
+GTTC-AA---CAA--T---A-TC-------------CTGTCCC-CTCAATTACTGATGAC
+ATAGGAG--TCGGT
+>320037_0:001500 {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"320037_0","organism_name":"Ochropleura plecta","pub_gene_id":"BRAKEROPLG00005014449.1"}
+ATG------GAT-ATTG---AGG--CTGC-TG----ATGTA---TCTAATGAGTTTGA-G
+TGGGC---TGCT---TGG-GCA---CATCCGATATTT-----TCTGAC------------
+-------------------------TC--CGGAGACTTC---------------------
+CC-AAAACGCTTCAAAGAAAAAATTGC------AATTAAAA--G---T-GCA--------
+GA-----CCAAGGTTT---C-TT--TA---GAT---------------------------
+----CAC--GGTTG
+>572809_0:000e4a {"pub_og_id":"100026at33208","og_name":"Glycoside hydrolase family 1","level_taxid":33208,"organism_taxid":"572809_0","organism_name":"Agriphila straminella","pub_gene_id":"ENSYHFG00000009563.1"}
+ATG------TGC-ACAA---AAAACCTGC----------------------------T-C
+TTGGCACATGCA---AGA-GCT---TATCATATTTA-----------T------------
+-------------------------TA--TCAACGATTT---------------------
+AGGCGGTCGGAAGAGGATAAAGTATTT------AT-----C--GC--A-TTC--------
+AGTGCTCA-ATGGT-A---T-GA--GC---CTGCCAG-------CGAGGACAATGTAG--
+-TTGCGG--CTGAA

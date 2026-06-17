@@ -1,0 +1,60 @@
+>103695_0:004342 {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"103695_0","organism_name":"Pogona vitticeps","pub_gene_id":"110091335","description":"zinc finger and SCAN domain-containing protein 30-like"}
+ATG---------AAGGAGGAACGGGTTGGAGGTCTG--GACT-CAGAAGGAGG----ACA
+---------------AGAA-GGT-----CGAAGGACATCCTCT-TGGGC--------A-A
+GACAGCCTGACGATGTGGCGGAGGAAGTGAG-----GTGGGGA-----A-C--GTCCGAA
+GGGGTCAGGTGG-GA----ACTGGGCCAAG------------------AAAGG
+>146911_0:000deb {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"146911_0","organism_name":"Gekko japonicus","pub_gene_id":"107106581","description":"zinc finger and SCAN domain-containing protein 31-like"}
+ATG---------GTTCATCCTGAATCT------------ATG-AAGGAGCAGC----CCA
+GGTGGAGAGCGTGGCGAGA-GGG-----CAGAGAGGAACCACA-CTGGG--------AAG
+CCCAG----------TGGCAGGACTTCTTGGGGAGGCTGGATC-----C-C--CCT--CA
+--GGCCGGGTGG-GG----GAAGAAACACG------G---------CCCCTGG
+>445787_0:003db1 {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"445787_0","organism_name":"Leptobrachium leishanense","pub_gene_id":"ENSLLEG00000023008.1","description":"SCAN box domain-containing protein"}
+ATG---------GAGG--ACGTTATAAAACAGTT-----------GGTGTTGG----CTA
+-ATGCAAAACA--GCAACA-GGC-----TAAAGC---TACACAGCGGGACATGTTAAATG
+CTCT-GCAGAAGCAAACTCAGGT--GC----------TGCACA-----CGCAGCAG--CA
+--GATCAG-TGCTGT----ACAGGAACAG-----------------AC-ACAA
+>460621_0:000854 {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"460621_0","organism_name":"Euleptes europaea","pub_gene_id":"130493505","description":"zinc finger protein with KRAB and SCAN domains 7-like"}
+ATGAATGTGATAAAGGAGCAAACGTCTGCAGGACCA--GAAC-GAGGAGAGGG----CCC
+---------------AGAC-GG------AGCAGGAGATGCTAT-CAGGA--------TAG
+TTCATCCTGAAGATATGGCAGAGCGGCCCAG-----ATGGAGA-----G-T--GTGGAGA
+GAGGGCAGAGAG-GA----ACCG---------------------------CGC
+>470340_0:0045bb {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"470340_0","organism_name":"Lerista edwardsae","pub_gene_id":"lerEdw1_015808","description":"hypothetical protein"}
+ATG------------CAGGAATGGGCTGTGGGTCCCCTGGGT-GTGAAGGAGG----AAT
+---------------CCTT-GGACGAGGTGCGGGGGCAGAGCT-CCAGA----------G
+AACATGCAGAGGT-CT-TCAGAGACACCCAG-----CAGGA-------------------
+--TGTCAAAGAG-GAGGTCGCCTTGCCAGG-----CACTGGAA-----TTGCA
+>481883_0:00130b {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129327783","description":"zinc finger protein 397-like"}
+ATG------------GATCAAAACTCTGTAGGCCCA--AA--------------------
+---------------AGAAAGGA-----C--AGAAAAAGTTGT-CTGGA--------TAG
+TTCCGCCTGAAGGTGCGGCGGAACAGCCTGG-----ATGGAGA-----G-A--GTGGCGA
+GAGGGCAGAGAA-CA----ACTGGTCAAAGACCAGCAATGGGAATCCCAATGG
+>481883_0:001390 {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129327134","description":"zinc finger protein ZFP2-like"}
+ATG---------GAGAAGGAAGATGCTACGAGAGCT--AAAT-TGGAGAGAGA----ATC
+---------------AGAC-CGG-----AGAGGAAAATTCCCT-CATAT--------T-T
+TCCAGGTTGAGAGTATTAAGGAATTTCTTCA-----AAGGAGACCAGAA-G--ATCCCAA
+-GAATCAGCAAG--------GTGGA-GAGG------------------GTTCT
+>481883_0:0013f2 {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129328673","description":"zinc finger protein 420-like isoform X1"}
+ATG---------GCCA--CAGTTTTCCATCGGAACA--ATATCACGGAGCGATCACCCCA
+TATG-AAA-----ACGGAG-GGG-----CAAAGC---ACCACAGCAGGGG-------AGG
+CAC---CAGAGGGGACAGCAAAATCTC----------TTCGCG-----T-C--CTC--CA
+--GGACGGGAGC--A----TCAGGAAATT-----------------CCTTCAG
+>481883_0:00149d {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129328667","description":"zinc finger protein 420-like isoform X1"}
+ATG---------GAGCAGCAAGGCCCCACAGGCCCC--AGAT-CAGGGGAAGG----ATC
+---------------AGAG-GGG-----CGAGGAAAACCCCCT-CAGGT--------T-G
+TCCAGGCTGGGAGTATGAAGGAATTCCTGGA-----ACAGAGACTGGGA-G--ATCCAGT
+-CGATCAGCATG--------CAGGG-CAGG------------------GTTCC
+>481883_0:0017aa {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129327867","description":"LOW QUALITY PROTEIN: zinc finger protein with KRAB and SCAN domains 7-like"}
+ATG---------GGAAAGCAGAACTCAGCTGGGCTT--GAAG-AAGAAAGAGG----CCC
+TAAGGCCACCCAGGCGAG--GAG-----CAGAAGGAAA--TTA-TGGAA--------AAG
+AACAG----------T-GCTGAAGATCCTGG-----ATGGAGA-----C-A--CTA----
+----CCAGGTGG-GATGT-CCAGTGCCAGC------G---------CTTCAGG
+>481883_0:0017f3 {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129326957","description":"zinc finger and SCAN domain-containing protein 2-like isoform X1"}
+ATG---------GCCA--CAGTATTCCATCGGAACA--ATATCATGGAGCAATCACCCCA
+TATG-AAA-----ACGGAG-GGG-----CAAAGC---ACCACAGCAGGGG-------AGG
+CAC---CAGAGGGGAGAGCAAAATCTC----------TTCACC-----T-C--CTC--CA
+--GGACGGGAGC--A----TCGGGAAATT-----------------CCTTCAG
+>481883_0:0018cb {"pub_og_id":"1000137at33208","og_name":"zinc finger protein 397-like","level_taxid":33208,"organism_taxid":"481883_0","organism_name":"Eublepharis macularius","pub_gene_id":"129327806","description":"uncharacterized protein LOC129327806"}
+ATG---------GCCA--CAGTTTTCCATCGGAACA--GTATCACAGAGCGATCACCCCA
+TATG-AAA-----ACGGAG-GGG-----CAAAGC---ACCACAGCAGGGG-------AGG
+CAC---CAGAGGAGATAGCAAAATCTC----------TTCACC-----T-C--CTC--CA
+--GGACGGGAGC--G----TCGGGAAATT-----------------CCTTCAG

@@ -1,0 +1,72 @@
+>13093_0:0047cb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13093_0","organism_name":"Hydractinia symbiolongicarpus","pub_gene_id":"LOC130623928"}
+ATGAA--CA----------GGACTCCAAATACAAAT---GT-G--AATAAA---------
+C-AAG--G---CAG--T--ACCATAAATCATCA-TGGGTTAGGTCA----------ACA-
+-AAC---ATC-A--TATAATCTTGGGAACCCAA-GGTCAG-CT------GG--ACC-TTA
+--T---------------GGA-A--TTGC---AAGTCAGA---T-CACAGTATGCAGTT-
+------CAAGC
+>131215_0:001208 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"131215_0","organism_name":"Eretmocerus hayati","pub_gene_id":"QAD02_023488","description":"hypothetical protein"}
+ATGTC--CAAA-GAGGACGAGGCTGCTGAAACAGCC---GA-C--GTTGGC---------
+G-ATG--A---TGG--A--AGCG----ACCACG-AGGAAGAGGTAGA-------AAACGA
+AAAC---GAC-A--ATAACCA----AAACGAGA-ACTCAA-AT------GA--TTC-ATC
+--G---------------GGG-A--A--C---TCGTCT-----T-CACGTGGTGGAG---
+------CTGAT
+>131215_0:0035c1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"131215_0","organism_name":"Eretmocerus hayati","pub_gene_id":"QAD02_016012","description":"hypothetical protein"}
+ATGTC--GA-CTGCAATGGAG---ATTGAAACGAC----GACGATTTCGGC----ACGTT
+CCTCGGAG---GAGAGG--CCCGTCAAACT--G---GCCGGGTTGAG-------T--CG-
+CGAC---ATC-G--TCGACCC----ATCCGAGG-ACTCC----------GG----CTTCT
+CCA---------------GCA-TTTCGGC--CAACTCAA----A-CC-------------
+------CAGTA
+>13131_0:001910 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13131_0","organism_name":"Macrosiphum euphorbiae","pub_gene_id":"MEUPH1_LOCUS6078"}
+ATGA--------------------------------GTGAACAATTAAAATTAAATG-GT
+C-AAGATAGTGTTGATA--TTGGTAAAGAA--G-AAGATGAGTTGTA-------T--GA-
+AAAAAAATATGA--TTTAAGT----GTACATGA-ACATT--TT------AA-CAAC-ACT
+GAT---------------GAAGA--AATC---G-AT-AT----A-CCCAATATT-GGTT-
+------TCTTT
+>13131_0:002d59 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13131_0","organism_name":"Macrosiphum euphorbiae","pub_gene_id":"MEUPH1_LOCUS9908"}
+ATGAA--TG-AAACAACTGGA---ATGGATTCATCT---GATGAAATTGAT----A--TT
+C-TAATGG---AGGAAT--CCCCTCTAGAT--G---TAGGAGACGCT-------ATACA-
+AGAA---GAC-A--ATAACTC----TTC-GT-T-ACACAGTAT------GG----ATAAT
+GAA---------------GAA-A--GGGA--GAAAAGAT----A-TA-------------
+------AAAAT
+>13131_0:00488e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13131_0","organism_name":"Macrosiphum euphorbiae","pub_gene_id":"MEUPH1_LOCUS16751"}
+ATGGA--CAGCCCT----GAC---ATGGAAATTGAT---GACGATAACTAC-GAGCC-GT
+C-TAAAAACA-CAAAATCACCTGCCAAAAA--G---GATAATTTGGA-------TAACT-
+CAAA---AAC------GGATA----ATACCAATAATTCT----------GG----A-TCT
+GAA---------------GAT-G--AAGC---ATCTCCAT---C-CA-------------
+------AAGAA
+>13131_0:00520e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13131_0","organism_name":"Macrosiphum euphorbiae","pub_gene_id":"MEUPH1_LOCUS21755"}
+ATGAA--CC--A------AGA---AAGAAAA-ATGAGTAAACAATTAAAATTAAATG-GT
+C-AAGATAGTGTTGATA--TCGGTAAAGAA--G-AAGATGAGTTGTA-------T--GA-
+AAAA---AATGA--TTTAAGT----GTACATGA-ACATT--TT------AA-CAAC-ACC
+AAT---------------GAAGA--AATC---G-AT-AT----A-CC-------------
+----------C
+>13131_0:0077c7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13131_0","organism_name":"Macrosiphum euphorbiae","pub_gene_id":"MEUPH1_LOCUS30665"}
+ATGAA--CC--A------AGA---AAGAAAA-ATGAGTAAACAATTACAATTGAATG-GT
+C-AAGATAGTGTTGATA--TCGGTAAAGAA--G-AAGATGAGTTGTA-------T--GA-
+AAAA---AATGA--TTTAAGT----GTACATGA-ACATT--TT------AA-CAAC-ACC
+GAT---------------GAAGA--AATC---G-AT-AT----A-CC-------------
+----------C
+>13146_0:001ccf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13146_0","organism_name":"Melopsittacus undulatus","pub_gene_id":"101872902","description":"probable global transcription activator SNF2L1 isoform X2"}
+ATGGA--CA---CCGGCC------CCGGTACCGCCC---GT-GCGGATGGC---------
+G-A----G---C----T--CCCCTCCACCTCCG-CCGCTGCGGCCTCTGCGCAGGAGCC-
+CGGC---GCC-GAGGAGAAGA--------------------AT------GA--TCC-CCC
+----------------------G--TTTC---AACTCAAGCT-TCCTCCAAAAGCAGCTA
+GACCTGACAAA
+>13146_0:001ea0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13146_0","organism_name":"Melopsittacus undulatus","pub_gene_id":"101875240","description":"LOW QUALITY PROTEIN: SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGGA--GC--T------AAA---TCGGATT-AACAGAGATCTAGCTCTGT---------
+--------------------CCCTCACCCT--G-TGGCAGGGATCTT-------T--GA-
+TCCACCTCCAGG--G-TAATT----TTACAGAA-TCTTT--TGATGATGCT-CATC-ACC
+AGGAAAACAAAAAGAAATCCAGG--AAGC---AGATCCT----A-CG-------------
+----------T
+>13146_0:0039d2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13146_0","organism_name":"Melopsittacus undulatus","pub_gene_id":"117437861","description":"chromodomain-helicase-DNA-binding protein 8"}
+ATGGC--CGACCCC----ATC---ATGGACCTCTTT---GACGACCCCAAC-----C--T
+C-TTCTCCCT-CGAC-CCATTGGCCGACGA--C---GC--CTTTGGC-------T-CCG-
+CCCC---CTC------GGCCC----CGCCCCCT-CCTCA----------GCCAATC-ACC
+GAC---------------GAG-A--CCACGCCCCCTCCGGCGCC-TC-------------
+------CCATT
+>13151_0:003dae {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13151_0","organism_name":"Micromys minutus","pub_gene_id":"GCA_963924665.1:g17083.t1"}
+ATGTCGTCC---GCGGCCGAG---CCTCCGCCGCCC---CC-GCCTCCCGA---------
+G-A----G---C----G--CGCCTTCCAAGCCGTCAGCAGCGGGCGCCG-GCGGGAGCAG
+CAGC---GGC-G--GCAACAA--------------------AG------GC--GGC-CCC
+GAG---------------GGC-G--GAGC---GGCGCCGGCG-G-CTCCGTGTGCGGC--
+-------GGGC

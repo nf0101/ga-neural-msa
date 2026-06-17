@@ -1,0 +1,72 @@
+>10047_0:0053ee {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10047_0","organism_name":"Meriones unguiculatus","pub_gene_id":"110544089","description":"probable global transcription activator SNF2L1"}
+ATG--AAAC-----TTGGA----AG-TCC-TCAAGT-AAA---GAAAGATGATA----A-
+----------G---CA---G---AGCTT--G-ATTC--CGGT----TGGAGACTATCG-C
+CACA---GG----CGCACGGAAC-AAGAG-GAAGATGAAGAGC-TG---TT-G-TCT--G
+A-----G---AG----CAG------GA--AA---ACATCGAATGTGTGTGTTAG-A---T
+TTGAG
+>10047_0:005412 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10047_0","organism_name":"Meriones unguiculatus","pub_gene_id":"110544156","description":"probable global transcription activator SNF2L1"}
+GTT--TT-A-------AA-A--CCA-T------TTT---TATTACGCCGTATAAAAACTG
+AT------GTA---GAGAAG---AATCTG-C-CTCCCAA-AAAGGAAACAAA----GATC
+TACT---TGGGACTGAGT--AAAATGC-AAAGAGAG---TG----G--TAT-A-CAA---
+AA-----------ATTCTGA-TGA-AAGATATTGATGTT--------------------T
+TAAAC
+>10068_0:0001ba {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10068_0","organism_name":"Acomys cahirinus","pub_gene_id":"SMARCA1"}
+ATG----GA----GTCGGAC--ACG-GCC-AC-AGAGGCAG--CCACC-GTGGCAGTCT-
+----------C---GGA--TGCTAGAGCCACGATCGTG--GT----CATAGAGGATGAGC
+AGCC---TGG-GCCGTCC--ACC-TTTAA-GGAGGAG--GGAG-CG--GCT-G-CCG--C
+CGC-CAC---CG----A----AG--CC-------ACCACG-------------------G
+CCACT
+>10068_0:0030d8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10068_0","organism_name":"Acomys cahirinus","pub_gene_id":"SMARCA5"}
+GAG--GTAT-----TTGATG--ACGCATC-ACCTGG-AAA---GCAAAAAGAAA----T-
+----------C---CAA--G---AACCA--G-ACCCTACATA----TGAAGAAAAAA---
+TGCA---AA----CTGACCGAGC-GAATA-GAT-TTGAGTATT-TA---CT-A-AAG--C
+AGA-CAG---AG----CTGT-TT--GC--AC---ATTTCA----T----------TCAGC
+CTGCT
+>10068_0:003c5c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10068_0","organism_name":"Acomys cahirinus","pub_gene_id":"ENSACHG00000015471.1"}
+ATG--GATA-------GG-G--CC-----------------CACCGCCTGGGCCAGACAA
+AGCAG---GTC---ACTGTG---TACCGG-C-TTATCTG-TAAGGGCACAATTGAGGAGC
+G-CA---TTCTGCAGAGA--GCCAAGG-A-AAAGAG---TG----A--GAT-T-CAG---
+CGCATGG---TGATTTCTGG-TGG-GA-------ACTTC--------------------A
+AACCA
+>100784_0:00000d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104642070","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+GAA--TCTT-----TTGATG--ATGCATC-ACTAGG-AAA---ACAAAAAGAAA----T-
+----------C---CAG--G---AAGCA--G-ATCCTACGTA----TGAAGAGAAAA---
+TGCA---AA----CAGACAGAGC-AAACA-GAT-TTGAGTATC-TG---TT-G-AAG--C
+AGA-CTG---AG----CTGT-TT--GC--TC---ATTTCA----T----------TCAGC
+CTGCT
+>100784_0:000670 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104642893","description":"transcription activator BRG1"}
+CAG----CC----GGCGCAG--CCG-GCTCCCATGGTGCAGCTCCACCAGAAACAGAAC-
+----------C---GCA--T---CACGC--CGATCCAGA-AA----CCCAGAGGACTC-G
+ATCC---GG----TGGAA-ATCC-TGC-A-GGAGAGGGAGTAC-AG--GCT-G-CAA--G
+CTCGAAT---CG----CTCACAG--GA----------TC--------------------C
+AAGAG
+>100784_0:001574 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104634065","description":"probable global transcription activator SNF2L1"}
+ATG----CA----GACAGAT--CGA-GCAAAAAGGTTTGAATTCCTCCTGAAGCAGACAG
+AACTTTTTGCA--CATT--T---TATTC--A--GCCTGC-AG----CACAA----AAA-T
+CACC---G---ACAT--C--TCC-AT--T-GAAAGT---CAAGCTGGGACG-G-CCA--C
+GGA-TGA---AG----A------------AA---GATGAA-------------------A
+AACAG
+>100784_0:002246 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104637075","description":"chromodomain-helicase-DNA-binding protein 3-like"}
+CACGTGTCCCC--CACACCG--TCG-TCATC-----TTCGACTCCGACTGGAAC----C-
+----------C---CCA--C---AACGA--C-ATCCAG--------CAC--GTGTCCC-C
+CACC---GA----CGGCCAGGCC-AACAA-GGTGATGATCTAC-CG--GTTTGTCAC--G
+CGCGCGT---CG----GTGG-AG--GA--AC---GCATCA-------------------C
+GCAGG
+>100784_0:002613 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104637938","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+ATG--GTCCG-----CTCGG--CCG-GCA----------------AACTGGTGC----T-
+----------CATCGAC------AAGCTG-C-TGCCCAA-GC----TGAAGGCCGGTG-G
+-CCACAAGG----TGCTC-ATC--TTC-T-CCCAGATGGTGCG-TT--GCC-T-CGACAT
+C-----T---TA----GAGG-AC--TA--CC---TCATCC---AGAAGAGGTACCTC--T
+ACGAA
+>100784_0:002f78 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104631731","description":"chromodomain-helicase-DNA-binding protein 5-like"}
+-TG----CC----CTCCCCTGAAGG-GCAAA----------GTCCAGC----GCATCCTG
+CACTG--GGCC--TGGA--A---AGAGC--C--GCCGGC-CG----CCCCT----CTC-C
+CGCC---TGT-GCTGCTC--ACC-C---C-GGACGC---GGAGCTGGCTCT-G-CCC--C
+CGC-CAAAGGTG----CTGG-AGGGGA--TC---CCGGAG-------------------C
+GCGAG
+>100784_0:003171 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"100784_0","organism_name":"Balearica regulorum gibbericeps","pub_gene_id":"104640622","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+ATG--GTCCTGAAGGTGCTT--GTG-GGGTC-TTG-----GTGGCATCTGGAGA----C-
+--------------GTT------TGGGCT-C-ATCCCAA-GC----CCCCGGGGGATG-G
+TCCTGATGG----AGCAC-AAAG-TTC-T-CTTGACGGGCACC-CC--GCT-G-CAA-AA
+C-----A---CG----GTGG-AA--GA--GC---TCTTCA----G----------TC--T
+T-CTG

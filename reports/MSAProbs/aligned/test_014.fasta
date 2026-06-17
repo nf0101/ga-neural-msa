@@ -1,0 +1,72 @@
+>111125_0:0046cd {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS16160624"}
+ATGA-C-------GTCGCGG--TCAC----------ATGACCGTGACGTCA---TGG--A
+AGGTCCTTGTCGCATACCA-T-C--CT-TAGCACCAGA------A---------------
+------------CGTGCCA--CCTTGCTGGAA-CGGTCACCGGAGCGTC---GCGAGGAG
+CGGGAAAGGCG----C-----CGGAGG--------------------GGTGAAGA-----
+-TC--TGATTGGTA---TT
+>125878_0:0047a2 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108803526","description":"zinc finger protein 665-like"}
+ATGCAC------------------------------ACTGGAGAGAAGCCA---TTT-AA
+ATGTTCAG--AATGTGACCAG-T-GCT-T-CACACATA------GATCTAATCTTACTTC
+ACACATG-AG--GATCCAC--ACTGGAGAGAA-AC--CTTTTAAATGTT---C---AGAA
+TGTGATATGAG----C---TTCGCAC------------------------AAAGTTC---
+------T------T---GT
+>12930_0:000963 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"12930_0","organism_name":"Amazona aestiva","pub_gene_id":"AAES_23485","description":"C2H2-type domain-containing protein"}
+ATGGTC-------GCTGCCT--TCAC----------GTGGCAGCGCCC-CC---TGG--T
+GCGTCGTA--AGTCTGACA-A-A--CA-G--GTCAAGA------GCTT------------
+------------CATGCTG--GCCTGCCAGAA-ACATCCTCTTTCCGTC---C---TGAC
+TGTGGATATCA----C-----CTTTCT----------------CTTTCCTCCAGA-----
+-CC--TGGCTGGAG---TA
+>13347_0:002621 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"13347_0","organism_name":"Armadillidium vulgare","pub_gene_id":"Avbf_04487","description":"Zinc finger protein 26"}
+ATGCAT-------TTTGCAT-----------------------------------AT-TT
+GTTTGCTA--A-CGTAGATAATA--TT-C---CTCAGATGTGCGGCT------TGCCTGA
+AGTTAGC-TGTAGAAGCT---ACGTGGAAATTGGCGACTC-TTTCGGGCAAAC---AGA-
+TCTGGTAATTGCTGGCAATTTCGAG-----------------------------------
+--C--AAGG---GGAGCAG
+>1415580_0:00089c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"1415580_0","organism_name":"Microcaecilia unicolor","pub_gene_id":"115464361","description":"gastrula zinc finger protein XlCGF26.1-like"}
+ATGCAC--------CAGCGAATACAT----------ACGGCAGTGAAACCA---TAT-AC
+AAGTGCTA--AGTGTGGAAAA-A-ATT-A-TAGTCAGA------AAATTGACCTCTCAAA
+CCAGCAG-AG--AAGCTAT--GTAGGTGTGAA-AT--TGTTTACGTGTA---C---TGAG
+TGTGGTAAAAG----C---TTCA-------------------------------------
+-----------------GT
+>146911_0:00083a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"146911_0","organism_name":"Gekko japonicus","pub_gene_id":"107125735","description":"zinc finger protein 160-like"}
+ATGCA-----------GAGAATTCAG----------GGAGAAGCGAAAAAA---TAT-AA
+ATGTCTGG--AGTGTGGGAAA-A-GGT-T-CAGGTGGA------GTTACAACCTTACTTC
+CCATCAA-AG--AATTCAC--ACAGGGGAGAA-AC--CATATAAATGCC---C---GGAG
+TGTGGAAAGTG----C---TTTAG------------------------------------
+------G------A---GC
+>146911_0:000d42 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"146911_0","organism_name":"Gekko japonicus","pub_gene_id":"107106389","description":"zinc finger protein 665-like"}
+ATGAAC--------CAGAAA-----------------------AGG-TTCA---ACT-GC
+AAATTCA------GTGGTAAA-A--CA-T---ATCAGA------G---------------
+------------TGTTCCA--TCATTCTTGAA-TA--GGTATAAATGTG---A---GGAA
+TGTGGAAAGCG----C---TTCCATT--GGAGTAGTGCAAGGACTAGGCATCAAA--AGA
+TTC--ACACAGGGG---AG
+>146911_0:001878 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"146911_0","organism_name":"Gekko japonicus","pub_gene_id":"107109783","description":"zinc finger protein 420-like"}
+ATGCAT--------TGGAATGCCCAT----------AAGAGAAAGAAAATA---TTT-AC
+ATGCCTGA--AGTATGCAAAA-A-ACC-T-TCATCAAA------GTAAAAACCTTACTTC
+CGA------------TTAC--ACAGGGGAGAA-AA--AATATAAATGCC---A---GGAA
+TGTGGGAAAAA----C---TTCAGTC------------------------TGAG------
+------T------T---GG
+>146911_0:00303a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"146911_0","organism_name":"Gekko japonicus","pub_gene_id":"107117022","description":"zinc finger protein 665-like"}
+ATGAGG--A----GAAGTAA-----------------------GAG-TCCTGTAAATGGG
+AAAGCCA------ATGATAAG-A--AA-A---ATCAGA------A---------------
+------------AATCCAA--ACAGGTGAGAA-CC--CACCTAAACACA---T---GGAA
+TATGGAAAAAG----C---TTCAGTCATGACAAAGTCCTTG--CTGACCATCAAA--GTT
+TGC--AC------A---AA
+>146911_0:0032f7 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"146911_0","organism_name":"Gekko japonicus","pub_gene_id":"107117835","description":"zinc finger protein 883-like"}
+ATGGAA-------AAAGAGGATACATATTCAGA-C-GTGACAGAGAA-------GTT--T
+GAA-TATT--TGGATGCAG-C-AAGTAAG-GAGGAAGG------AAAACAACC-ACCCGA
+AAGGA-GGAATAATTCCGGTCTTTTGCAGTGG-------GGTAACTCTC-TAC---AGGA
+A-----------------------------------------------------------
+--A--ATACACGTC---AA
+>1529436_0:0003dd {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"1529436_0","organism_name":"Anneissia japonica","pub_gene_id":"Zfp74"}
+ATGCGA-------GATGA---T--ATTTGCAGCACAATGTCAGAACA-------AGA--A
+GCG-CATT--TGCATAACG-C-T-------------------------CTGAA-TCCTGA
+AATTA-A-AGTTGAACCAGGCCAGTGCAGTGTTTT--T-GATAACTATC---C---AGAA
+AGAGAAGATGG----T---TATGGT--------------------------T--------
+--TTTTTAAAAACG---GT
+>158441_0:00064a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"158441_0","organism_name":"Folsomia candida","pub_gene_id":"110857628","description":"zinc finger protein 93"}
+ATGTCCAACGAACTCTGCCT----------------------------------TCT-TT
+GTTTGCAA--GGAGTGGACAA-G--G-------ACGAGAGCGCAGCAAAATCCGTCCAAA
+AATTCAA-AGTCGAAACC---CTCTGCAAACTGTTGGCACCTTGCCATC---C---A---
+------AATTACAAACCTTTTCATA--------------------------------A--
+-TC--AATT---CG---AA

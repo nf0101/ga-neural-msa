@@ -1,0 +1,72 @@
+>2870497_0:00184d {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"2870497_0","organism_name":"Esperia sulphurella","pub_gene_id":"BRAKERHEEG00000015076.1"}
+ATGC--------------------------------------------------------
+---------------------------------------------GCA---AAA------
+----CA------CTAGTGCTCAGAGTACGGGGCAGCGTGCCGCC-ACTGCTGCTCCCAGA
+AA----TGCCGGTTGCCATGCTGTGT--TCTGATGCAGAGCTTTTGGGGATGAAAGTCAC
+GGCTCC---ACTGCCGGTGCCCAGTCGATCTGACTGGGA------C
+>301037_0:000b94 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"301037_0","organism_name":"Bembecia ichneumoniformis","pub_gene_id":"ENSBICG00000010492.1"}
+ATGC--------------------------------------------------------
+---------------------------------------------GGA---GCA------
+----CG------CTCGTGCTTAGAGTGCGAGGCAACGTTCCTCC-ACTGCTACTTCCGGA
+GA----CACCGGTAGCCATGCTGTGT--TCCGACGCGGAACTTTTGGCTATAAAGTTTAC
+GCCTCC---GCATCCAGCGCTGAGTTTCTCCGACTGGGA------C
+>572776_0:001f71 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"572776_0","organism_name":"Idaea dimidiata","pub_gene_id":"BRAKERIDDG00000012962.1"}
+ATGA--------------------------------------------------------
+---------------------------------------------TGT------------
+TTATAA------CTTACGCATCTCG--CCTAG-TGCGTTCATCCCAAAACTTTTCCCAAA
+AGCTAGATCTGTTTTTGATTCGAAGTACGCTGGTGCTGAGCGTGCGAGGCAGAGTGC---
+--CTCCACTGCTGCTGC---CT----GAGACTCCA--GTACACATG
+>721165_0:0008fd {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"721165_0","organism_name":"Watsonalla binaria","pub_gene_id":"BRAKERWBNG00005010624.1"}
+ATGT--------------------------------------------------------
+---------------------------------------------GGC-GTAAACGG---
+--TTTA------CTCACGCATCGCG--CCTAG-TTCTCTCATCCCAGAATTTTTCCCAGA
+AACTGGATCTGTTTTTGATGCGCAGCACGCTGGTACTGAGCGTGCGGGGCAGCGTGC---
+--CACCGCTGCTGCTGG---CC----GACACGCCT--GT------C
+>753202_0:000ea3 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"753202_0","organism_name":"Noctua fimbriata","pub_gene_id":"Gm16314"}
+ATGT--------------------------------------------------------
+---------------------------------------------TGA---AAACAGCTA
+ATTTTA------CTCACGCATCGCG--CCTGG-TGCGTTCGTCCCAGAATTTCTCCCAAA
+ACGTGGATCTGTTTTTAATCCTGAGCACGCTGGTGCTGAGCGTGCGGGGCAGCGTGC---
+--CGCC---GCTGCCGG---CC----GCTACGCCG--GT------G
+>878056_0:001141 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"878056_0","organism_name":"Leistus spinibarbis","pub_gene_id":"BRAKERLSBG00005010194.1"}
+ATGCTACA-CTGTTCAACCATCC-------------------------------------
+---------------------------------------------TGAAACCATCCGATA
+ATGTCCCTAACACTTACAAGTCCCG--CTTGG-TTCGCTGCTCCCAGAATTTATCCCAGA
+ACGTCGACCGGTTCTTGATACGTAGCGCGCTTGTAGATAAGGTGCGTGGCAGA-TGC---
+----------------------------------------------
+>934829_0:004187 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934829_0","organism_name":"Crocallis elinguaria","pub_gene_id":"BRAKERCENG00000005782.1"}
+ATGGA-------------------------------------------------------
+---------------------------------------------TTTGGGTTTCTAC-A
+ATGTCA------CTCACGCATCTCG--CCTGG-TACGCTCATCCCAGAATTTTTCCCAGA
+ATGTGGATCTGTTCTTAATGCGCAAAACGCTGGTGCTGAGGGTGCGCGGCAGCGTGC---
+--CTCCACTGCTGCTGC---CC----GACACG--------------
+>987458_0:0012b8 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"987458_0","organism_name":"Fissipunctia ypsillon","pub_gene_id":"BRAKERINSG00005013226.1"}
+ATGA-------------------------------------AAAGCCATATTTTGCTATC
+GCGTAGATTTTGGTTGGTGATATATACGTGTTTCATAACTGATGATGA-AAAAACAGCTA
+ATTTTA------CTCACGCATCGCG--CCTGG-TGCGTTCGTCCCAGAATTTCTCCCAAA
+ACGTGGATCTGTTTTTA-------------------------------------------
+----------------------------------------------
+>987475_0:001e0d {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"987475_0","organism_name":"Charanyca ferruginea","pub_gene_id":"BRAKEREREG00000016128.1"}
+ATGA--------------------------------------------------------
+---------------------------------------------------AAACAGCTA
+ATTTTA------CTCACGCATCGCG--CCTGG-TGCGTTCGTCCCAGAATTTCTCCCAAA
+ACGTGGATCTGTTTTTAATTCTGAGCACGCTCGTGCTGAGAGTGCGCGGCAGCGTGC---
+--CGCTGCCACTGGCGG---CT----GCCACGCCG--GT------G
+>987862_0:0019e2 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"987862_0","organism_name":"Acronicta leporina","pub_gene_id":"BRAKERICRG00000014415.1"}
+ATGGCTTT--AAGTCAAGA-GAC-------------------------------------
+------------------------------------------TGGTGC-AAGAACAGTTG
+ATTTTA------CTCACGCATCGCG--CCTGG-TGCGTTCGTCCCAGAATTTCTCCCAAA
+ATGTGGATCTATTTTTAATTCTGAGTACGCTGGTGCTGAGCGTGCGGGGCAGAGTCC---
+--CACCG---------------------------------------
+>987869_0:001bf9 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"987869_0","organism_name":"Agrochola litura","pub_gene_id":"BRAKERTLCG00000018109.1"}
+ATGA--------------------------------------------------------
+---------------------------------------------TGAAAAAAACAGCTT
+ATTTTA------CTCACGCATCGCG--CCTGG-TGCGTTCGTCCCAGAATTTCTCCCAAA
+ACGAGGATCTGTTTTTAATTCTGAGCACGCTGGTGCTGAGCGTGCGAGGTAGCGTGC---
+--CGCCGCCGCTGCCGG---CC----GCCACG--------------
+>987875_0:0012c4 {"pub_og_id":"100007at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"987875_0","organism_name":"Amphipoea lucens","pub_gene_id":"GINS2"}
+ATGTGTCAACTATTCGAGCATGCTGTCTGTTTCCCACATGATAAGCCATATATTGCTATC
+GCGTGGAATTTGGTTGGTGATATTT-TGAATTTCATAACTGATGATGA-AAAAACAGCTA
+ATTTTA------CTCACGCATCGCG--CCTGG-TACGTTCG-------------------
+------------------------------------------------------------
+----------------------------------------------

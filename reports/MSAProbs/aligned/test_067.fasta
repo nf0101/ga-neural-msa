@@ -1,0 +1,60 @@
+>111917_0:00086e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111917_0","organism_name":"Lasiommata megera","pub_gene_id":"SMARCA5"}
+ATGTCACA--------AGC--A--GA--AGACC-CGATGG---ATGCAGCAGATGTG---
+GG--TGA---TAATTC-------AAA------------TGCCTC---AT-CAAGTGAC--
+------ACGCCGTCATC-----CAGGGGC-----AAGGAAGGAGACT----TCGAAAGTA
+AGATTGAAACTGATCGCTCTAAAAGATTTGATTTCTTGC------TA
+>111923_0:001b23 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111923_0","organism_name":"Melanargia galathea","pub_gene_id":"MRPL14"}
+ATGCAGCA-CGGCGCGCGC--T--GG--ATCCC-CGCCGA--CGTGTGGCGGCGGCAGGG
+GA--TGA---CGGCTCAGGAAATGAC------------TTTACC---GTTAGATGTTG--
+------TTATACCCACAAACTCGGCCGAGAAAACCAATATCGTGCTC-----------AA
+AGCCGGCCAGCG----AGT---------------CAT---------G
+>111923_0:001cbb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111923_0","organism_name":"Melanargia galathea","pub_gene_id":"SMARCA1"}
+ATGTCACA--------AGC--C--GA--AGACC-CAATGG---ATGCAGCTGATGTG---
+GG--TGA---AAATTC-------TAA------------TGCCTC---CT-CAAGTGAC--
+------ACACCGTCATC-----AAGGGGT-----AAGGAAGGAGACT----TCGAAAGTA
+AGATTGAAACTGATCGCTCCAAAAGATTCGATTTCTTAT------TA
+>1124515_0:000eed {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1124515_0","organism_name":"Eristalis arbustorum","pub_gene_id":"SMARCA5"}
+ATGTCGAA--------TAG--A--AA--TAAAA-AGGAAA---AAGTGTTCGAATTA---
+AG--TGG---ACAATC-------GGAGCAGAATAATAATGAT-----AT-CG-AGGAA--
+------ATGCA-AGGTT-----CAG--TG-----AAAGGGAGTGAAG----GTGCAAATA
+AATTAGACCACGACCGTTCGAAAAGATTTGATTA------------T
+>1124515_0:000f27 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1124515_0","organism_name":"Eristalis arbustorum","pub_gene_id":"ENSEARG00000003607.1"}
+ATGTCTAA--------CGA--A--GA--TGATGTCGCCG----ATGTTGTGGAAGCT---
+AA--TGA---AAATTC-------GAA------------TGAAACTACCT-CTGAAGAA--
+------ACTAATTCATC-----TGCCGAG-----AAAGAAGTTGAAT----TCGATAATA
+AAATAGAGACTGACCGCAGTAAAAGATTTGATTTCTT---------G
+>1124558_0:0003fc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1124558_0","organism_name":"Eupeodes latifasciatus","pub_gene_id":"SMARCA5"}
+ATGTCTAA--------CGA--A--GA--AGAAA-CACCTA---ATCTGGCCGAAGCC---
+AA--TGA---GAATTC-------GAA------------TGAAACAACTT-CGGAGGAG--
+------ACAAATTCTTC-----CGCCGAG-----AAGGAAGTCGAAT----TTGATAATA
+AAATTGAGACAGATCGCAGCAAAAGATTCGACTTTTT---------G
+>1124559_0:000426 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1124559_0","organism_name":"Eupeodes luniger","pub_gene_id":"BRAKERRHKG00000011007.1"}
+ATGTCTAA--------CGA--A--GA--AGAAA-CACCTA---ATCTGGCCGAAGCC---
+AA--TGA---GAATTC-------GAA------------TGAAACAACTT-CGGAGGAG--
+------ACAAATTCGTC-----CGCCGAG-----AAGGAAGTCGAAT----TTGATAATA
+AAATTGAGACAGATCGCAGCAAAAGATTCGACTTTTT---------G
+>112525_0:006cdc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"112525_0","organism_name":"Biomphalaria pfeifferi","pub_gene_id":"Bpfe_027871","description":"SWI/SNF-matrix-actin-related regulator of chromatin subfamily A member 5"}
+ATGTCTGA--------TTC--A--G---------AGCAAGAATTTTTGGATGAGCAAGAT
+GAATTGC---CTCCAGATGAAATAAG------------TGGCCC---AT-CAATTTTG--
+------CTAAAATCACCCCCAAGGCCTGGA-CCCAAGGATGAAGCTT----ATGAAGAAA
+AACTGGAAAAAGACAGGAG---------------CAA---------T
+>1126389_0:000165 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1126389_0","organism_name":"Ectemnius continuus","pub_gene_id":"ENSECTG00005003576.1"}
+ATGGCACG--------TTGTCATAGAATAGGCC-AGACTC---GTCCAGTAGTTATT---
+TA--TAGACTATGTAC-------GAA------------AGGCAC---GA-TAGATGAA--
+------AGAATTATTAC-----CCG--AG-----CTAATGCTAAACG----TGTATTAGA
+AAAAGCAGTCATTTCGAA---AAAAGGTCGAT-CATT---------G
+>1126389_0:00035e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1126389_0","organism_name":"Ectemnius continuus","pub_gene_id":"ENSECTG00005004880.1"}
+ATGATGGA--------GTT--T--GA--GAGAT-TTG------CTCC-ACAAATACC---
+TG--TTA--TATTATT-------GCA------------TGCCCC---GG-CAGCAGAACG
+AAAGGAAATATATGATC-----AA---AT-----AAAACAGCGGTATTCAATTGGAAATA
+ATTTTACAACACGTC-CAGTTGTAATTACTA--GCTT---------T
+>1126389_0:001674 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1126389_0","organism_name":"Ectemnius continuus","pub_gene_id":"SMARCA1"}
+ATGTCGAA--------GGC--A--GA--GGAAA-ACGCGG---ACACCGGGGACACG---
+GG--TGA---GAACTC-------GAA------------TGGCTC---GT-CAGCGGAG--
+------ACCACGTCGTC-----CCGCGG-----------CGGCGACT----TCGAAACAA
+AGCTCGAGACTGATCGCAGCAAGCGTTTCGACTTCTTGCTGAAACAG
+>1126402_0:000658 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1126402_0","organism_name":"Andrena hattorfiana","pub_gene_id":"SPTBN1"}
+ATGTTTCCCCGTTTACCGC--G--GG-AAGATC-CACGGATGCGTGTAGATGGGGCT---
+AG--CAA---TAGTTT-------TGG------------AGGGACAA-TA-TGGCGGCG--
+------ATTGAATCGTG-----GTTATAT-----CAAGCACGCGTTT----ACGTGG---
+ACGTT-GGGCCGATCAGTGC-------TCCCCTCCTG---------T

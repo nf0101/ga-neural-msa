@@ -1,0 +1,72 @@
+>30732_0:003669 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30732_0","organism_name":"Oryzias melastigma","pub_gene_id":"118599702","description":"oocyte zinc finger protein XlCOF6-like"}
+ATGGAC--GGTACGACTGATGGACTTC-TAAAGTT--TCAAATG--TAT--TT-------
+-----GATAATAACA--CAAAAAACATT----AAC-AGGTC---------TCAGACTT--
+-----TCTTGTGTTTGTGTCC---C--T-G--CAGTC------CTCC-CCCAGCAT----
+--TGGTTGA-TAAAAGATG-AAG-ATATCTGC-AAC------------------------
+CAG
+>30732_0:003edb {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30732_0","organism_name":"Oryzias melastigma","pub_gene_id":"112138781","description":"LOW QUALITY PROTEIN: gastrula zinc finger protein XlCGF57.1-like"}
+ATGGAAATCCCTTCTTATGAG-------GAAAATGAGAACAGT-----------------
+------------GAA---GCA-AATCTAAACAATC-AGCAGAACTTTAATGTAACTGA--
+--GAGTCA-----GGATGAAG---AAGAAAACCAACATGAAGAATCAACATCA-AC----
+--TACAGATGAA-GAGACA-----GACC---C-ACAG-----------------------
+AAC
+>30732_0:005165 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30732_0","organism_name":"Oryzias melastigma","pub_gene_id":"112157959","description":"gastrula zinc finger protein XlCGF57.1-like"}
+ATGTCTTCACCTGCTCAGAAA-------GAGTCTG---ACAGA---GAA--CAAC----T
+TTCTGCTGCTGAAGA---AACCTTCAGA----CTC-TGTGA--------AGGAACCAT--
+--CGTCCA-----GAATGAGAATGAGGA-GCTCTGTC------ATCAGCGCAG-AT----
+--TGCTGGATATCACCAAG-----AACC---C-GCA------------------------
+--G
+>30732_0:0055a4 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30732_0","organism_name":"Oryzias melastigma","pub_gene_id":"112141710","description":"zinc finger protein 883-like"}
+ATGTCTTCATTTGCTCAGAAA-------GATTCTG---TCAGA---GAA--CAAC----T
+TTCTGCTGCTGAAGA---AACCTTCAGA----CTC-TGTGA--------AGGAACCAT--
+--CGTCCA-----GAATGAGAATGAGGA-GCTCTGTG------GTCAGCGCAG-AC----
+--TGCTGGATATCACCTGG-----AACC---C-GCA------------------------
+--G
+>30732_0:005614 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30732_0","organism_name":"Oryzias melastigma","pub_gene_id":"112139787","description":"oocyte zinc finger protein XlCOF6-like"}
+ATGTCTTCAGAAGCTCAGAGG-------GAGTCTG---TCATC---GAG--CACC----T
+TTCTGCTGCTGAAGA---AACATTCAGA----GTC-TGTGA--------AGGAACCAT--
+--CGTCCA-----GAATGAGG---AGGA-GCTCTGTG------GTCAGAGCAG-AC----
+--TGCTGGATATCACCGGG-----AACC---C-GGAG-----------------------
+CTT
+>30732_0:0057fd {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"30732_0","organism_name":"Oryzias melastigma","pub_gene_id":"112139560","description":"gastrula zinc finger protein XlCGF57.1-like"}
+ATGGATCCCCATCCACTGGAA--TGCCTGCTGCTG---CCTGT---CCT--CCCCCAGGA
+TTATGTGGCTGAAGAGGAAGATCTCTGC---AACC-AGCAG--------AGGAACCTC--
+--AGAGAA-----GA-AGAGA---AAGA-A--C------------CAGAACC--TC----
+--TACAGATTA--AAGAGG-----AACA---G-GAA------------------------
+GAA
+>35005_0:001b48 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35005_0","organism_name":"Thamnophis elegans","pub_gene_id":"116509023","description":"zinc finger protein 345-like"}
+ATGAG--CCG--GAGCCGAAG-------GGAGATG---CCCGGAGGGAG--AAGC-----
+--CGGGAGAAGGAGG---GAAAGGCGGA----AACAAGCGG--------AGCAGCCGAGA
+CGCTTCCG-----GAGTGCGG---A-GA-GTCCT----------TCAGCACAG-ACGGAA
+AACGCGGGA-ATCCCCGAG-----GAAG---AAGAA------------------------
+-CC
+>35019_0:001a74 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35019_0","organism_name":"Thamnophis sirtalis","pub_gene_id":"106542683","description":"zinc finger protein 665-like"}
+ATGGAGTGT---GGAA--AGA-------CCGTT-G---CTCGAA--GAGGTGAAC-----
+TTATTTCCCA--TAA---GAT-GATCCA----CAC-AGGGG--------AGAAACCGT--
+--ATAAATGCATGGAGTGTGG---A-AA-GGCCTTTG------CTCAAAGAGG-TA----
+--ATCTTAT-TTCCCATAAGATGATCCA---C-ACCG-----------------------
+-GG
+>35019_0:00279d {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35019_0","organism_name":"Thamnophis sirtalis","pub_gene_id":"106546696","description":"zinc finger protein 708-like"}
+ATGGTGTGT---GGAA--AGG-------GTTTTAG---CCAGCA--GAG--CAAC----C
+TTAGTTCCCA--TAA---AAG-GATCCA----CAC-AGGGG--------AGAAGCCAT--
+--ATAAATGTATGGAATGTGG---A-AA-GACCTTTA------CTCAGAGTGT-TC----
+--AGCTTAC-TTGCCATAAAACAATCCA---C-ACAG-----------------------
+-GG
+>35019_0:002abd {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35019_0","organism_name":"Thamnophis sirtalis","pub_gene_id":"106547643","description":"zinc finger protein 227"}
+ATGAGG----------------------------G---CTTGGG--GATG-TAAC-----
+--------AA--GAG---TCA-GCTCCA----CAC-AGGAG--------AGAAACCAT--
+--ATAAATGCATGGAGTGTGG---A-AA-GACTTTTG------CTCAAAGATG-TC----
+--ATCTTAT-TTCCCATAAAAGTGTCCA---C-TCAGGAGAAAAACCATATAAATGTATG
+GAA
+>35019_0:003796 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35019_0","organism_name":"Thamnophis sirtalis","pub_gene_id":"106551555","description":"zinc finger and SCAN domain-containing protein 2-like"}
+ATGGCA------------AAA-------GGTTTGG---TCAGAA--CAG--CTTC----T
+TTGTGGTTCA--TGG---AAC-AACCCA----CCC-AGGAG--------AGAAGCCAT--
+--ACGAGTGCTCCCAATGTGA---A-T---AC-TTTA------GTGAGCAT-G-GC----
+--AACATGGACT--------------CG---C-ACAGGAGAGAAACCCTTTGAATGCCCT
+ATC
+>35670_0:000e4a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"35670_0","organism_name":"Naja naja","pub_gene_id":"ZNF699","description":"C2H2-type domain-containing protein"}
+ATTTG-----T-CCACATTGGTATTTC-TATTCTA--TCCAGAA--GAT--CTCC-----
+--CAAATTCAAAACT--CAGCAAGAAAA---AACC-AGAGG---------GCAATCTT--
+--C--TCTTTTTGTATTGTAC---A--A-GGACTGTT------TCCA-ATCAGTTG----
+--TGCTTTA-TACAAATTA---G-TTGT---G-AAT------------------------
+GAA

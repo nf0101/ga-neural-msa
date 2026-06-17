@@ -1,0 +1,72 @@
+>1112836_0:000298 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R05161","description":"SMCA4 protein"}
+ATGCGGCGGGACA-----C--------GGCGC--TGGAGACGG-----CG--C-------
+-TCAATGC-CA----------AGGCCTACA----------AGCGCAGCAAG-------CG
+-GCAG---TCGTTACGCGAGGCCCGG-A---T---TACGG--AGAAGCT-----------
+G-GAGAAGCAGCAG-A--AGATCGA-GC--AGGAGCGGA-AGCGCCGG-CAGAAGCAT--
+C-----AG
+>1112836_0:0008a4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R15236","description":"SMCA5 regulator"}
+ACA--AGA-GT-------CTTAGATA----TC--TTGGAAGAT-----TA--C-------
+-TG---TA-TGT-----GG--AGGAATTATG---------AATATTGCAG-----ACTGG
+-ATGG---AC-----AAA-CTCCT--CA---CAATGAACG--ACA-------GGCTT-CT
+A-TTAATGCATTCAACGATCCTGACAGC--TCAAAATTTGTGT-------TC----AT--
+GTTG-AGT
+>1112836_0:0008a5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R09405","description":"SMCA5 regulator"}
+TTG---GC-AT--T----TACAGA----------GTGGATTGA-----AC--C-------
+-ACCTAAA-AGA-----GA--AAGAAAAGCC---------AATTATGCTGTG--GATGCT
+TACTTCAGAG-----AGG-CTCTT--CGAGTCAGTGAACC--AAA-------AGCAC-CC
+A----AGGC--TCCACG-G-CCTCCAAA--ACAGCCA-AATGT-------AC----A---
+GGAC-TTC
+>1112836_0:000a6b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R15217","description":"EP400 protein"}
+ATGATCCTGGGTTTGGTTCGGCAACAGGAATC--T---CTAAA-----GG--A-------
+-TCTTGTC-AAC--------AGGGCTCTCTT---------CGTGTTGCCAG-------CT
+-GCAG---TTG----CTG-CTCCC-CCA---T---GTTTGTATGTAGCAAATCCTCCCCC
+T-TCATACAGTCAC-A--GACTGAA----------------AC-------------TC--
+CTTA--AG
+>1112836_0:000dcb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R08314","description":"CHD3 protein"}
+TA---CGAGGG-------CTACAAGT----ACGAGAGGATCGATGGTGGCATCACTGGGG
+CCC---TGCGGC-----AG--GAG----GCCATCGACCGCTTCAACGCGCCGGGGGCGCA
+-GCAG-T-TC-----TGT-TTC-C--TG---CTGTCG--A--CGCG------GGCCG-GG
+GGCCTCGGCATCAA-----CCTGGCG----------------------------------
+-----ACA
+>1112836_0:00164e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R15192","description":"SMCA2 protein"}
+-------GGCA-------CAACAAAA----TC-AGAGGATCGA-----GCAGC-------
+-TC---TGTTGA-----AG--AAG----------------TTCAATGAACCTGGATCCCA
+-ATAC-T-TT-----ATC-TTC-T--TA---CTGAGT--A--CAAG------GGCTG-GA
+GGGCTAGGCTTAAATC--TCCAGGCTGCTGACACTGT-TATTA-------TC----TTTG
+ATAGTGAC
+>1112836_0:002a31 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R07938","description":"SMCA1 protein"}
+-----CA--------------------GGGGC--TTGGTAAGA-----CT--C-------
+-TGCAAAC-AATAGCTTTATTAGGCTATCT-------------GAAGCATT---ACCGAA
+-ACAT---TC-----CTG-GGCCACACA---T---GGTCC-----------TGGTTC-CA
+A-AATCAACTTTGCAC--AACTGGATGA--ATGAATTCA-AGCGCTGGGTTCCA--TC--
+CTTA-CGT
+>1112836_0:002a32 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R07939","description":"SMCA1 protein"}
+CTG--AGC-AT-------GATGGA----------ATGGATTGA-----GC--C-------
+-TCCAAAA-AGA-----GA--ACGCAAAGCC---------AATTATGCAGTG--GATGCT
+TATTTCAGAG-----AAG-CCCTA--CGTGTCAGTGAACC--AAA-------AGTCC-CA
+A----AGGC--TCCACG-A-CCTCCAAA--ACAACCA-AATAT-------TC----A---
+GGAT-TTT
+>1112836_0:002cad {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R07002","description":"SMCA2 protein"}
+ATGCGTCGTGACA-----C--------AACAC--TGGAGACAG-----CA--C-------
+-TGAACTC-TA----------AAGCCTACA----------AACGAAGCAAG-------CG
+-CCAG---ACTTTGAGAGAGGCTCGT-A---T---GACAG--AAAAGCT-----------
+T-GAGAAACAGCAG-A--AGATAGA-AC--AGGAGAGGA-AGCGTAGG-CAGAAGCAC--
+C-----AG
+>1112836_0:002f40 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R02276","description":"ATRX regulator"}
+CC-----T-GA-------CTTCGTGG----TG-TGTGATGAAG-----GA--C-------
+-AC---A--TAT-----TG--AAAAATGAAG---------CAT-CTGCTG-----TCTCT
+-AAGGCA-AT-----GAA-TTCTA--TT---CGGTCTAGG--AGAA------GAATA-AT
+TCTGACAGGA-ACACCACTGCAGAATAA--TCTTATA-GAATA-------TC----ACTG
+CATG-GTT
+>1112836_0:0031b8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R02439","description":"CHD2 protein"}
+ATA--CGT-GA-------ATATGA----------GTGGATCCA-----TT--C-------
+-TC---AG-TCT-----AA--AAGATTGAAA---------TTCAATGCACTT--ATCACA
+-ACAT---AT-----GAG-ATCCT--CC---T---GAAGG--ATAA------GACTG-TT
+TTGGGAAGCATTAACTGGGCCTTTCTAG--GCGTGGACGAAGC-------CC----ATCG
+GTTG-AAA
+>1112836_0:00330f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1112836_0","organism_name":"Erpornis zantholeuca","pub_gene_id":"ERPZAN_R14520","description":"CHD8 protein"}
+---ATCCTGGC-------CGACGAGATGGGGC--TGGGCAAGA-----CG--A-------
+-TCCAGTC-GATCGCCTTCC--TGCAGG-A-------------GGTGCACG---GCGCAG
+-GTGT---GC-----GCG-GGCCCTTCC---T---GGTGA-----------TCGCCCCCC
+T-GAGCACCATCAC-C--AACTGGGAGC--GCGAGTTCG--GC-------------AC--
+CTGG-ACA

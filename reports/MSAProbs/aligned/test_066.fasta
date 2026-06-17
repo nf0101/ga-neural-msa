@@ -1,0 +1,60 @@
+>1118817_0:001aee {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R00619","description":"CHD5 protein"}
+A-------T-GG-GG----CTGG-------GGA-AG-AC-TGTGCAGA-CCATTGTGTT-
+------CTTGTATTCCCTGTACAAGGAG----GGCC---ACT--CA-A-AAGGGCCATAC
+CTGGTCAGTG-CCCCG-------------CTCTCCACCATC---------ATCAACTG--
+-----GGAGCG--CGAGTTTGAGATGTGGGCG---C-CTG-------ACTTCT--AC
+>1118817_0:001e9b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R00091","description":"ATRX regulator"}
+C-------CCGA-CTTTGTTGT----------T-TG-TG-ACGAAGGGC--ATATATTA-
+------AAAAATG------AAGCA--TC----TGCT---GTT--TC-T-AA-GGCAATGA
+ATTC-CATTCGATCTAGGAG---AAGAATAATTCT-TACAG---------GAACACCGCT
+GCAA-AATAAT--CTTA----TA---GAATA--T-CACTG----CATGG------TT
+>1118817_0:002caf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R00702","description":"SMCA5 regulator"}
+C-------A-GGAAT----CTTT-------TGA-TG-AT-GCATCACCAGGAAAACAAA-
+-------AAGAAAT--------------------CC---AGG--AA-G-CAGATCCTACG
+TATGAAGAGA-AAATGCAAACAGACAGAGCAAACAGATTTG---------AGTATCTGTT
+-------GAAG--CAGA-CTGAGCTGTTTGCT---CACTT----CATTCAG---CCT
+>1118817_0:0032fc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R13299","description":"SMCA1 protein"}
+C-------T-GA-G-----CATGATGGAATGGATAG-AG-CCTCCAAAACGAGAGCGCA-
+---------------------AAG--C-----TAAT-T-ACG--CA-GTTGATGCCTATT
+TCAGAGA--A-GCCC----------------TACGTGTTAGTGAACCCAAAGTCCCAAAG
+GCTC-CACGCC--CTC---CAAA---ACAGCCAAATATTC------AGGAT---TTT
+>1118817_0:0032fe {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R13298","description":"SMCA1 protein"}
+-----------G-GC----CTTG-------GTA-AG-AC-TCTCCAAA-CGATAGCATT-
+------ATTAGGCTACCTGAAGCA---T----TACCGAAACA--TT-C-CTGGGCCACAC
+ATGGTCCTGG-TTCCA-------------AAATCAACTTTG---------CACAATTG--
+-----GATGAA--TGAGTTTAAACGCTGGGTT---C-CTT------CATTACGTGCC
+>1118817_0:00357a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R11860","description":"SMCA4 protein"}
+AAATTTAAT-G--------TTC----------T-TT-TA-ACTAC-TTACGAGTACATA-
+-ATAAA---GGAC------AAACA--TATCCTTGCT---AAGATTC-G-AT-GGAAATAC
+ATGATAGTGG-ATGAAG---------G--CCATCG--AATG---------AAGAACCATC
+ACTG-CAAACTGACTC-----AG---GTCTTGAA-CACT-------CACT-----AT
+>1118817_0:00357b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R11859","description":"SMCA2 protein"}
+A-------T-G--------CGT---------CG-TG-AT-ACAACGCT--GGAGACAGC-
+------GCTGAACT----CCAAAG--CC----TACA-A-GCG--AA-GTAAGCGCCAGAC
+TTTGAGGGAG-GCTCGTATG--------ACGGAAAAGCTTG---------AGAAACAGCA
+GAAG-ATAGAA--CAGG-A-GAG---GAAGCGTAGACAGA------AGCAT---CAG
+>1118817_0:00357c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R15371","description":"SMCA2 protein"}
+A-------G-G--------AAC----------T--GCATTGTGTTTAGATTATTTCAGTT
+TACATCATTGTTA-------TGTT--TT----TACT---TCT--TT-A-CA-GGCACAAC
+AAAATCAGAAGATCGAGCTG------CTCTCTTGA--AGAA---------GTTCAATGAG
+CCTGGATCACA--ATAC----T-------TTATC-TTCT-------TGCTGAGTACA
+>111903_0:000e2d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111903_0","organism_name":"Erebia ligea","pub_gene_id":"ADSL"}
+A-------T-GA-AT-TG-CGC----------G-CG-CG-CCGTCCAGA--AGTACTTC-
+------CAAGACA------AAGCG--GC----CGCC---GCG--CA-G-AA-GGCGGAGA
+AGGCGCAGGAGTTGCAGCTG---AAGAAGATAGC----CGC---------TTTCGCCGC-
+-CAA-GGAGAT--CCGA----AT---GTTTTGGTCCAATGTGGAAAAGA------TA
+>111903_0:001190 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111903_0","organism_name":"Erebia ligea","pub_gene_id":"BRAKERELEG00015013989.1"}
+A-------T-GT-------CGC----------A-AGCCG-AAGACCCTATGGATGCAGCT
+GATGTGGGTGAAA------ATTCT--AA----TGCC---TCA--TCAA-GT-GACACACC
+GTCATCGAGGGGCAAGGAAG------GAGACTTCG--AAAG---------TAAGATTGAA
+ACTG-ATCGCT--CTAA----AA---GATTCGAT-TTCT-------TAC------TG
+>111912_0:0009b0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111912_0","organism_name":"Hipparchia semele","pub_gene_id":"BRAKERHSMG00000018406.1"}
+A-------T-G--------CTCT-------GCC-AT-AT-CCTTCAC---GCGTTCGGC-
+------G-TGTGCT----GGAGCG--CG----TGCC---GCG--CG-G-CGGCGCCGCAG
+CTGGTGGCGG-GCGCGGGCG---------CGGGCGCGCGCG---------AGTGGCGGCG
+GCGC-GCGGCG--CGGG-CCGAG---GACGCGGTGCGCGG------CGCGGCG-CGC
+>111912_0:000d91 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111912_0","organism_name":"Hipparchia semele","pub_gene_id":"BRAKERHSMG00000013812.1"}
+A-------T-GT-------CAC----------A-AGCCG-ACGACCCAATGGATGCAGCC
+GATGTGGGTGAAA------ATTCT--AA----TGCC---TCG--TCAA-GT-GACACACC
+ATCATCCAGGGGTAAAGAAG------GAGACTTCG--AAAG---------TAAAATTGAA
+ACTG-ATCGCT--CTAA----AA---GATTTGAT-TTCT-------TAT------TA

@@ -1,0 +1,72 @@
+>114329_0:003f64 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113962157","description":"chromodomain-helicase-DNA-binding protein 3-like"}
+ATGT---------GGGCCCCGGCCTTCTACGTGGTC---------A----CCTA--CACC
+GGGGACAAG--------GACA-GCA--G--GGC--CATCATCCGC--G-AGAACGAGTTC
+TCCT---TC---G-ACGACAACGCC---------ATGAAGG---G-CGG-CA-AGA----
+-A---------------GGCCT-T----CAAG-ATG--AA-GAGGGAGGC--CCAGGTGA
+AGTTC
+>114329_0:0040c7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113962653","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+ATGG------AGGTGAGGAAG-T------GCTGCAAC--------CACCCCGAC--CTCA
+T-CAA------CG---G-AGC-AGAGGAGAAGA--TCCTGTCG--------G--AGCTC-
+--C----GC---G-AGGGGCGTCCCCCGGGA---GCTCTGCCCCC-CGA-CC-T--CCA-
+-C---------------CTGCAGGC-C-CTGG-TTCGCTC-GGCGGGGAA--ACT-----
+-GGTG
+>114329_0:0040cc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113962658","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+ATGG------GGCTGGGGAAGAC------GATCCAGT--------C-----GATCGCGTT
+C-CTG------CG---GGAGG-TTCACGG--GGCGGGGGTCCG--------C--GGCCC-
+--CT---TC---C-TGGTGATCGCCCCCCTCTCCACCATCACCAA-CTG-GG-AGCGCG-
+-A---------------GTTCG-GCAC-CTGG-ACC-----GGCCTCAAC--ACC-----
+-A-TC
+>114329_0:0040ce {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113962663","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+--GC--------AGAGGAGAA--------GATCCTGT--------C----GGAG--CTCC
+G-CG--AGGGGCG-TCCCC-----C--G--GGA--GCTCTGCCC---C-C---CGACCTC
+CACC---TG---C-AGGCCCTGGTT----------CG-------CTCGGCGG-GGA-AAC
+TGGTGCTGCTGGACAAGCTGCTGCC-CAAACT-GCG--CC-AGGGGGGGC--ACA-----
+A---G
+>114329_0:004159 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113962848","description":"transcription activator BRG1-like"}
+ATGC--------CGGGGTGGG--------AGCGGAGC--------C----GGAA--CTCA
+T-CCCAAAAATCC-CCCCT-----C--A--GGC--TCCAGGCCC---G-CAT-CGCCCAC
+CGCA---TC---C-AAGAGCTGGAA----------AA-------C-CTGCCC-GGA-TCC
+TTG-GCCG-GGGAC---CTGCGGAC-CAAA-G-CCA--CC-ATC--GAGC--TCA-----
+AGGCC
+>114329_0:00415a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114329_0","organism_name":"Neopelma chrysocephalum","pub_gene_id":"113962849","description":"transcription activator BRG1-like"}
+ATGC--------CGGGGTGGG--------AGCGGAGC--------C----GGAA--CTCA
+T-CCCAAAAATCC-CCCCT-----C--A--GGC--TCCAGGCCC---G-CAT-CGCCCAC
+CGCA---TC---C-AAGAGCTGGAA----------AA-------C-CTGCCC-GGA-TCC
+TTG-GCCG-GGGAC---CTGCGGAC-CAAA-G-CCA--CC-ATC--GAGC--TCA-----
+AGGCC
+>114331_0:001cd8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R11145","description":"CHD2 protein"}
+ATAC---------GTG-------AATATGAGTGGAT---------C----CATT--CTCA
+GTCTAAAAGATTG----AAAT-TTA--A--TGC--ACTTATCACA--A-CATATGAGATC
+CTCC---TC---A-AGGATAAGACT---------GTTTTGG---G-AAG-TA-TTAATT-
+-G---------------GGCCTTT----CTAG-GCG--TG-GATG-AAGC--CCATCGGT
+TGAAA
+>114331_0:002012 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R03712","description":"ATRX regulator"}
+-----------------CCTGAC------TTTGTGGTTTGTGATGA----AGGA--CACA
+T-T--------CTGAAGAACGAAGC--A--T-C--TGCTGTCTCTAAGGCAA-TGAACTC
+TATTCGGTC---T-AGGAGAAGAAT---------AAT-------T-CTTACA-GGA-AC-
+-A---------------CCACTGCA-AAATAA-TCT--TA-TAGAATATC--ACTG--CA
+TGGTT
+>114331_0:002f0a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R15605","description":"SMCA2 protein"}
+A--C----------TG-----ACATTAT-ATTATTT---------C----AGTT--CACA
+T-CTTTATTATGG----GATA-TTC--A--TAT--TTTTTTCTTT--T-CAGGC-ACAAC
+AAAA---TC---AGAGGATCGAGCT---------GCTCTGTT--G-AAG-AAGTTCAAT-
+-G---------------AACCTGG----ATCA--CA--AT-ACTT-TATCTTCTTGCTGA
+GTACA
+>114331_0:002f0b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R06670","description":"SMCA2 protein"}
+ATGC------GTCGTGACACGAC------ACTGGAGA--------C----AGCA--CTCA
+A-CTCCAAAGCCT-ACAAACGGAGC--A--AGC--GCCAGACTTTGAG-AGA-GGCCCGC
+ATGACAGAA---A-AGCTTGAGAA--------------------G-CAG-CA-GAAGAT-
+-A---------------GAACAGGA-GAGGAA-GCG--TA-GGCAGAAGC--ACC-----
+---AG
+>114331_0:002f0e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R06673","description":"SMCA4 protein"}
+AAATTTAATGTTCTTTTAACTAC--------------------TTA----CGAG--TACA
+T-A--------ATAAAGGACA-AAC--A--T-A--TCCTTGCTAAGATTCGG-TGGAAA-
+--TACATGATAGT-AGATGAGGGCC---------ATC-------G-AATGAA-GAA-CC-
+-A---------------TCACTGCA-AGCTGACTCAGGTCTTGAATACTC--ACT-----
+---AT
+>114331_0:003175 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114331_0","organism_name":"Oxyruncus cristatus","pub_gene_id":"OXYCRI_R11835","description":"SMCA1 protein"}
+---G------GTCTTGGTAAGAC------TCTGCAAA--------C-----GATAGCACT
+G-CTAGGCTATCT---GAAGC-ATTACAG--AA--ACATTCCT--------G--GGCCA-
+--C----AC---A-TGGTCCTGGTTCCAAAATCAACTTTGCACAA-CTG-GA-TGAATG-
+-A---------------GTTCAAGCGC-TGGG-TTC-------CATCGTT--ACG-----
+-TGCT

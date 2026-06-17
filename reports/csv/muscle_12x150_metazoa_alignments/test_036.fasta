@@ -1,0 +1,24 @@
+>10116_1:0050c3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10116_1","organism_name":"Rattus norvegicus","pub_gene_id":"307766","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGGAGGAAGTATT--TGATGATGGATCAC-CTGG-------AAAG-CAAA-AAGAAATCCAAGAACCTGATCC---T-------ACATATGAAGAAAAAATGCAAACTGACCGAGCAAATAGATTTGA-GTATTTATTAAAGCAGACAGAGCTGTTCGCACATTTCATTCAG
+>10116_0:004ef5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10116_0","organism_name":"Rattus norvegicus","pub_gene_id":"CNGA3"}
+-TGTTGTGAGGACCAGAGACACTGCCCAGGAAAGGACTGGAAACCCCTTAG-ATGGGATGTATGTGTCACATCTTATGAAATGCTTATTAAAGAGAAGTCTGTGTTCAAAAA-ATTTAAC-TGGAGATACTTAGTTATAGATGAAGCTCA-------------------CAGG
+>10116_1:004bbf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10116_1","organism_name":"Rattus norvegicus","pub_gene_id":"120097928","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5-like"}
+ATGGTGTCAATAGCCA-G-CTTTGAC----------------ATCG-AGGA-GTGGGATGTATGTGTCACATCTTATGAAATGCTTATTAAAGAGAAGTCTGTGTTCAAAAA-ATTTAAC-TGGAGATACTTAGTTATAGATGAAGCTCACAGGATAAAAAATG-AAAAATCT
+>10093_0:004ca2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10093_0","organism_name":"Mus pahari","pub_gene_id":"110313384","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGAGCCGGACAC--GGCCACAGAGGCAGCCACC-------GTGG-CAGC-CTCGGATGCCAGAGCCACAATC---GTGGTTGTAGAGGATGAGCAGCCCGGTCCGTCCAC-CTTTAAAGAGGAGGGA-------GCGGCTGCCGCCGCCACCGAAGGCACCA-CGGCCACT
+>10116_0:002740 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10116_0","organism_name":"Rattus norvegicus","pub_gene_id":"SMARCA1","description":"SMARCA1, N-terminal"}
+ATGGAGCCGGACAC--GGCCACAGAGGCAGCCACC-------GTGG-CAGC-CTCGGATGCCAGAGCCACAATC---GTGGTCCTAGAGGATGAGCAGCCCGGGCCGTCCAC-CTTTAAAGAGGAGGGA-------GCGGCTGCTGCCGCCACCGAAGCCACCA-CGGCCACT
+>10116_1:0055f6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10116_1","organism_name":"Rattus norvegicus","pub_gene_id":"317575","description":"probable global transcription activator SNF2L1"}
+ATGGAGCCGGACAC--GGCCACAGAGGCAGCCACC-------GTGG-CAGC-CTCGGATGCCAGAGCCACAATC---GTGGTCCTAGAGGATGAGCAGCCCGGGCCGTCCAC-CTTTAAAGAGGAGGGA-------GCGGCTGCTGCCGCCACCGAAGCCACCA-CGGCCACT
+>10096_0:001130 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10096_0","organism_name":"Mus spretus","pub_gene_id":"SMARCA1"}
+ATGGAGCCGGACAC--GGCCACAGAGGCAGCCACC-------GTGG-CAGT-TTCGGATGCCAGAGCCACAATC---GTGGTTGTAGAGGATGAGCAGCCCGGGCCGTCCAC-CTTTAAAGAGGAGGGA-------GCGGCTGCTGCCGCCACCGAAGGCACCA-CGGCCACT
+>10105_0:003ac2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10105_0","organism_name":"Mus minutoides","pub_gene_id":"SMARCA1"}
+ATGGAGCCGGACAC--GGCCACAGAGGCAGCCACC-------GTGG-CAGC-CTCGGATGCCAGAGCCACAATC---GTGGTTGTTGAGGATGAGCAGCCCGGGCCGTCCAC-CTTTAAAGAGGAGGGA-------GCGGCTGCGGCCACCACCGAAGGCACCA-CGGCCACT
+>10105_0:0009e1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10105_0","organism_name":"Mus minutoides","pub_gene_id":"SMARCA5"}
+ATGTCGTCCGCGGTCGAGCCTCCGCCGCCCCCGCC-------TCCC-GAGAGCGCGCCTTCCAAGCCCTCGGCG---GCGGGCG-CCGGCGGGAGCAGCAGCGGCAACAAAGGCGGCCCA---GAGGGC-------GGCGCGGCTCCGAGCGCTGCGGGCTCGG-GCCCCGCG
+>10116_0:005613 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10116_0","organism_name":"Rattus norvegicus","pub_gene_id":"SMARCA5","description":"Kelch repeat type 1"}
+ATGTCGTCCACGGCTGAGCCTCCGCCGCCCCCGCC-------TCCC-GAGAGCGCGCCTTCCAAGCCCTCGGCG---GCGGGCG-CCGGCGGGAGCAGCAGCGGCAACAAAGGCGGCCCG---GAGGGC-------GGCGCGGCGCCGGCGGCTCCGAGCGCCA-CAGGCGCG
+>10093_0:0043d3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10093_0","organism_name":"Mus pahari","pub_gene_id":"110337190","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCGTCCGCGGTCGAGCCTCCGCCGCCCCCGCC-------TCCC-GAGAGCGCGCCTTCCAAGCCCTCGGCG---GCGGGCG-CCGGCGGGAGCAGCAGCGGCAACAAAGGCGGCCCC---GAGGGC-------GGCGCGGCGCCCGCGGCTCCGTGTGCTG-CGGGCTCG
+>10096_0:00309c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10096_0","organism_name":"Mus spretus","pub_gene_id":"SMARCA5"}
+ATGTCGTCCGCGGTGGAGCCTCCGCCGCCCCCGCC-------TCCC-GAGAGCGCGCCTTCCAAGCCCTCGGCG---GCGGGCG-CCGGCGGGAGCAGCAGCGGCAACAAAGGCGGCCCC---GAGGGC-------GGCGCGGCGCCCGCGGCTCCGTGTGCCG-CGGGCTCG

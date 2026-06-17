@@ -44,7 +44,7 @@ Author: https://github.com/FLaTNNBio/GA-DPAMSA
 GA_MODE = 'mo'
 
 # Dataset module containing the sequences to be aligned.
-DATASET = os.path.join(config.FASTA_FILES_PATH, 'random_dataset')  # Path to the dataset directory containing FASTA files.
+DATASET = os.path.join(config.FASTA_FILES_PATH, 'orthodb_v12/fasta_3x30_metazoa_test')  # Path to the dataset directory containing FASTA files.
 
 # Identifier or path to the trained RL model used for mutation.
 INFERENCE_MODEL = 'new_model_3x30'
@@ -65,7 +65,7 @@ def output_parameters():
     print(f"Mutation Rate: {config.MUTATION_RATE * 100}%")
     print('\n')
 
-from dataset_module import FastaDataset, FastaContent
+from dataset_module import FastaDataset, FastaContent, SequenceEncoder
 
 def inference(
         mode, 
@@ -128,6 +128,9 @@ def inference(
         ga = NSGA2_GA(seqs, mode)
         best_alignment = ga.run(model_path, debug)
 
+        #if hasattr(ga, '_mutation_call_count'):
+        #    print(f"[DBG] mutator called {ga._mutation_call_count} times for this board")
+
         # Set alignment to use env utilities
         Environment.set_alignment(env, best_alignment)
 
@@ -165,5 +168,18 @@ if __name__ == "__main__":
        - 'cs'  -> Column Score mode
        - 'mo'  -> Multi-Objective mode
     """
-    default_dataset = FastaDataset(DATASET)
+    nucleotide_mapping = {
+        'A': 1,
+        'T': 2,
+        'C': 3,
+        'G': 4,
+        '-': 5,
+        'N': 6
+    }
+    # 1. Crea l'istanza dell'encoder
+    mio_encoder = SequenceEncoder(mapping=config.NUCLEOTIDES_MAP)
+
+    # 2. Passa l'encoder al dataset
+    default_dataset = FastaDataset(DATASET, encoder=mio_encoder)
+    #default_dataset = FastaDataset(DATASET)
     inference(mode=GA_MODE, dataset=default_dataset, model_path=INFERENCE_MODEL, debug=DEBUG_MODE)

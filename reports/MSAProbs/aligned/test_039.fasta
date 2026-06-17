@@ -1,0 +1,60 @@
+>10195_0:00289e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10195_0","organism_name":"Brachionus plicatilis","pub_gene_id":"BpHYR1_042893","description":"transcriptional regulator ATRX"}
+ATG--TTTGTCCGAATAGTGAACGGAAAGGGAA-TTAAACCA-----CAAAAAC-TAGTT
+CAAAG---TTTC------AA-CAG--------------ATA--CCTGCTTT----CACCG
+GGTC-CCAA--TC-------------------T--GGTG-ATATGCGACGAAGGCCACA-
+TGCTCAAAGTGGC---CACTT-CAG---------CTCTGAGCAA----AAGT
+>10195_0:00bddb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10195_0","organism_name":"Brachionus plicatilis","pub_gene_id":"BpHYR1_039659","description":"helicase domino isoform X1"}
+ATG--TTAATG-AAATC-TA--A--ACT-TCTC-GTATACCAATCTTTTAA--CATT--G
+CCAAAA--AATT------T-TCAAT--T--------CAATT--AAAACAACCGAACGACC
+AAAAGCCCA--ACGAGTCG--------T------------CCAGCGCCG-----------
+---ACCAAAAC-GACCAAAACGA-------TGGCCTCGACTCAA--T-AGCA
+>10195_0:00c386 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10195_0","organism_name":"Brachionus plicatilis","pub_gene_id":"BpHYR1_049636","description":"putative global transcription activator SNF2L1"}
+ACCAAACTGTA-C--------------GTGGGC-CTGTCC---------------G----
+CC-ATT--CAGC------G-ACAATT----GTAC--ACAAA--AATTCTGC-----TCAA
+AGACT-TTG--ACTTGTTGAACGCGGGCCC-CGGCAA-A-ACAGACAAAG-T--GC----
+--GTTTGTTGAACACCATAATGCA--------GT-TGAGAAAAGTGTGCAAT
+>10212_0:0014ec {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10212_0","organism_name":"Bugula neritina","pub_gene_id":"EB796_003225","description":"Chromatin-remodeling ATPase INO80"}
+ATG--AGCGAC-GAATC-TG--AA-TCTGAGAC-TTCCACCAG---AACGA--GCTC--G
+CCAGCC--ACTC------T-TCAGC--TGAAAG-----CGC--CACCTAAA-----GGCA
+AGAATGCGG--GCGAGGCT----------AGCA--AG-G-ACAGCTACC-----------
+---AGG---ACAGTGCGGATCGAG------ATCAGAAGAATCG-----GTTT
+>10212_0:0014ee {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10212_0","organism_name":"Bugula neritina","pub_gene_id":"EB796_003227","description":"Myb-like domain-containing protein"}
+ATG--CAATAC-GCCAA-TG--TATTCTGGGAT-AGGTGCAA------TGA----AC--T
+CCAAGA--TATC------G-ACAAA--ATTATG-----ACT--CAAATTGA-----GAAA
+GGAGAGCAG--AAAATTCA--------G-CGCC--GT-A-TCAGCATCA-----------
+---AGA---AAGCCTTGGATTGCAA-A---ATGACTCGATACAA----GGCC
+>10212_0:002183 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10212_0","organism_name":"Bugula neritina","pub_gene_id":"EB796_005349","description":"ATRX"}
+ATG--TTGTCA-GGGTA-CG--ATGGAGAGAAG-ATATACGAGC-GACAGA----TT--G
+CTAAGT--TGTC------TCTCAGC-----------GAG-AGAGTTGTGGATGAACGGCA
+GATTGACAG--AC-------------------A--CT-TCACGGCCA-------ACGA--
+-CCTCAGTGAACTCTACACCTTCAG---------AACA-GACGA----TGAG
+>10212_0:002462 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10212_0","organism_name":"Bugula neritina","pub_gene_id":"EB796_005757","description":"Chromatin-remodeling ATPase INO80"}
+ATG--AAGGAA-ACTTC-TG--CTCACAAGAAA-ATACGCCT-----CAGAAA--TTGTC
+CCCAGC--CAGC------AG-CAG--------------A-A--CCTCCCGT----TATTT
+TATCTCCAG--TC-------------------A--AA-A-AGAGGCAACACAAGTCTCTC
+AAAACTAAGTCTC---CACCTTCGT-C---CA--ATCACAATAA----AGAC
+>10212_0:004d9f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10212_0","organism_name":"Bugula neritina","pub_gene_id":"EB796_023336","description":"SMARCA5"}
+ATG--CGGGGC-GAGGC-T-----AGCAAGGAC-AGCTACCA------GGA--CAGT--G
+CG-GAT--CGAG------A-TCAGAAGAATCGGTTTGAGTT--CCTGCTGA-----AGCA
+GA----CGGAGTTATTCTC--------T-CACT--TT-A-TGAGTACC------------
+---GGAGTGAAGGCAG-----GCAT-G---AAGTCACCCACCAG----TCCC
+>10224_0:0013b8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10224_0","organism_name":"Saccoglossus kowalevskii","pub_gene_id":"LOC100367683","description":"FAM227 Protein"}
+ATG--TCTGAC-GCAGA-A-----AGCGCTGAC-GAGTCC---------------GC--A
+CCTATA--CTAC------C-GCAAATGATTATGC--CAACT--CCAGCTGC-----TCCA
+ATTCTTCTG--AAAAGCCC--------T-C-CT--AA-A-GCAGCCCCA-----------
+---GGAGAAAAAGCTGAATATGAAG-A---AAAACTGGAAAGAG--A-TCGT
+>10224_0:00322c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10224_0","organism_name":"Saccoglossus kowalevskii","pub_gene_id":"HELLS"}
+ATG--AGTGAA-G--------------ATAGGAAATCACC---------------T----
+AC-TATGGCAGTGGAAGAA-GCAGCT----GTAC--CTGAA--GAAGCAGC-----ACAT
+GAAA--ATG--AAAATATA--------T-C-CA--AA-A-AGTGGCAAGG-T--TC----
+--TATTATGAAAGATGATGATGCCTCATTGGATTCTGAGATAAG----TATT
+>10224_0:004ffc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10224_0","organism_name":"Saccoglossus kowalevskii","pub_gene_id":"LOC102809653","description":"PiggyBac transposable element-derived protein"}
+GAG--TTCATG-TGGTACCG--CAAACATACAT-ATATGCGATTAGATGGA----TCA-T
+CCAAGA--TATC------AGACAG--------------G-AGGGATATGGT----T-GCT
+GATTTTCAA--TC-------------------T--AG-A-TCTGACATTT-TTGTCTTT-
+-CTTCTGAGTACTCG-CGCTGGTGG---------CTTG-GGTAT----CAAC
+>10224_1:002ee4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10224_1","organism_name":"Saccoglossus kowalevskii","pub_gene_id":"100367683","description":"LOW QUALITY PROTEIN: SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5-like"}
+ATG--TCTGAC-GCAGA-A-----AGCGCTGAC-GAGTCC---------------GC--A
+CCTATA--CTAC------C-GCAAATGATTATGC--CAACT--CCAGCTGC-----TCCA
+ATTCTTCTG--AAAAGCCC--------T-C-CT--AA-A-GCAGCCCCA-----------
+---GGAGAAAAAGCTGAATATGAAG-A---AAAACTGGAAAGAG--A-TCGT

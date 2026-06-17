@@ -1,0 +1,72 @@
+>111784_0:000790 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111784_0","organism_name":"Reinhardtius hippoglossoides","pub_gene_id":"ENSRHIG00005011515.1"}
+AT--GCTCATC------------ATTGAAAAGGCT-GTG-T-TCAAGAAG---TTCAACT
+GG--AGG---TACCT----CGTA-ATCGACGAAGCC------------CAC-A--GGAT-
+-C-AA--GAA---------------------T-------GAGAAATCAAA----G-CTAT
+CA-G-AAATTGTA-----C--GACAA------------TTCA---AGACCACC-AA----
+TCGTTTACT-GCTGACTGGAAC-------A
+>111784_0:000aad {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111784_0","organism_name":"Reinhardtius hippoglossoides","pub_gene_id":"CHD6"}
+AT--GAAAATA------------CACAAAAAGGAC-AAG-C-AGCAGATG---TTC-ACT
+GG--TG-----TCCT----GAAG-CAC-ACGCCACC------------TCC-G--GCCT-
+-C-CGCTGCA---------------------G-------CAGCCTCCTCC----T-CTGC
+CTCG-GACCAAAA-----C--AGCAA------------CGCA-C-AAACCACA-GT----
+TCCTACAAT--CCCACGGGGACA------C
+>111784_0:003c14 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111784_0","organism_name":"Reinhardtius hippoglossoides","pub_gene_id":"ENSRHIG00005024510.1"}
+AT--GTTCGAC------------CA-------GAA--GT-C-CTCGGG-C---T------
+-------------G-----TGAG-C---GACGGGCT------------TTC-TTACAGGC
+CAT-CCTGGAGCACGAGGAGCAGGACGAAGTCGGGGTTCGAGGTGGCT---GCCG-CACT
+C--GGGGGGCGTG-----GGAGGAGG------------ATGA----GGT-TC--CT----
+GATGATG---------AGACTGT------C
+>111838_0:002482 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111838_0","organism_name":"Microtus oregoni","pub_gene_id":"121455794","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+AT--GT-C-----------------GGCGGCGGCC-GAG-C-CTCCGCCG---CCC-CC-
+-------------G-----CCTC-C---CGAGAGCG------------CGC-CTTCCAAA
+GCC-GCGGCGTCCGCCGCCGCCGGGAGCGGCA-------GCGGCAACAAAGG-CG-GCCC
+C--G-AGGGCG-G-----CGCGGCGC------------CGGC----GGC-CC--CG----
+TCGTGTG---------CGGCGGG------C
+>111838_0:0060ee {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111838_0","organism_name":"Microtus oregoni","pub_gene_id":"121444899","description":"probable global transcription activator SNF2L1 isoform X1"}
+AT--G--------------GAGCCCGACA-CGGCCACAG-A-GGCAGCC--------ACC
+GT--GGCA---ACCT----CGGA-TG--CCAGAGCC-A--------CAATC-TTGGTCCT
+AGAGGA-------------------------T-------GAGCAGCCCGG-GCCGTCCAC
+C--T-T-TAAGGAGG--AGGGAGCGG------------CTG-------CCGCCTCC----
+ACGGAAG-CCAC--CTTGGCCAC------T
+>1118519_0:00112e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118519_0","organism_name":"Centropus unirufus","pub_gene_id":"CENUNI_R11906","description":"CHD2 protein"}
+AT--ACGTGAATATGAGTGGATCCACTCT-CAGTCTAAA-A-GGTTGAAG-------TTC
+AA--TGCACTTATCA----CAACGTA--CGAGATCC-TTC--TCAAGGATA-AGGCTGTT
+TTGGGA-------------------------A-------GTATTAACTGG-GCCTTTCT-
+------------------AGGCGTGG------------ATG-------AAGCC-CA----
+TCGGTTG--------------AA------A
+>1118519_0:001898 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118519_0","organism_name":"Centropus unirufus","pub_gene_id":"CENUNI_R12662","description":"SMCA5 regulator"}
+CA--ACA-----------------GCAAACAGACA-GAG-CAAACAGATTTGAATA-TCT
+GT--TG-----AAGCAGACTGAG-C---TGTTTGCT------------CAT-TTCATTCA
+ACCCGCTGCT----------CA---------G-------AAAACTCCAAC----T-TCAC
+C------TTTGAAAA---TGAAGCCT------------GG-------ACGTCC-A-----
+-CGAATAAA-GAAGGATGAGAA-------A
+>1118519_0:001e85 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118519_0","organism_name":"Centropus unirufus","pub_gene_id":"CENUNI_R15080","description":"EP400 protein"}
+AT--GATCCTG---------------ACTTTGG----TT-C-AGCAAAAG-GAATC-TCT
+AA--AGG----ACGT----TGTT-C---ACAGGGCT------------CTC-TTGGTATT
+GCCAGCTGCA---------------------G-------TTG----CTGC----T-CCCC
+C--G-TGTTTGTA-----CGTGGCAA------------ATCC-----TCCCC--CT----
+TTGTATAGTCACAGATTGAAACTCCTTAAA
+>1118519_0:0026e3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118519_0","organism_name":"Centropus unirufus","pub_gene_id":"CENUNI_R05555","description":"ATRX regulator"}
+CCCGACTTTGTTGTTTGTGACGAAGGGCA-CATACTGAA-A--AACGAAG-------C-C
+TC--TGCTGTT-TCA----AAGGCAA--TGAATTCTATTCGATCTAGGAGA-AGAATAAT
+TCTTAC-------------------------A-------GGA---ACACC-GC--TACA-
+------------------GAAC---------------------------AATCTTA----
+TAGAGTA-TCACTGCATG---GT------C
+>1118519_0:003451 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118519_0","organism_name":"Centropus unirufus","pub_gene_id":"CENUNI_R15323","description":"SMCA1 protein"}
+AC--TCGCTTA------------------CTGGAC-ATTTT-GGAAGACT---ATT-GCA
+TG--TG-----GCGT-----------------GGA--------------TA-TGAGTACT
+GCCGGCTTGA---------------------T-------GGA----CAGA----C-GCCA
+C--A-TGAA-GAAAGAGAGGAAGCGATAGACACTTTTAATGCTCCCAACAGCA-GTAAAT
+TCATTTT----CATGCTG--AG-------T
+>1118519_0:00346c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118519_0","organism_name":"Centropus unirufus","pub_gene_id":"CENUNI_R10193","description":"SMCA1 protein"}
+CT--GAGCATG------------ATGGAATGGATA-GAG-C-CTCCAAAA---C------
+-------------G-----AGAA-C---GCAAAGCT------------AATTATGCAGTT
+GAC-GCTTATTTCAGAGAAGCCCTACGTGTTA-------GTGAACCCAAAA------TCC
+C--A-AAGGCT-C-----CACGACCT------------CCAA----AACAAC--CA----
+AATATTC---------AGGATTT------C
+>1118524_0:0002ad {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R15648","description":"EP400 protein"}
+AT--GATCATT------------TTGTATGTAAAT-TTT-A-AACTCATA---TTC-CCT
+TGTTTTG----ATGC----TTTT-C---ACAGGGCC------------CTC-TTTGTATT
+GCCAGCTGCA---------------------G-------TTG----CTGC----T-CCCC
+C--A-TGTTTGTA-----TGTAGCAA------------ATCC-----TCCCC--CT----
+TCATATAGTCACAGATTGAAACT------C

@@ -1,0 +1,72 @@
+>8520_0:000ccc {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8520_0","organism_name":"Sceloporus undulatus","pub_gene_id":"121921902","description":"gastrula zinc finger protein XlCGF26.1-like"}
+---------ATGGCGACCT----TGAGCTCCAGGAC------C-----------------
+-----AGTTCATTGTGCT-------G----------GTTATATCTTGAAAAG--CTCCGT
+CTGGAGGAGG-AAGAG--GA---------GCAGGTCTTGTTTG------------TGAAA
+GAGATG--GCTGAGAAGGAGAAGGGTCCTTTTGAATCCAGTCAAATGCAGTGGCC-----
+----C
+>8520_0:004d16 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8520_0","organism_name":"Sceloporus undulatus","pub_gene_id":"121918601","description":"zinc finger protein 665-like"}
+---------A-------------------------------AATG-TC---TG------G
+AGTGTGGGAAAAGTTTCAGCCA-GAAGAAACACCTCACCAATCATCAAGCAA--CTCACA
+CAAG-AGAGAAACCATT-TA-AAT-G----TCTGGAGTGT-GGGAAAG-CTTTTACTCAG
+AAGATAAATCTCACTCATCA------TCAAGCAA----------------T-GCA-----
+----C
+>8520_0:004d76 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8520_0","organism_name":"Sceloporus undulatus","pub_gene_id":"121918735","description":"zinc finger protein 665-like"}
+---------A-------------------------------AATG-CC---TG------G
+AGTGTAGAAAAGGCTTCACTGG-GAAGACACAAATCACATATCATCAAAAAA--TTCACA
+CAGG-AGAGAAACCATT-TA-AAT-G----CCTGGAGTGT-GGAAAAG-CTTTCGCTCAG
+AAGAGAGATCTCACTCGTCA------CCAAGTAA----------------C-TCA-----
+----C
+>8524_0:000d07 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8524_0","organism_name":"Zootoca vivipara","pub_gene_id":"118081237","description":"zinc finger protein OZF-like isoform X1"}
+---------ATGAAAGAGA-----CGGATCCTGCAA------AGCTAGCAAAGATGGAAG
+GGGGAAGATGGACGGTCGACCTGGTG----------AGGTTGTCTCCCGCATCCCTCCCC
+ACAA-------CCTTT--GAGCGT-TCCCTCCC--AGGGA-CC------------TCCG-
+---AGAGATCT------GGTGAGT-CCCA--GGG------------------GAG-----
+----T
+>8524_0:001a5d {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8524_0","organism_name":"Zootoca vivipara","pub_gene_id":"118085583","description":"zinc finger protein 135-like"}
+---------ATGGAGGAGAATTGTGGGATCGTGGCCTCT-CT-TG-ATT-GTG------A
+TGAATTGGAAATTGAG--AACA-AA-----------GGTTACCATGACAAAA--TTCCCA
+GAGA-GGAGAAGCCACG-TA-AAA-A----TTTGGAGTGT-GGAGAAAGCTGCAG-TCAG
+-----AGCTCCCATTCC------------------------------------AC-----
+----T
+>8524_0:001ae3 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8524_0","organism_name":"Zootoca vivipara","pub_gene_id":"118085581","description":"zinc finger protein 420-like"}
+---------ATGGAGGAGAATCGTGGGATCGTGGCCTCT-CT-TG-ACA-GTG------A
+TGAACTGGAAATCAAT--AACA-AG-----------GGTGACCAGAACAAAA--TCCCCA
+CAAT-GGAAAAACCTTA-TA-AAT-A----TATTGAAAGT-GGAAAAA------------
+------GTTCCCATTCCACT------TCCTGTCA------------------AAG-----
+----A
+>8524_0:004a86 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8524_0","organism_name":"Zootoca vivipara","pub_gene_id":"118078035","description":"zinc finger protein OZF-like"}
+---------ATGGA---------------------CCCT-CT-CG-ATG-GTG------A
+TGAATGGGAAGGGAAG--AACG-AG-----------GGAGACCACAACAGGA--TCCACA
+TAGT-GGAGAAGTCAAA-TA-GAT-A----TTCAGAGTGT-GGAGAGAACATCCA-CCAG
+-----AGCTCCCAGTCCACC------TCCCATCC------------------AAGAAAGA
+GCTTC
+>8524_0:004ed8 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8524_0","organism_name":"Zootoca vivipara","pub_gene_id":"118079462","description":"zinc finger protein 665-like"}
+---------ATGGAGAAGT----------CAAATAC------ATA-TTCA---------G
+AGTATGGAGAGAACATCTGTC---AG----------AGCTCCCAGTCCAC----CTCCCA
+TCAAAGAAAGAGCTTTGTTCGAAGGGATAGCCTGAC-------------------TTCAC
+ATGAAAGAACTCACAGTGCAGAGAAATTGTATGA------------------GTG-----
+-CTTG
+>8663_0:004c9a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8663_0","organism_name":"Notechis scutatus","pub_gene_id":"113432468","description":"zinc finger protein 429-like"}
+TCCCATAAAAGGATCCA----CTCAGGAGAGAAACCATATAAATG-CA---TG------G
+AGTGTGGAAAGACCTTTGCTCA-GAGCAGTGGACTCAGAAACCACAAAATGA--TCCACA
+CAGG-GGAAAAACCATT-TA-AAT-G----CTTGGAGTGT-GGAAAGA-CATTTGC----
+------------------------------------------------------------
+----T
+>8673_0:004073 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8673_0","organism_name":"Pseudonaja textilis","pub_gene_id":"113451467","description":"zinc finger protein 84-like"}
+---------TGTGAAAAGT----------CATACAA------ACG-TTT----------G
+GGAATTGTTCGAAGCGTTACCA-AAG----------AGAAACTCTACCACTG--CTCCCG
+TTGT-GATAAAATATT--TAGCAT-GAACACCAGTCGGGT-GA------------TACAC
+AAGAAC--ACTCACACTGGGGAAAAACCATTTGA------------------GTG-----
+----T
+>8673_0:0041b0 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8673_0","organism_name":"Pseudonaja textilis","pub_gene_id":"113451923","description":"zinc finger protein 708-like"}
+---------ATGATCCA----CACAGGGGAAAAACCATATAAATG-CA---TG------C
+AGTGTGGAGAGACCTTTGCTCA-AAGTGGTCATCTTAGTACCCATATGAGAA--TCCACA
+CAGG-GGAAAAACCGTA-TA-AAT-G----CATTGAGTGT-AGAAAGA-CCTTTGCTCAA
+AA--------------------------------------------------AGA-----
+----T
+>8673_0:004b04 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8673_0","organism_name":"Pseudonaja textilis","pub_gene_id":"113455019","description":"zinc finger protein 708-like"}
+---------ATGATCCA----CACAGGGGAGAAGCCATTTCAGTG-CA---TG------G
+AATGTGGAAAGGCATTTACTCA-TGGCAGTGGATTTAAAAGCCACAAGAAGA--TCCATT
+CAGG-AGAGAAGCCATT-TA-ATT-G----CACAGAATGT-GGAAAGA-CTTTTGCTCAT
+AG--------------------------------------------------AAG-----
+----T

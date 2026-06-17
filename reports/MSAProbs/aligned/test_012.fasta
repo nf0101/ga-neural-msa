@@ -1,0 +1,72 @@
+>104476_0:001bcd {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"104476_0","organism_name":"Agriopis aurantiaria","pub_gene_id":"BRAKERANTG00005000779.1"}
+------------------------------------------------------------
+------------ATGTGGGGCGTGCTGTGGTGCGTGGAGGCTGTGGCGCGGCTGGC---G
+GCCGTGGCAGGCTCACCGCTGGAGCCCGCGCCGAC---GCTGCGAG-GT-G-GTCTAAAG
+AC---GGACTGTCGC------TTATTT--GGCGCC-----GAG---TTCGGCCGCAAATC
+CCTACAAATT
+>111912_0:00171b {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"111912_0","organism_name":"Hipparchia semele","pub_gene_id":"BRAKERHSMG00000015736.1"}
+---------------------------------------------------------ATG
+CGGCTGTGGGACATGTGGGGTGTGCTGTGGACCCTGGAGGCCCTAGCGCAGCTCGCGGGG
+GTGGTGTCG---ACACCGTTGGAGCCCGCGCCGCTGTCTCTGAAAG-GT-G-AG----CG
+CG---GACCTT-TGG-----CCTCCTACGCGC--------TCT---TTAGTCCTT-----
+--------TG
+>116130_0:001847 {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"116130_0","organism_name":"Eupsilia transversa","pub_gene_id":"BRAKERETSG00005013720.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATGTGGCGGGTGCTGTGGGCCGTGGAAGCGGTGGCGCAGCTGGCATCG
+GTGCTGGCG---ACGCCGCTGGACCCTGCGCCGCCGATCCCGCAAG-GT-G-AG----AC
+GAGAGGAACCT-TGC-----C-GCCTA--CGC--------TCC---TTGCTGCTA-----
+--------CC
+>1371681_0:001837 {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"1371681_0","organism_name":"Calamotropha paludella","pub_gene_id":"BRAKERPCMG00005017561.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATGTGGGGCGTGCTGTGGGCCCTGGAGGCCGTAGCGCAGTTGATGGTG
+GCAGTGGCG---ACCCCGTTAGAAGCTGCACCACCGATCCCACAAG-GT-G-AG----AG
+GA---GAACCT-TGT-----CAAACTGCCTGC-C------ACC---TA-CGCTGC-----
+--------TG
+>151541_0:000690 {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"151541_0","organism_name":"Danaus chrysippus","pub_gene_id":"DCHRY22_LOCUS1642"}
+---------------------------------------------------------ATG
+CGGCTGTGGGACATGTGGGGTGCGCTCTGGACCGTCGAGGCTCTGGTTCTGTTCCTGGGG
+GTTCTTGCG---ACGCCTTTGGACCCTGTGCCACAAAGTTTGGGAG-GG-GAAG----AG
+GC---GAACCG-CAA------TTCCTGTTTGCTC------GCA---TACTTCC-------
+--------AA
+>1594250_0:001955 {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"1594250_0","organism_name":"Chrysoteuchia culmella","pub_gene_id":"BRAKERtieG00005018590.1"}
+---------------------------------------------------------ATG
+TGGTTATGGGACATGTGGGGCGTGCTGTGGGCCGTGGAGGCCGTGGCGCAGTTGATGGTG
+GCGGTGGCG---ACGCCGTTGGACCCTGCGCCACCGATCCCGCAAGCGT-T-CG----CC
+CAGAGG---AT-TAG-----C-GCCGATCCGA--------AGA---TATCTCAAA-----
+--------TT
+>572911_0:0023d4 {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"572911_0","organism_name":"Venusia cambrica","pub_gene_id":"BRAKERFKXG00000003013.1"}
+ATGCACGTCTTGTTGTGTTCGACCGGTATTAAAGGTCATGGGCACTGTAGTGTTGTGATG
+TGGTTGTGGGACATATGGGGCGTGCTGTGGGCCGTGGAGGCGGTGGCGCAGCTGG-----
+-CCCTGGCG---TCGCCGCTGGAGCCCGCGCCG---ATGCCG------------------
+------------------------------------------------------------
+----------
+>722673_0:00176d {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"722673_0","organism_name":"Hylaea fasciaria","pub_gene_id":"BRAKERHFAG00000014898.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATGTGGGGCGTGCTGTGGTGCGTGGAGGCGGTGGCGCGGCTGGC---G
+GCTGTGGCG---TCGCCGCTGCAGCCCGCGCCG---ATGCCGCAAGAGT-T-CGG---CC
+GC--AAATCCC-TA----------CAAATTGCTCCGGGAGACG---ATAATCTGG-----
+--------CA
+>934813_0:00164c {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934813_0","organism_name":"Campaea margaritaria","pub_gene_id":"BRAKERCTGG00005014289.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATGTGGGGCGTGCTGTGGTGCGTGGAGGCGGTGGCGCGGCTGGC---G
+GCCGTGGCG---TCGCCACTGGAGCCCGCGCCG---ATGCCGCAAGAGT-T-CGG---CC
+AC--AAATCCC-TA----------CAAATTGCTCGGAGAGACG---ATAATCTGG-----
+--------CA
+>934821_0:001b16 {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934821_0","organism_name":"Agriopis leucophaearia","pub_gene_id":"BRAKERARHG00000016205.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATGTGGGGCGTGCTGTGGTGCGTGGAGGCTGTGGCGCGGCTGGC---G
+GCCGTGGCAGGCTCACCACTGGAGCCCGCGCCGAC---GCTGCGAG-GT-G-GCCTAAAG
+AC---GGACTGTCGG------TTATTT--GGCGCC-----GAG---TTCGACCG------
+---------C
+>934824_0:00141b {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934824_0","organism_name":"Anticlea derivata","pub_gene_id":"BRAKERRIAG00005013373.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATATGGGGCGTGCTGTGGGCCGTGGAGGCGGTGGCGCAGCTG------
+GCCCTCGCG---TCGCCGCTGGAGCCCGCGCCG---TACCCGCAAG-GT-G-AG----AG
+GC--TGAACCT-TGCTAGTGCAGCCTACGCGTTG------TCATGTTTCGACC-------
+--------AA
+>934840_0:001d9c {"pub_og_id":"100031at33208","og_name":"hypothetical protein","level_taxid":33208,"organism_taxid":"934840_0","organism_name":"Eupithecia abbreviata","pub_gene_id":"BRAKEREABG00005001409.1"}
+---------------------------------------------------------ATG
+TGGTTGTGGGACATATGGGGCGTGCTGTGGGCCGTGGAGGCGGTGGCGCAGCTGGC----
+--CCTCGCG---TCGCCGCTCGAGCCCGCACCGCCGATGCCGCCAG-GGCG-CACTAATG
+AC---GG-CTATCGT------TTATTT--GGCACG-----AAG---GTCGACCGCA----
+--------AA

@@ -1,0 +1,72 @@
+>1323832_0:002320 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R15751","description":"SMCA4 protein"}
+---------GGAACCACTAAAG-CGGAGG-AC-CGGGGCATGTTG---TTAAA---GACG
+TTCAATGA------G--C--CGG-GC-TC-CGAGTACTTCATTTTTTTG-----------
+----------CTGAG---CA-CTCGGGCC--G---GCGGGCTG-----GGTC--------
+-----------------------TGAAC--CTCCAGTCTGCC----G-ATACTG-TGATT
+ATCT-TTGACAGCG--AC
+>1323832_0:003385 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R15545","description":"SMCA1 protein"}
+-----------TTTT--T-AGCTG----TTTT-CTGGG--AACGTTGTAATG----A---
+---------------A-CTACAGGACATTGAGAGG-ATTATGGCTCAAA-----------
+-TTGAACGAGGAGAG---GC-AAGAAT-T--CAACGGAGGAT------------------
+---------------CAGTATCAAGAAAGCCCTC--GATGCCAAAATTGCAAGG-TATAA
+-----A--GC-ACCTTTT
+>1323832_0:0035ed {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1323832_0","organism_name":"Calonectris borealis","pub_gene_id":"CALBOR_R04377","description":"ATRX regulator"}
+-----------CCCGACTTTGTTGTTTGTGATGAAGGG--CACATACTAAAA----A---
+-ACGAAGC------AT-CTGCTG-TT-TC-TAAGG-CAATGAATTCTAT-----------
+-TCGATCTAGGAGAA---GA-ATAATTCT--G---ACAGGAA------------------
+------------------------------CACC--ACTGCAAAATAATCTTAT-AGAAT
+ATCACT--GCATGG--TT
+>13245_0:000be6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R03311","description":"CHD2 protein"}
+A-----------TACGTGAATATGAGTGG-AT-CCATT--CTCAGTCTAAAAGATTGAAA
+TTCAATGC------A--C--TTA-TC-AC-AACATATGA---GATCCTT-----------
+----------CTGAAGGATAAGACTGTTTTGG---GAAGCATTAACTGGGCCTTTCTAGG
+CGTGGACGA----------------------------------------------AGCCC
+ATCG-G---T-TGA--AA
+>13245_0:000c4f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R07381","description":"SMCA1 protein"}
+C-----------TGAGCATGATGGAATGG-AT-TGAGC--CTCCA---AAAAG---AGAG
+CGCAAGG----------C--CAA-TT-AT-GCAGTGGAT--GCTTATTTCAGAGAAGCCC
+TACG-TGTCAGTGAA---CC-CAAAGTCC--C---CAAGGCT--------CC--------
+-----------------------ACGAC--CTCCAAA---AC----A-ACCCAA-TATTC
+AGGA--------TT--TT
+>13245_0:000c55 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R14210","description":"SMCA1 protein"}
+-----------ACTCGCT-TGCTGGATATTTTGGAAGA--CTATTGCATG-T----G---
+-GCGTGGTTATGAGTA-CTGCAG-AC-TTGATGGG-CAGACACCACATG-----------
+-AGGAAAGAGAGGAA---GC-AATTGACA--CATTTAATGCT------------------
+------------------------------CCCA--ACAGCAGTAAATTCATT-------
+TTCA-T--GC-TGA--GT
+>13245_0:001705 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R13567","description":"SMCA4 protein"}
+ATGCGGCGGGACACGGCGCTGGAGACGGCGCTCAACGC--CAAGGCCTAC-A----A---
+-GCGCAGC------AAGCGGCAG-TC-GC-TGCGG-GAGG---CCCG-------------
+---GATCACGGAGAA---GC-TGGAGAAG--CAGCAGAAGAT------------------
+------------------------------C-GA--GCAGGAGCGAAAGCGCCG-GCAGA
+-----A--GC-ACC--AG
+>13245_0:001706 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R14756","description":"SMCA4 protein"}
+ATTCC---AGGCACCACGAAGG-CAGAGG-AC-CGGGGAATGTTG---CTGAA---GACA
+TTCAACGA------G--C--CAG-GC-TC-CGAGTATTTTATCTTCCTG-----------
+----------CTGAG---CA-CACGGGCC--G---GGGGACTG-----GGCC--------
+-----------------------TCAAC--CTCCAGTCGGCC----G-ACACCG-TCATC
+ATCT-T------TG--AC
+>13245_0:001707 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R13569","description":"SMCA4 protein"}
+A-----------A----------------------------------------------A
+TTCAACGT------C--C--TGC-TC-AC-AACCTACGA---GTACATC-----------
+----------ATCAAGGACAAGCACATCCTGG---CCAAGATCCGCTGGAAGTACATGAT
+CGTGGACGAGGGGCACCGGATGAAGAAC--CACCA--CTGCAAACTG-ACTCAGGTGCTC
+AACA-C---CCACT--AC
+>13245_0:001710 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R14368","description":"SMCA2 protein"}
+---------GGCACAACAAAAT-CAGAGG-AT-CGAGCTGCTCTG---TTGAA---GAAG
+TTCAATGA------A--C--CTG-GG-TC-ACAATACTTTATCTTCTTG-----------
+----------CTGAG---TA-CAAGGGCT--G---GAGGGCTA-----GGCT--------
+-----------------------TAAAT--CTCCAGGCTGCT----G-ACACTG-TTATA
+ATCT-TTGATAGTG--AC
+>13245_0:0019d2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R12590","description":"CHD1 protein"}
+A-----------TAAGAACTCATGAATGG-AT-GCATC--CACAGACCAAACGATTGAAA
+TTTAACAT------A--C--TCT-TA-AC-AACATATGA---AATTTTG-----------
+----------CTGAAGGACAAGTCATTCCTTG---GAGGTCTGAATTGGGCATTCATAGG
+AGTTGATGA----------------------------------------------AGCTC
+ATCG-T---T-TAA--AA
+>13245_0:0020fb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13245_0","organism_name":"Regulus satrapa","pub_gene_id":"REGSAT_R01319","description":"SMCA2 protein"}
+ATGCGTCGTGACACAACACTGGAGACAGCCCTGAACTC--CAAAGCCTAC-A----A---
+-ACGAAGC------AAGCGCCAG-AC-TT-TGAGA-GAGG---CTCG-------------
+---TATGACAGAGAA---GC-TTGAAAAA--CAGCAGAAGAT------------------
+------------------------------A-GA--GCAGGAGAGGAAGCGTAG-GCAGA
+-----A--GC-ACC--AG

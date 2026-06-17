@@ -1,0 +1,72 @@
+>125297_0:0025b0 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R15497","description":"SMCA2 protein"}
+---------G--G-CAC-AA-C-AAAATCAGAGGA---T----------C-G-AGCTGCT
+CT-GTTGA--AGAAGTTC----AATGAACCTGGAT--CAC-AATAT---TTT-AT-CTT-
+---CTTG--CTGAGTAC--AAGGG-------CT---G--G-AGGG--CTAGG--CTTAAA
+TCTCCA---GGCTG--CT-----GACA---CG--GTT---------ATA--ATC--TTTG
+-A-----T-A--G--TGAC
+>125297_0:0027a4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R05062","description":"SMCA1 protein"}
+-------CAGGGG-CTT-GG-TAAGACTCTGCAAACAAT--AGCTTTATT-A-GGCTAC-
+C--T------------------GAAG--CATTACCGAAAC-ATTCCTGGGCC-GCACA--
+-----------TGGTCC--TGGTT-C--CAAAATCAA--C-TTTG--CA---------CA
+ACT------GGATG--AA---TGAAT--------------------TCA--AGCGCTGGG
+TTCCATCC-C--T--ACGT
+>125297_0:0027ab {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R05065","description":"SMCA1 protein"}
+-------CTG--AGCAT-G---------ATGGAATGGAT----------T-G-AGCCTC-
+C--A-AAAAGAGAACGCA-------AAGCCAATTA--TGC-AGT----------G-GAT-
+------G--CTTATTTC--AGAGAAG--C-CCTACGTGTC-AGTG--AAC----C--AAA
+AGTCCCAAAGGCTC--CA---CGACCT---CC--AAA---------ACA--ACC--AAAT
+-ATTC--A-GG-A--TTTT
+>125297_0:002f95 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125297_0","organism_name":"Bombycilla garrulus","pub_gene_id":"BOMGAR_R05927","description":"SMCA2 protein"}
+-------ATGCGT-CGT-GA-C-----ACG-AC-ACTGG--AG------A-C-AGCACT-
+G--A-ACT--------CC----AAAG--CCTACAAG-C-G-AAGCA---AGC-GC-CAGA
+---------CTTTGAGA-GAGGCT-C--GTATGACAG--A-AAAG--CTTGA--A---AA
+ACAGCA---GA-AG--AT---AGAACA---GG--AGA---------GGA--AGC--GTAG
+-GCAG---AAGCA--CCAG
+>125878_0:000b44 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108784240","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+-------ATG--T-CCG-AG-G-----ACA-GC-GCGGAG-AA------G-CAGGATTT-
+G--G-GCT--------CG----GAGG--CGATGAAG---G-AAGAG---ATG-GC-GGGG
+------G--AAGAGGGC---GGGA-A--G-AAGACGG--A-GGTGGCCGCTGAAG--AAG
+CCGGTG---TGAAG--GA---GGAAGT--------GA---------TGG--AGG---GAG
+GACAGT-C-TG-A--AAAT
+>125878_0:001927 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108788552","description":"probable global transcription activator SNF2L1"}
+-------ATG--A-TGG-AGGG-----GCT--C-TCGGATGAG------G-A-AGTCTT-
+A--C-CTT--------CC----AC------TTCACG-G-G-AAGCG---ACAGAC-TCGG
+CTAC-CG--ATGAGAAA-AAAGAT-CCCC-CCTTCA-------AG--CTGAA--A--CTC
+CCTCCT---AA-AG--CCCAGCGTCCT---GA--AAA---------GGA--AG----TGG
+ATC----C-CG-A--GTAT
+>125878_0:0048d5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108803930","description":"helicase SRCAP-like"}
+-------ATG--T-CTC-CG-G-----GCT-CCAGCGGG---------------GAATT-
+G--T-CCC--------CC----TTTG--ACTTGTTG---G-GTGAC---ATT-----GGG
+------G--ATGTGGGCCCCGGAT-C--C-CCTACAG--ACGATGGCCTTGAGGG--AAA
+CCAGCA---GGATT--CC---GGTTCT---GG--ACA---------GAAATGGG---ACG
+GCCGCA-C-CG-A--GATT
+>125878_0:0048e4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108803951","description":"transcriptional regulator ATRX-like"}
+-------ATG--T-CCT--C-C-----ACT--C-CCGGG--AG------C-CCGGCTCC-
+C--G-ACT--GGT---AC----AAAG--ATTTTGTGACGG-ATTCC---GAC-GC-CA--
+-----------TTGTGC--TGGAT-C--AT---TCTG--G-AAAG--ATTAG--C---CT
+TCTGTT---TG-AG--AT---TCTTCGTATGG--CGG---------AGG--AGC---TCG
+-GCGAT-AAAGTTTTAGTT
+>125878_0:004939 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108804066","description":"transcriptional regulator ATRX-like"}
+-------ATG--AACTG----C-----AATACCAACACG----------GTC-TGCATCA
+CAAG-CCG--CGTACAGG----GATTGACCA--AT--CGC-CTT-----AAC-AC-CGGA
+GTTGTAG-CCG-GGATT---AATT-------AC---G--C-TCAG--ATC--------AA
+TTTCGG---CGCGG--CT---CAATCT---CCTTAT----------ATG--CCC--CTAA
+-AC-C--T-CG-G--AGCG
+>125878_0:00497d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108804151","description":"transcriptional regulator ATRX-like"}
+-------GTG--A-CGG---------AACTGGCCACGAT----------A-A-AGCGCC-
+C--G-CAG---GAACGCGGGTATATGATGCAGCGT--TGGCATG----------A-CAA-
+---C-GG--CGGAGTTC--TGGTT-------CT---G--G----G--ATA-----TGAAA
+TGTACA---GAAAC--CT-----GACA---CAA-GGGAGGAACGTGAAG--AGCAAGAAG
+-C-----T-GA-A--GGAA
+>125878_0:004981 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125878_0","organism_name":"Nanorana parkeri","pub_gene_id":"108804159","description":"transcriptional regulator ATRX-like"}
+AGTAATTCCG--AGGAC-G---------GTGACAATGAC----------G-A-CGACTC-
+C--G-ACTCCAAATCTCC-------TGGAAAAGGC--CGAAAGA----------A-GAT-
+---C-CG--CAGAATTC--TGAAAGA-----CGACAAATT-A-AG--AAC----G--GAA
+----------ACTCAGAA---CGCCCT---AA--AAA---------TGG--AAG--AAGA
+-GCGA--A-GG-A-GAAGG
+>125945_0:003274 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"125945_0","organism_name":"Drosophila biarmipes","pub_gene_id":"LOC108029642","description":"VHS domain"}
+-------ATG--T-CTAAAA-C-AGAAACTGCCGCCGTG----------G-A-GGCAAC-
+C--G-AGG--AGAACTCG----AATGAGACAACTT--CGG-ATGCG---GCC-AC-CAG-
+---CTCGTCCGGCGAA----AAGG-------AG---G--C-TGAG--TTCGA--CAACAA
+AATCGA---GGCGG--AT-------CG---CA--GT----------AGG--CGC--TTTG
+-A-----T-T--T--TCTG

@@ -1,0 +1,60 @@
+>10228_0:000854 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10228_0","organism_name":"Trichoplax adhaerens","pub_gene_id":"TRIADDRAFT_60972","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGCCG-----CGAAAT-----CCGCC--ACCTGGCAATCAATCATCG-A--TTGAAAAT
+AAAATGGTG-CACG-A---TATTAA-A-ATAAAGG--AA-CG--T---TCTA---C-GCC
+G--ACA---GC-AC-TC----A--AAG-AACTGG-----ACCAA--A-------------
+--AGTTGGCTAACGATC-GG--TCCAAACGATTT---GGC---------T-ACTTG
+>10228_0:000b3c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10228_0","organism_name":"Trichoplax adhaerens","pub_gene_id":"TRIADDRAFT_30634","description":"hypothetical protein"}
+ATGGG---CCTAGGAAA--AA-CCATC-CAGTCTCTTT-CCTTT-----C--TGAATCA-
+--TTTAC--------TAAACTACAATA-T-TCGAG-GGC-CG--T---TC-----TTAGT
+AATAGCTCCGC-TG-TCT------ACGATTGCTA-----ACTGGCAAAG-----------
+--AGAAATTG--AAGCTTGG--ACT----GATAT-------GA-----ATGTCGTT
+>10228_0:001a56 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"10228_0","organism_name":"Trichoplax adhaerens","pub_gene_id":"TRIADDRAFT_25002","description":"Transcriptional regulator ATRX"}
+ATGGAAA-TTATTGCTT--------CT--AGTAA--AG-ATAAA-----G--AA------
+--AATACTCACCAC-ACT--AATAA-C-GTCGAAG--AT-CG--T---AAATCACC-TCC
+A--AAT---GC-TACGC-------ATGAAGATGATTCTCCTTCT-ACAG-----------
+---TATGTTT--AAAAAAGAACTCT----GCTG----GTCGTA-----AGAAAATA
+>102285_0:0003bd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"102285_0","organism_name":"Rodentolepis nana","pub_gene_id":"HNAJ_LOCUS967","description":"Helicase ATP-binding domain-containing protein"}
+ATGTCCT-TATCGTTCG--AAAGAGAT-TGTGTTTCTG-AAGTT-----G--TAGA-TGT
+GCTTAGG--------AAGATCGAAG-TCT-ACGTT-CGATCT--GCAAAT------GAAC
+AATTGG-------A-ACA------GCCAA----G-----CTCTA--A-------------
+--CAGCATTG--TAAATCTT--TTG----AAAAC---ATC-CAAG--TTAGTACAG
+>102285_0:001a00 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"102285_0","organism_name":"Rodentolepis nana","pub_gene_id":"HNAJ_LOCUS6750","description":"SANT domain-containing protein"}
+AAGAGTATAAACTATAGGGTA-CCGATTAAC---CCTT-CCGCT---------GGGCCTG
+A-AGAGCAA-CGTGAATGTCAAGAG-G-A-GCAGC-AGA-AG--ATTGAC-----GAGGC
+C-----------CA-ACA------ACTAA--C-------TCCTG--A-------------
+--GGAAGAAG--CTGAAAAG--TCA----GA--A---CTC-CTCACCCAGGGTTTC
+>102285_0:001dd4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"102285_0","organism_name":"Rodentolepis nana","pub_gene_id":"HNAJ_LOCUS7733","description":"Helicase ATP-binding domain-containing protein"}
+ATGAATG-AA-CAGAAT-----CTGCA--CGCTGGCTA-CGAAC--AGAATGGTGATATT
+GAAATGCAATCCCC-TG-TTCGTAG-T-T-ATAGCATCA-AGAAA----A-----C-TTT
+T--CGG---GATAG-TC-------ATGACGAGGG-----CATC-----------------
+--GACGGTGG--TGGGT-----GCG----GAGAC---CAC-TG-----TC-ACTCA
+>1026970_0:000889 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1026970_0","organism_name":"Nannospalax galili","pub_gene_id":"103728745","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGAG---C-CGGACA-----CCGCT-GCAGTGGCAG-CCACC-----GTGGCAGCCTC
+G-GATGCGAACACC-ACTATCGTGG-T-C-ATAGA-TGA-CG--A----T-----C-AGC
+C--CGG---GC-CG-TCCACCTTTAAGGAGGAGG-----TAGC-----------------
+--GGCCGTCA--CGGCC-----GCC----GAAGC---CTC-CA-----CGGCCACA
+>1026970_0:002c2f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1026970_0","organism_name":"Nannospalax galili","pub_gene_id":"103742389","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCGT-CCGCGGCCG--AG-CCTCC-GCCGCCCCCG-CCTCC-----C--GAGAGCGC
+GCCTTCC--------AAGCCCGCGA-C-T-GCGGG-CGC-CT--G---TG-----GGAGC
+AGTAGC-------G-GCA------ACAAAGGCGG-----CCCGG--A-------------
+--GGGCGGCG--CGGCGCCG--GCG----GGCGTGTGCGC-GG-----CGGGCGCG
+>103372_0:001e15 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103372_0","organism_name":"Acromyrmex echinatior","pub_gene_id":"LOC105151411","description":"SNF2-like, N-terminal domain superfamily"}
+ATGAAT-----CTATCT-----TCTCA--AGATAACTT-AAAT--GCG-A--TTGATTC-
+CAGTTGCTA-TTCA-ACT-TCTCTA-A-CAGAAGA--TA-CA--T---TAATTG-C-CCC
+A--AGT---GA-TG-TTAAATT--TAA-TAATGG-----TCCAT--T-------------
+--AGAAGAAG--TGAAA-AA--GCC----AATAA---AAC--G-----TA-GAAGA
+>103372_0:00221e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103372_0","organism_name":"Acromyrmex echinatior","pub_gene_id":"SMARCA5","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGTCCA-AGCCGGATG--AGAACGCG-GATACCGGTG-ATACC-----G--GGGA----
+TAACTCG--------AATGGGTCCT-C-G-GCAGA-AAC-CA--C---AT-----C-ATC
+C--AGG-------G-G------------CGGCGA-----TTTTG-AAACGAAGCTCGAGA
+CAGATCGTAG--CAAGCGAT--TCG----ATTAC---TTG-CT-----AAAA-CAG
+>1035111_0:00132f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1035111_0","organism_name":"Leguminivora glycinivorella","pub_gene_id":"LOC125228714"}
+ATGTCACAAACCG-AGG--AACCCATG-GAAGTAGCAG-ATGTT-----G--GGGA----
+GAATTCC--------AATGGCTCTT-C-A-AGTGA-CAC-CA--C---TT-----C-ATC
+G--AGA-------G-GTA------AAGAAGGCGA-----CTTCG-AAAGTAAAATTGAAA
+CTGACCGTTC--AAAGCGAT--TCG----ACTTT---TTG-------------TTG
+>103600_1:000224 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"103600_1","organism_name":"Sousa chinensis","pub_gene_id":"GCA_007760645.1:g549.t1"}
+ATGTCGT-CCGCGGCCG--AC-CCTCC-GCCACCCCCG-CCTCC-----C--GAGAGCGC
+GCCTTCC--------AAGCCCGCAA-C-C-TCGGC-CGC-CG--GCAGCG-----GGAAC
+AACAAC-------A-GCA------ACAAAGGCGG-----CCCCG--A-------------
+--GGGCGTCG--CAGCCCAG--GCG----GCTGC---CTC-TG-----CGGCCAGC

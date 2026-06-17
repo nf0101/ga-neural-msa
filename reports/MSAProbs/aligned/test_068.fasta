@@ -1,0 +1,72 @@
+>1126402_0:002628 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1126402_0","organism_name":"Andrena hattorfiana","pub_gene_id":"CUL5"}
+A--------------TG-G------C--AGA----TGAAAATAGCGATGTA-AAGTC---
+---TAATAGTT-CA------ATTGATACA-AGTTTGATTACAG--ACCCTATGA---AAT
+TCAGTAATGAGCCTCTA----------------------C-A-AGA--AA----ACGT--
+-GG-------TAAAACAC----AGCA-AAGGA-----AAGCGCCAAG--A---T-GACTT
+AGAA-TCTG-------------------------------------------AA-AAT
+>113115_0:000226 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R16195","description":"EP400 protein"}
+A-----------------G----GGCTCTCT----TTG------TGTTGCCAGCTGCAGT
+TGCTGCTCCTC-CATGCTTGTATGTAGCA-AACC-------CTCCCC-CTTTA------T
+AC-------AGCCAC----------------------AGA-C-TGA--AAC--TCCTTA-
+----------AGCACACTCTTAAGCA-GAAGG-----CAGCTCCACA--C---TTGCATC
+AG-TTGCAA------------------------------------------CAG-ATT
+>113115_0:00022a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R11095","description":"SMCA1 protein"}
+C--------------TGAG------C--A------TGATGGAATGGATAGA-GCCTCC--
+---AAAACGAG-AA------CGCAAAGCT-AATT---ATGCCG--TCGATGCGT---ATT
+TCAGAGA--AGCC-CTA----------------------C-G-TGT--TA----GCGA--
+-AC-------CGAAAATC----C-CA-AAGGCTCCACGACCTCCAAA--A---C-AGCCA
+AATATCCAG------------------------------------------GAT-TTC
+>113115_0:00022b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R11091","description":"SMCA1 protein"}
+G-----------------G---------TCT----TGG------TAA-GAC-TCTGCAAA
+CGATAGCATTA-TTAGGTTATCTGAAGCA-TTAC-------CGAAAC-ATCCC-------
+TG-------GGCCAC-A--C-------ATGGTCCTGGTGC-C-AAA--ATC--AACTT--
+----------TGCACAATT---GGAT-GAATG-----AATTCAAACG--C---TGGGTTC
+CA-TCATTA------------------------------------------CGC-GCC
+>113115_0:0004b6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R10212","description":"SMCA4 protein"}
+A-----------------------------------------------------------
+---------------AAT-TTAATGTTCT-TTTA------ACT--AC-TTATGA---GTA
+CA-------TAATAA----------------------AGG-A-CAA--ACACATCCTTGC
+TAAGATTCGATGGAAGTAC-ATGATA-GTAGA-----TGA---------------AGGCC
+AT----CGAATGAAGAACCATCACTGCAAGCTGACTCAAGTCTTGAATACTCAC-TAT
+>113115_0:0004b7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R10211","description":"SMCA2 protein"}
+A--------------TGCGTCGTGAC--ACAACCTTGGAGACAGCACTGAA-C-TCC---
+---AAAGCCTA-CA------AACGAAGCA-AACGCC---------------AGA---CTT
+TGAGGGA--GGCC-CGA-------------------ATGA-C-AGA--AA---AGCT---
+-GG---------AAAAAC----AGCA-GAAGA-----TTGAACAAGA--GAGGA-AGCGC
+AGGCAGAAG------------------------------------------CAT-CAG
+>113115_0:0008c9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R11893","description":"CHD1 protein"}
+A--------------TAAG----AAC--TCA----TGA----ATGGATGCA-TCCACACA
+C--CAAGCGAT-TAAAAT-TTAATATACT-TCTA------ACA--AC-TTATGA---AAT
+TT-------TGCTGA----------------------AGG-A-TAA--GTCATTCCTTGG
+TGGTCTGAATTGGGTATTT-ATAGGC-GTTGA-----CGA---------------AGCTC
+AT----CGC------------------------------------------TTA-AAA
+>113115_0:000a14 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R10352","description":"CHD1 protein"}
+A--------------TAAG----AAC--ACA----TGA----ATGGATGCA-TCCACAGA
+C--TAAACGAT-TAAAAT-TTAACATACT-TCTA------ACA--AC-ATACGA---AAT
+TT-------TGCTGA----------------------AGG-A-TAA--GTCGTTCCTTGG
+TGGTCTGAATTGGGCATTC-ATAGGA-GTCGA-----TGA---------------AGCTC
+AC----CGT------------------------------------------TTA-AAA
+>113115_0:000b00 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R08435","description":"CHD2 protein"}
+A--------------TACG----TGA--ATA----TGA----GTGGATCCA-CTCCCAGT
+C--TAAAAGGT-TGAAAT-TCAATGCACT-TATC------ACG--AC-GTACGA---GAT
+CC-------TCCTCA----------------------AGG-A-TAA--GGCTGTTTTGGG
+AAGTATTAACTGGGCCTTT-CTAGGT-GTGGA-----TGA---------------AGCCC
+AT----CGG------------------------------------------CTG-AAA
+>113115_0:000c30 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R11823","description":"ATRX regulator"}
+-------------------------C--CCGACTTCGTTGTCTGTGATGAA-G-GGC---
+---ACATCCTGAAA------AACGAAGCC-TCTGCTGTTTCTA--------AGG---CAA
+TGAATTC--TATC-CGA--------------TCCAGGAGA-AGAAT--AA---TTCTTA-
+CGG---------GAACAC----CGCT-GCAGA-----ATAATCTTAT--AGAAT-ATCAC
+T-------G------------------------------------------CATGGTG
+>113115_0:0011dd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R02047","description":"CHD5 protein"}
+TACGAAGGCTACAAGTACG----AGC--GGA----TTG----ACGGGGGCA-TCACCGG-
+------------------------TGGCCTGCGC-------CA----------------G
+GA-------GGCCAT-AGACAGGTTTAATGCTCCCGGTGCTC-AGCAGTTC--TGCTT--
+----------T-CTCCTCT----CTACCCGCG-----CC----GGCGGTC---TGGGCAT
+AA--ACCTG------------------------------------------GCG-ACG
+>113115_0:001d23 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"113115_0","organism_name":"Rhinopomastus cyanomelas","pub_gene_id":"RHICYA_R08077","description":"SMCA5 regulator"}
+C----------------AG----GAA--TCA----TTT----GATGATGCA-TCCCCCGG
+A--AAGCAAAA-AGAAAT-TCCAGAGGCA-GATC-------CT--AC-GTACGAAGAGAA
+AA-------TGCAAA----------------------CAG-A-CAG--AGCAA-------
+---ACAGATTTGAGTATCT-GTTGAA-GCAGA-----CCG---AGCT--A---TTTGCTC
+AT-TTCATT------------------------------------------CAG-CCT

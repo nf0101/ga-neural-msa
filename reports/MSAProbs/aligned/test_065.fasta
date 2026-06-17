@@ -1,0 +1,72 @@
+>1118748_0:0010f8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R08279","description":"SMCA4 protein"}
+AT--GAGGCGAGACACGGCCT-TGGA--A--ACGGCCCT-GAACGCCAA-----------
+--------G-----------GCCTAC--AAG---CGCAGC--AAGCGGCAGTC--C----
+-------CTGC-------------GCGAGG----CTCGC-----------------ATCA
+CCGAGAAGCTGGAGAAGCAGCAGAAGATCG-AGCAAGAGCGG--------AAGCGCAGGC
+AGAAGCA---C-------------------CAG
+>1118748_0:0016ab {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R13240","description":"SMCA2 protein"}
+AGCATATTGCAGCATG--CTA-AAGATTTTAAAG-----AGTAC---------------C
+ACC--G-G-------------TCAGT--TGCTGG-GAAAA--TTCA-G--AAA--C--TT
+TCTA--A---------------------------AGCTGTGGCAACTTGGCATGCCAACA
+CTG----AGCGTG-----AGCAGAAAAAA------GAAACT-------------------
+GAGAGAA---TCGAGAAAGAAAGA------ATG
+>1118748_0:001c79 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R01880","description":"SMCA5 regulator"}
+--CCTTGTTCAGAAAA--TAA-TTTTTTT--TCT-----AATTCTTTTT------C-ATC
+TCA--G-GA-----------ATCTTT--TGATGATGCATC--ACCA-GGAAAA--C--AA
+AAAG--A---------------------------AATCCAGGAAGCAGATCCTACATACG
+AAG----AGAAAA-----TGCAAACAGAC------AGAGCA-------------------
+AACAGAT---T------TGAG---------TAT
+>1118748_0:001e05 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R13170","description":"SMCA2 protein"}
+AT--GCGTCGC--T----CAC-TTGT-----TCCTC--AGCTTCGAAGTGGA---A-AAT
+TTA--A-TG-----------TTCTT----TT---AACTAC--TTAC-GA-GTA--CATAA
+TAAAGGACA---------------AACATA----TT-CTTGCT-------------AAAA
+TTC----GATGGA---------------A-ATACATGATTGT--------AGATG-----
+AAGGCCA---T------CGAAT-GAAGAACCAT
+>1118748_0:002082 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R05806","description":"CHD8 protein"}
+AT--GGGTTTGGGTAAGACCA-TCCA--A--TC-------CATCGCCTT------C-TTA
+CAA--G-AG-----------GTCTAC--AAC---GTCGGC--ATCC-GCGGTC--C--TT
+TCTTGGTCATC-------------GCGCCG----CTCTCCACC-------------ATCA
+CCA----ACTGGG-----AACGGGAGTTCAATACCTGGACGG--------AGATG-----
+AACAGCA---T---------------------C
+>1118748_0:0025cd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R15818","description":"SMCA2 protein"}
+----GGCA-CAACAA-AATCAGAGGA-----TCG-------AGCTGCTC-----TG-TT-
+--GAAGAAG-----------TTCAA---TGA---ACCT---------G-GGTCACA--AT
+ACTTTATCTTCTTGCTGAGTACAAGGGCTG----GA------------------------
+--GGGC-TAG--------------GCTTAAATCTCCAGGCTGCT----GACACTGT---T
+ATAATCT---T------TGATAGT------GAC
+>111875_0:000da3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111875_0","organism_name":"Drosophila jambulina","pub_gene_id":"KR054_003796","description":"hypothetical protein"}
+AT--GTCCAA-------GGCAGACGC--------------CACCGCCGTGGA--GGCCAC
+C-GAGG-AG------A---ACTCGAA--TGA---GACAAC--TTCG-G------------
+------ATGCG-------------GCCACCAGTTCATCCGGCGAGAAGG-------AG-G
+CCGAGT-TCG--------------ACAACAAAATCGAGGCGGATCGCAGTCGACG----C
+TTCGACT---T------------C------CTG
+>111875_0:001338 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111875_0","organism_name":"Drosophila jambulina","pub_gene_id":"KR054_011111","description":"hypothetical protein"}
+AT--G-------------CCA--CGC--------------CTCCTTTATGAC-TTG-GGC
+CAAAAG--GTAC-------AGGCGGTGGACA---GGCATTTATACT-G------------
+---TGATAGCC-------------GCGCCG----CTGCCTGGGCACAGA-------TTCG
+CCACGA-TCAGTG-----------TGAGAATAGCCTGGGCAGGGAGC--TCGTCTC---C
+AACGGCT---T------------G------GCC
+>111878_0:001377 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111878_0","organism_name":"Oopsacas minuta","pub_gene_id":"LOD99_16110","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5-like"}
+AT--GATAACTGAGAATACAG-TAGA-----T--------GAACGTATA------G-TAG
+ACA--G-AG-----------CACAGA--AGA---AGCTAC--ATTT-GGATAA--T--AT
+TGTAATTCAAC------------AGGGCAG----GTTAATAGA-------------AGCA
+CAA----TCCGGG-------CTGAATAAAGATGAAGTGTTGT--------CAATG----A
+TACGGCA---T-------------------GGA
+>111878_0:0013b7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111878_0","organism_name":"Oopsacas minuta","pub_gene_id":"LOD99_16112","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+AT--GACTGA---TT-TGCCT--CAC--------------AAACGGCAAGGCATTG-CTC
+CAGGAG-AGTTCGATTTTAAGACGGAG-ACA---GACAAA--TCCA-G------------
+------ACGCT-------------TCGACT----ATCTCTTACAACAGA-------CACA
+CCTCTT-T-----------------------ACTCAGTTCATGGAGG--TCTG--C---A
+AACGTCC---T------------C---CT-CCA
+>111881_0:0009b4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111881_0","organism_name":"Nymphalis urticae","pub_gene_id":"SMARCA5"}
+AT--GTCGCA-------ACCAGAAGA---------------ACCG--ATGGA--TGCAGC
+A-GATG-TGGGTGATA---ATTCTAA--TGG---TTCATC--AAGT-G------------
+------ACACG-------------CCG------TCCTCTAGAGGAAAGG-------AA-G
+GAGACT-TTG--------------AAAGCAAAATTGAAACTGATCGTGCTAAAAG----A
+TTTGACTTTTT------------A------CTA
+>1118817_0:0011b9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118817_0","organism_name":"Penelope pileata","pub_gene_id":"PENPIL_R02393","description":"CHD2 protein"}
+AT--ACGTGAATAT----GAG-TGGA-----TCCACTCTCAGTCTAAAAGGCTG-A-AAT
+TCA--A-TG-----------CACTT----AT---CACAAC--ATAT-GA-GAT--CCTCC
+TCAAAGACA---------------AGGCTG----TT-TTGGGA-------------AGTA
+TTA----GCTGGG---------------C-CTTTCTAGGCGT--------GGATG-----
+AAGCCCA---T------CGTTT-G------AAA

@@ -1,0 +1,60 @@
+>1230148_0:000103 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1230148_0","organism_name":"Suillia variegata","pub_gene_id":"BRAKERIVIG00000003418.1"}
+ATGGATAAATGTTT-----GGAAAAAAAAAT--------------------ATAC-GA-T
+AG--ACAA-AT--TAAGAAACAGGG--AAT---GTCCGATAGAGTT---GTTGATGAATG
+CAATC--------CT----GATG--CGCAC-CT-T----------TCCATGAA--AGACG
+TCACTAATTTATGTCAC--GACTATGATGATGATGACAAA
+>1230148_0:00019d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1230148_0","organism_name":"Suillia variegata","pub_gene_id":"BRAKERIVIG00000002165.1"}
+ATGTCTAAG-G--------AGGAAGAGAAA--CCAGAAGTGCTG--GAAGATTCG-AATG
+AG--ACTA-CT--TCGGAAGCGACCTCTTC---GTCCGCCGAAAAA---GAAGTCGAATT
+CGATAA------TA-----AAAT--CGAAA-AT-G----------ATCGTGGC--CGGCG
+TTTTG-ATTTCTTGCTTA-AGC----------------AA
+>1230840_0:002236 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1230840_0","organism_name":"Orycteropus afer afer","pub_gene_id":"103199754","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGTCTTCC-G--------CGGCCGAGCCT--CCGCCAC------CCCCGCCTCCCGA-G
+AG-CGCGC-CT--TCCAAAACC---TCAGC---CTCCGCCGCCAGCGGCGTGGGTAACAA
+CAG-CA------ACA----AAGG--CGGAC-CG-G----A-GGGCGTCGGGTCCCAGGCG
+GC---------GG--TCATCGC----------CTG-CCCT
+>1230840_0:0030fd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1230840_0","organism_name":"Orycteropus afer afer","pub_gene_id":"103204550","description":"probable global transcription activator SNF2L1 isoform X1"}
+ATGGACCCAGAATATGAAGAGAAAATGAAA----------------GCAGACCGA-GCTA
+AGAGATTTGAA--TTTCTCC-------TAA---ATCAGACAGAACT--CTTTGCACATTT
+CATTCA-----ACCC----GCAGCACAGAA-ATCTCCAACATCTCCTCTGAAC--ATGAA
+ATTGG---------GACG------------------TCCT
+>1232801_0:000632 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1232801_0","organism_name":"Amphibalanus amphitrite","pub_gene_id":"LOC122393971","description":"Helicase superfamily 1/2, ATP-binding domain"}
+ATGAGTGTCTCCAC-----AGAACAAGAAAG--------------CACTGACTCA-GA-A
+TG--TCTG-GTCCTAGGCGGTGAGG--ATG---GTCATATTATTCA---GGTGCCAGGTT
+CAATCA--ACAAGCA----TTTG--CGCCC-CT-A----------CCAGCGGG--AGGGG
+GTTCA-GTTTCTGT-AC--AGC-----------AG-GTAC
+>1232801_0:00175f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1232801_0","organism_name":"Amphibalanus amphitrite","pub_gene_id":"SMARCA5","description":"SNF2-like, N-terminal domain superfamily"}
+ATGTCCGAACG--------AGAAGAAGAAAGTCCC---ACTCCA--ATGGAGTCG----G
+AG--AATC-AG--TCGAATGC------ATC---ATCA---GAAAAA---GGAAGCGACAC
+CTATGA---AATTT-----CTAG--GGAAA-AG-G----------ATCGTTCC--AAGAG
+GTTCG-ACTTCTTGCTCA-AAC-----AGA--CGGAGATT
+>1232801_0:00259e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1232801_0","organism_name":"Amphibalanus amphitrite","pub_gene_id":"LOC122385899"}
+ATGAGCGTCTCCAC-----AGAACAAGAAAG--------------CACTGACTCA-GA-A
+TG--TCTG-GTCCTAGGCAGTGAGG--ATG---GTCATATTATTCA---GGTGCCAGGTT
+CAATCA--ACAAGCA----TCTG--CGCCC-CT-A----------CCAGCGGG--AGGGG
+GTTCA-GTTTCTGT-AC--AGC-----------AG-GTAC
+>1232801_0:002b46 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1232801_0","organism_name":"Amphibalanus amphitrite","pub_gene_id":"LOC122388148"}
+ATGCCTCCAAGGAA-G-----CCGAGAAGC----------------GCTGTAAAG-GCTC
+AG--GCTGACA--TTGCCAC-------TAAGGAGTCAAA-----TG--CTATGGAAAATG
+CT-TCA--CCAAACG----TCTGTGGA-GA-AACACCTGA--GAGTTCCACGC--TAAAA
+GAAAC---------CACA-GAA-----GCGA-CTACGGCT
+>1232801_0:002b66 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1232801_0","organism_name":"Amphibalanus amphitrite","pub_gene_id":"LOC122388015"}
+ATGCCTCCAAGGAA-G-----CCAAGAAGC----------------GCTGTTAAG-ACTC
+AG--GCTGGCA--TTGCCAC-------TAAGGAGTCAAA-----TG--CTATGGAAAATG
+CT-TCA--CCAAACG----TCTGTGGA-GA-AACACCTGA--GAGTTCCACGC--TAAAG
+GAAAC---------CACA-GAA-----GCGA-CTACAGCT
+>1234261_0:000603 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1234261_0","organism_name":"Didymodactylos carnosus","pub_gene_id":"SRO942_LOCUS1534","description":"P-loop containing nucleoside triphosphate hydrolase"}
+ATGAGTGAAAA--------CCTAAGTGA----C-AAAAATGGTGTCACAGCATCA-ACAA
+AT--GCTT-CT--TCGGAAGTGAATTCAAA----TAATCCTAGTAC---ATCGGCAACTG
+C-TTCT------TC-----AAAA--CGTAC-TT------------CTGTTGTC--AAACG
+TCAAA-AAGAAAAACTA---G-----------AAGAAAAA
+>1234261_0:003629 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1234261_0","organism_name":"Didymodactylos carnosus","pub_gene_id":"SRO942_LOCUS13866","description":"Helicase ATP-binding domain-containing protein"}
+ATGATGGTTGGTAA-----ACGTAAAATAAT--------------TTCTGCCTCT----A
+TG--ACTG-CT--TTGAAAGCAAAT--AAC---AACGTAACGA-AT---GGTATTGTCGA
+CAAACATGACAGGCATGATGATG--AGAATAAT-AACGACA----TCAACGAG--AA--A
+GTTAT-TATTCA-------TGC--------------AAAT
+>1234261_0:008bd4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1234261_0","organism_name":"Didymodactylos carnosus","pub_gene_id":"SRO942_LOCUS35796","description":"Helicase C-terminal domain-containing protein"}
+GTAT--TATTGTTA-------TCGTTAAAA----------------GCTGGTGGT-GA--
+--AGGTTTAAA--TTTGATT-GGTG--GTT---GTCATTTATTTCT--CTATGAGC-TTT
+CATATA-----ATCC----TCAAAACGAAC-AA--CAAGCTTGTGATCGAATC--TATCG
+TATTG---------GACA-AAC-----ACGTGATGTTTAT

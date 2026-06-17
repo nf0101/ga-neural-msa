@@ -1,0 +1,72 @@
+>8032_0:009f80 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8032_0","organism_name":"Salmo trutta","pub_gene_id":"115186490","description":"zinc finger protein 135-like"}
+---------AT---AC-AC----ACAGGAGA-----AAAA--------------------
+----------CCATATAGC--T----GTAATCAATGTGGGAAG---AGTTTTA----C--
+---TCAGCTA--AACACCCT-GAT----AGTACACCAGCGGACACACACAGGAGAGA---
+-AAGCTT--TTAA---------------------------------CTGTGATCA-----
+----ATGTGGCAAGAGTTTTGCTACA-TCTAGC---------------------CAG
+>80427_0:000cf0 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"80427_0","organism_name":"Lacerta agilis","pub_gene_id":"117042270","description":"zinc finger protein 883-like isoform X1"}
+---------ATGGATC-CT--------------------G--------------------
+----------CCAAGCTAGCGA----GGATGGA-AGGGGGGAGATGGACAGATGACCT--
+---GGTCAGGTTGTCT-CCT-G-C----ATCCCTCCCCA-----CA-ACCTCTGAGCT--
+-TCCCCT--CCCAGGGA--CCTT-----------GGAGAGATCTGACAGTGATGA-----
+----AT-TGGAAGGGAAG------------------------------------AAC
+>80427_0:00172a {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"80427_0","organism_name":"Lacerta agilis","pub_gene_id":"117044886","description":"zinc finger protein 420-like"}
+--------------------------ATGGA-----GAAG--------------------
+----------CCGTATAAA--T----ATCTTGAAAGTGGAGAA---AGTTCCC-------
+---------------A-TTC-CAC----TTCCCATCCAAGAAATCTCATTGGGAAGA---
+-AACCAT--ATCA---------------------------------GGGTGTGGA-----
+----GTGTGGAAAGAGCTTCT-GTCAAAGTGACCATCTCACTTCCCATGAAATAATT
+>80427_0:00175d {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"80427_0","organism_name":"Lacerta agilis","pub_gene_id":"117044920","description":"zinc finger protein 135-like"}
+------------------------------------------------------------
+----------CCATATCAG--T----GTGTGGAATGTGGAAAG---AGCTTCA----G--
+---GAAAAAG-G-ACACGCT-CAC----TTCCCATCAGAGAATTCATACAGGGGAGA---
+-AACCGT--ATCA---------------------------------GTGTGTGGA-----
+----ATGTGGAAAGAGCTTCA-GGAGAAAGGACAAGCTCACTTCCCATC---AGAGA
+>80427_0:001a92 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"80427_0","organism_name":"Lacerta agilis","pub_gene_id":"117047543","description":"zinc finger protein 470-like"}
+TCCCACCAAAGAATTC-AT----ACAGGGGA-----GAAA--------------------
+----------CCCTATCAG--T----GCTTGGAATGTGGAAAG---AGCTTCA----G--
+---TGACAGT-G-GGAATCT-CAC----TTCCCACCAAAGAGTTCATACAGGGGAGA---
+-AACACT--ATCA---------------------------------GTGCTTGGA-----
+----ATGTGGAAAGAGCTTCA-G---------------------------------T
+>8078_0:0050fa {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8078_0","organism_name":"Fundulus heteroclitus","pub_gene_id":"105931274","description":"gastrula zinc finger protein XlCGF26.1"}
+---------ATGACAC-ACCATCACAGAGAACC---AAAA--------------------
+----------CCTCTT----------------CCTATGAGAGA---ACCTTGT--CAAAT
+AAAGGAAGAA-CTTCC-ACA-G--------------ATAAAGTATGTACAGAA--GG---
+-AACTCTGCATCA--GC--CTAG-----------AGAAAGAGCAGCTTGAACTGC-----
+----AGCAGGTGACTGAT------------------------------------ACC
+>8345_0:0000c0 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128656607","description":"zinc finger protein 25 isoform X1"}
+---------ATGGCGA-GCCAGGACAGAGGAGA---GATG--------------------
+----------A------------------------TTGAGAAG---ATCTTGAATCATGC
+TCTG-GGGAT-CATCT-ACGTG--------------CTGACGGG-----AGAG--GT---
+-CTCCCTCCTGCA--GCATCTGAAGAACTCGGTGATAAGGTTCTCGATAAACAGG-----
+----GACAGGAAAATGAT--------------------------------------G
+>8345_0:002f0f {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128661325","description":"uncharacterized protein LOC128661325"}
+---------ATGATACCACAAACTCCAATAGTCTCAGACACCAATGGCTATTCACAAACA
+TTGGGGATAGCACAGCAGA--TATTTAAAGAAGATGGTG-------AATTGG---CAGGA
+ACTTGGAAGC-AATCA-TTA-TGTACAAAGAGTAATTTAGTCATTA--------------
+------------------------------------------------------------
+----AACA---------A------------------------------------GAG
+>8345_0:0031ab {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128660042","description":"gastrula zinc finger protein XlCGF26.1-like"}
+---------ATGATTC-AT----ACAAAGGA-----GAGG--------------------
+----------CCTTTCAAA--T----CTACAGAATGTGAGAAA---AGCTTTA----G--
+---ATATAAG-TCTCA-TCT-CCT----AGAACACCACAAAATTCACACAGGTGAGA---
+-AGTCGC--ACAC---------------------------------ATGTACTGA-----
+----GTGCGACAAATGTTTTA-TACA-AATG-----------------------ACA
+>8345_0:00332c {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128659789","description":"gastrula zinc finger protein XlCGF26.1-like"}
+------GAAAGGATTC-AC----ACAGGAGA-----AAAG--------------------
+----------CCTTTCACA--T----GTACAGAGTGTGGAAAA---AGTTTTA----C--
+---AGTTAAA-TGTCA-TCT-GAA----AAAGCATGAAAGGATTCACACAGGAGAAA---
+-AGCCTT--TCAC---------------------------------ATGTACAGA-----
+----GTGTGGAAAAAGCTTTA---CA-GT-T-----------------------AAA
+>8345_0:003365 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128659904","description":"gastrula zinc finger protein XlCGF26.1-like"}
+---------ATGGAT---------------------------------------------
+------ATAGCAAAGCACG--TATTTCAAATGAATGTTG-------AGCTAG---CAGGA
+ACTAGACAAA-AATCA-TCA-GATGCAAAGAGTAATTTAGACTTCA-ACAAAAAAGATGA
+CAACCCTTTATCT-----------------------------------TTCCAAAGAATT
+ATCCCACAGGAAAAAACA------------------------------------TAC
+>8345_0:003366 {"pub_og_id":"1000331at33208","og_name":"Zinc finger protein","level_taxid":33208,"organism_taxid":"8345_0","organism_name":"Bombina bombina","pub_gene_id":"128659998","description":"gastrula zinc finger protein XlCGF26.1-like"}
+---------ATGATTA-TC----CCTGAGGA-----TAAG--------------------
+----------CCACAAACA--T----TTACTGAGTTTTCAAAA---CATTTTA----A--
+---AGAGAAA-ATTCT-ACA-GTC-------TAGCCAAATGATTCATACAAAGGAGA---
+-AACATT--TCAA---------------------------------ATGTACAGA-----
+----ATGTGAGAAAAGCTTTA-GATA-TAAGTC----T----------------CAT

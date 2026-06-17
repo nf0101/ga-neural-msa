@@ -1,0 +1,72 @@
+>118154_0:00337a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00122060","description":"Transcription activator BRG1"}
+ATGGG-GC--------TG--GGC-A----AGAC-CATCCAGACCA-T---CGC--CCTC-
+----ATCACTTACCTCATGGAGCTAA----------A---GCGC---ATCAA--------
+---TGGGCC---TT--------TTCT-CA-----T-C-A-T---C-GTACC-TCTCTC-A
+A--CTCTCTCCAACTGGGTGTATGAG-TTT-GATAAGTGGGCC----CCGTC-----T-G
+T---GGTG
+>118154_0:003a87 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00136900","description":"hypothetical protein"}
+ATGTT-GT--------TT--AAA-A----ATAC-TTTTCT-CCTC----AGGC--C-TT-
+G---TGTCG-TGCG---GGAGGATGAGG--------------AG---GACATTGT-----
+---GG--------CTGCC-TC-CCAA-GCT------A-AAG---CAGAACA-GGTGGC-T
+GAACTGG-CTGAAT-TCAAT-----G-AGAGCATCCCA-TT-T----GAAGAGCCTGGTG
+A---AGCA
+>118154_0:003c8c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00163340","description":"hypothetical protein"}
+ATGGG-TC--------TG--CAG-A----AGTT-TAAGATGAACA-T---CGCAACCAC-
+G---GTGATCAGCC---AGG-ACAACGC-CAGCCTGCAGAGCATGGCAACTG--------
+---AT--------CAGCT-CC-TCAA-TCTCTTCTCC-CTGGACAAGGCAG-AGAAGG--
+G--CGAG---------TCGT---CCGCTGC-AGGCG------------------------
+C---ATGC
+>118154_0:00686e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00268300","description":"Global transcription activator SNF2L1"}
+ATGTCCGA--------TG--AAGAG----GTCC-CGTCCA-CCTCCCGGGAGC--C-TG-
+A---ACACG-AATC---GGAAGAGAAGG--------------AG---GAT----------
+-------------CTTCC-GT-TCGT-GCT------C-AAG---CCGCCCCCCAAGGC-A
+G--CAAC-CAAGGT-GGAAG-----G-AGA-AGTCGAG-TA-T----GAGGAAAAAAGGA
+AAACGGAT
+>118154_0:008206 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118154_0","organism_name":"Synaphobranchus kaupii","pub_gene_id":"SKAU_G00337950","description":"Chromatin-remodeling ATPase INO80"}
+ATGCT-GT--------TC--AC---------GC-TGAGCAGAAAG-T---TAC--CCAC-
+G---TTTGGATCTC---TGA-------------TGACACTGCTAA-AGGCCC--------
+---AGGGCC---ACTGCACCC-TCTT-GTAC----TCTCAG---ATGACCC-TTAAGA-T
+T--GACC---------TGCT---GGG-GGA-GTACACGGTT-TACCGGAAGC-----GAG
+C---ACGC
+>118183_0:0001d2 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R15413","description":"EP400 protein"}
+ATGAT-CC--------TG--ACT-T----TGGT-TCAGCAACAAG-A---ATC--TCTAA
+GGGATGTTGTTAAC---AGG-------------GGTCTCTTCGTA-TTGCCA--------
+---GCTGCAGTTGCTGCTCCC-CCGT-GTTT--------GT---ATGTAGC-AAAT----
+C--CTCC---------TCCT---TCG-TAC-AGTCACAGAT-T----GAAAC-----TCC
+T---TAAG
+>118183_0:000ab3 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R12312","description":"CHD2 protein"}
+ATACGTGA--------ATATGAGTG----GATC-CACTCT-CA-------GTC--T-AA-
+A---AG------GC---TGAAGTTCAAT-GCAC--TT--ATCAC---AACATACG-----
+---AG--------A-TCC-TCCTCAAGGAT------A-AGG---CTGTTTTGGGAAGTAT
+TAACTGGGC--CTT-TCT-------------AGGCGTG-GA-T----GAAGCCCATCGGT
+T---GAAA
+>118183_0:000edd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R10966","description":"SMCA1 protein"}
+CAGGG-TC--------TT--GGT-A----AGAC-TCTGCAAACAA-T---AGC--ATTA-
+----TTAGGCTATC---TGAAGCATT----------A---CCGA---AACATTC------
+--CTGGGCC---AC--------ACAT-GG-----T-C-C-T---G-GTTCC-AAAATC-A
+A--CTTTGCACAATTGGATGAATGAA-TTC-AAACGCTGGGTT----CCATC-----A-T
+T---ACGT
+>118183_0:000edf {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R10970","description":"SMCA1 protein"}
+CTGAG-CA--------TG--ATG-G----A--------ATGGATA-G---AGCCTCCAA-
+A---ACGAGAACGC---AAA-GCTAATT-ACGCAGTCGATGCTTA-TTTCAG--------
+---AG--------AAGCC-CT-ACGT-GTTAGTGAAC-CAA---AAGTCCC-AAAAGC-T
+C--CGCG---------ACCT---CCAAAAC-AACCAAAT-A-T-------TC-----AGG
+A---TTTC
+>118183_0:00108c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R00150","description":"ATRX regulator"}
+CCCGA--CTTTGTTGTTT--GTG-ATGAAGGGCACATACTGAAAA-ACGAAGC--A-TC-
+----TGCTG-TTTC---TAAGGCAAT----------GAATTCTA---TTCGATC------
+--CAGGAGA---AG---------AAT-AA-----T-T-C--------TTAC-AGGAAC-T
+C--CACTGCAGAATAATCTTATAGAA-TAT------------C----ACTGC-------A
+T---GGTT
+>118183_0:001dd5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R06979","description":"SMCA2 protein"}
+ATGCG-TC--------GT--GAC-A----CAAC-GCTGGAGACA-------GC--AC---
+------TGA---ACT-CCAAAGCCTACAAACGAAGCAAGCGCCA---GACTTTGAGGGAG
+GCCCGTATG---A----------CAG-AA-----AAG-C---------TTG-AGAAGC-A
+G--C--AGAAGATAGAACAG---GAG-AGG-AAGCGCAGGC-A----GAAGC-----AC-
+-----CAG
+>118183_0:002490 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"118183_0","organism_name":"Chordeiles acutipennis","pub_gene_id":"CHOACU_R00970","description":"SMCA5 regulator"}
+CAACA-GC--------AA----A-C----AGAC-AGAGCGAACA-------GA--TT---
+------TGAGTATCTGCTGAAGCAGACT-GAGCTGTTTGCTCAT---TTCATTCA-----
+GCCTGCTGC---T----------CAG-AA-----A-A-C---------TCC-AACTTC-A
+C--CTTTGAAAATGAAACCT---GGA-CGT-CCACGAATAA-A----GAAGG-----ATG
+A---GAAA

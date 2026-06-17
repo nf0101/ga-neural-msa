@@ -1,0 +1,60 @@
+>114398_0:00308c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114398_0","organism_name":"Parasteatoda tepidariorum","pub_gene_id":"LOC107445759","description":"Replication termination factor 2, RING-finger"}
+ATG--TCTTCATCATTGTATGGT-----G-------A-TCTAATGA-GTGAGGGT---AA
+AAAGC-TT-G--CTGCAGA---AGGTAA---ACTGTATGAATCCCTC-AGC--AAA----
+-TTTGAGC-ATGC--CAGAAAGAT-TCA---------AGAGA-CACCAAAAGTCCTTCA-
+GAGAATCCAGC-G----T----TTAA---A------------GGAA
+>114398_0:004713 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"114398_0","organism_name":"Parasteatoda tepidariorum","pub_gene_id":"LOC107443808","description":"Inorganic pyrophosphatase"}
+ATG--CCTTTCAAAA-ATATGAA---TAT-------CTCAAACGAAGTTGAG--A---GT
+AAAGA-TA----ATTCTAATGTCAT--T---AG-ACATGAATCC-AC-TA-----AAAAT
+GAAAATGT-A-GCCTATGGA--AT-CACCGATC----------TGCCT-------AACA-
+ATGATGACGT----G-TATACGAGCTATAA------------ATCA
+>115081_0:000f42 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115081_0","organism_name":"Megalopta genalis","pub_gene_id":"117220430","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATG--TCGAAGACAG-ATGAGAA-------------TGCAGACACAGGAGAT--A---CG
+GGAGA-TA----ATTCAAATGGATC--A---TC-GGCGGAGACC-AC-GTC--GTCCCGT
+GGTGGTGG-T-GACTTCGAA---A-CGAAGCTG-------GA-AACCG-------ATCG-
+TAGCAAACGTT-TTG-ATTACTTACTG----------------AAA
+>115081_0:001838 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115081_0","organism_name":"Megalopta genalis","pub_gene_id":"117223483","description":"lymphoid-specific helicase-like"}
+ATG--GAAATTGAAA-AAGAAAATATAAT-------CCCGAGCACTTCAAA---------
+------TA----ATGCAGGCGATTTAAA---TATTGTGGGAACT-GATGTAAAATTC---
+AGTAAAGA-T---CT-CATA--AA-CATGGAT-----CAGGTGCTTGAA------AAAAA
+AAGAAAGCGAA-ATG-A-----AACTA--A------------AACA
+>115100_0:000788 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115100_0","organism_name":"Seladonia tumulorum","pub_gene_id":"SMARCA1"}
+ATG--TCGAAGACAG-ATGAGAA-------------TGCAGACACAGGAGAT--A---CA
+GGAGA-TA----ATTCAAATGGATC--G---TC-GGCGGAGACC-AC-GTC--GTCCCGT
+GGTGG----T-GACTTCGAA---A-CGAAGCTC-------GA-AACCG-------ATCG-
+AAGTAAACGTT-TTG-ATTACTTACTGA-A------------ACAA
+>115100_0:004412 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115100_0","organism_name":"Seladonia tumulorum","pub_gene_id":"BRAKERSTMG00015007435.1"}
+ATG--AAAAGTAT-------TACTATAAA-------CACAAAAAAGGTTGAT--A---AC
+AGGGATCA----AAGCAGAC-------C---TCTAGAGGAAACA-AA-GAA--GAAA---
+AGTCACGA-T---ATACGAA--AT-CATATATC--CACAAGTGTACAAA------AACAA
+ATACATATGAA-CAGGAA----TACAT--T------------AAAT
+>115357_0:002e75 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115357_0","organism_name":"Harmonia axyridis","pub_gene_id":"123683781","description":"chromatin-remodeling complex ATPase chain Iswi"}
+ATG--TCTACTGCAG-AAGAACC---TAT-------TGAAAACAACCCTGAA--A---TG
+GGAGA-AA----ATTCCAGCGCCTC--T---TC-ATCTGA---C-AC-GGC--ATCTAAA
+GGTGA----A-GATTTTGAT---A-CCAAAATT-------GA-AACTG-------ATCG-
+TGGCAGAAGAT-TTG-ATTATTTGTTGA-A------------ACAA
+>115618_0:0007ac {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R09877","description":"SMCA1 protein"}
+CTG--AG--CATGATGGAATGGA---TAG-------AGCCTCCAAA-ACGAGAAC---GC
+AAAGC-TA-ATTACGCAGTTGATGCTTA---TTTTAGAGAAGCCC---TGC--GTG----
+-TTAGTGA-A--C--CAAAA--GT-CCC---------AAAGG-CTCCAC--GACCTCCA-
+AAACAACCAAA-T----A----TTCAGG-A------------TTTC
+>115618_0:0007ae {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R09875","description":"SMCA1 protein"}
+CAGGGTCTTGG------TAAGA-------CTC----TGCAAACAATAGCGTT--G---TT
+-AGGC-T------ATCTGAAGCATT--A---CC-GAAACATTCC-TG-GGC--CACACAT
+GGTCCTGG-T----TCCAAA--AT-CGACT--C----------TG------------CA-
+CAATTGGATGA-ATG-AATTCAAACGCT-GGGTTCCATCACTACGT
+>115618_0:001310 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R07424","description":"SMCA5 regulator"}
+CA------ACAGCAA---ACAGA---CAG-------AGCAAACAGATTTGAGTATTTGTT
+GAAGC-AG-ACTGAGCTGTT--TGCTCA---TTTCATT--CAACC---TGC--TGC----
+-TCAGAAA-A--C-TCCAAC--TT-CACCT--TTGAAAATGA-AACCTG--GACGTCCA-
+C-GAATAAAGA-A----G----GATG---A------------GAAA
+>115618_0:00211d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R10168","description":"ATRX regulator"}
+CCCG-ACTTTGTTGT-TTGTGATGAAGGGCACATACTGAAAAATGAAGCAT---------
+-CCGC-TG----TTTCTAAGGCAAT--GAATTC-TATTCGATC--TA-GGA--GAAGAAT
+AATCCT--------TACAGG--AA-CACCA--C----------TG------------CA-
+AAATAACCTTA-TAG-AATATCACTGCA-T------------GGTT
+>115618_0:002140 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"115618_0","organism_name":"Columbina picui","pub_gene_id":"COLPIC_R02346","description":"CHD2 protein"}
+ATA---CGTGAATAT-GAGTGGA-------------TCCATTCTCAGTCTAA--A---AG
+GCTGA-AATTCAATGCACTTATCAC--A---AC-ATATGAGATC------C--TTCTCAA
+GGATAAGGCT-GTTTTGGGA--AGTATTAACTG----------GGCCT-------TTCT-
+AGG----CGTGGATG-AAGCCCATCGCT-T------------GAAA

@@ -1,0 +1,24 @@
+>13093_0:002ca4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13093_0","organism_name":"Hydractinia symbiolongicarpus","pub_gene_id":"LOC130654209"}
+ATGAATAAGGAGAA-GATTCAACA---GCTTGTC---------------GCCA-AGGCAAAGGAAGCT---------GCACGTAAT-GG----------AGA--ATTACTCGAGTCACTTAAACTGTTTCAAGAAGCTTACGCAATGCATCCTTCTGAAAAACTACAAACA---CGTATTA-AGAAATTGCAGGAA
+>130825_0:004bba {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130825_0","organism_name":"Ochotona curzoniae","pub_gene_id":"121147576","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5 isoform X1"}
+ATGTCCGCGGCCGA-GCCTCCGCC---ACC---CCCGCCTCCCGAGAGCGCGC-CTTCCAAGCCCGCAGCCTCGGGCGCCGGCGGCGGG----------AGC--GGCGGCAGCATCGGCGGCG---------------GCTGCAA-CA-AAGGCG----GCCCCGAGGG----CGGCGCGG-CGCCGGCGGCCGCT
+>13093_0:00094a {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13093_0","organism_name":"Hydractinia symbiolongicarpus","pub_gene_id":"LOC130629906"}
+ATGATACCAACAAT-GAACCATTC---ATCAGAAAGTTTGC-------AAGGTCTTCAGAGAGCACTG---------GAAGGTATGCAA----------GAA--AGAGGTATGGAGAATGACCCT------------AGGTATCAACAACTCCTGGCATTAGCAAGGATGA-ATGGTTTGC-AAAACATTCCTGGA
+>130704_0:000d93 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130704_0","organism_name":"Bombus ignitus","pub_gene_id":"KIFAP3"}
+ATGGAAAGTAATAATTGTGGCACA---AAAATTCTTATTTC-------TAGCA-ATACGAGTTTAGTT---------ACAGGCAATTCG----------AAA--AGCATTGTAGACAATGTCAAA------------TTTAACAATGAACCATTGGAAGAATTTAAAATAA-ATCAAAAGA-AAAGAAAACGACAG
+>130686_0:001e8e {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130686_0","organism_name":"Bombus consobrinus","pub_gene_id":"ENSBCSG00000010739.1"}
+ATGGAAAGTAATAATTGTGGCACA---AAAATTCTTATTTC-------TAGCA-ATACGAATTTAGTT---------ACAGGCAATTCG----------AGA--AGCATTGTAGACAATGTCAAA------------TTTAACAATGAACCACTGGAAGAATCTAAAATAA-ATCAAAAGA-AAAGAAAACGACAA
+>130708_0:0030f4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130708_0","organism_name":"Bombus polaris","pub_gene_id":"KIFAP3"}
+ATGGAAAGTAATAATTGTGGCACA---AAAATTCTTATTTC-------TAGCA-ATACGAGTTTAGTT---------ACAGGCAATTCG----------AGA--AGCATTGTGGACAATGTCAAA------------TTTAACAATGAACCACTGGAAGAATCTAAAATAA-ATCAAAAGA-AAAGAAAACGACAG
+>130825_0:003abe {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130825_0","organism_name":"Ochotona curzoniae","pub_gene_id":"121169032","description":"probable global transcription activator SNF2L1 isoform X2"}
+ATGGAGCCGGACGC-CGCAGCAGA---GGCAGCCACCGTGGCAGCCGT---GG-ATACGACCGCCACCGTCGTGA--TCGTGGAAGAGGACG-AGCAGCCGG--GGC----CGTCC-----ACC--------------TTTGAGGAGG-GAG-------CCGCCGCCGCCG--CTGCCGCTGGCGCTTCCACCGAA
+>13093_0:002c67 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13093_0","organism_name":"Hydractinia symbiolongicarpus","pub_gene_id":"LOC130654544"}
+ATGGAAGCTAC-AATGGAAACAGA---AACAAGCTCTACTGCGTCAGT---GG-ATACGACTAAGAAAGAAAAGG--AAGTTGCTGAAGAAGCTTCTG-CCACTG----AGAGT-------TC--------------AGATGATGAAG-AAG-------AAGAAAAAAAGG--CAGCACCCATTGTTATTAACAAG
+>130704_0:0021b5 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130704_0","organism_name":"Bombus ignitus","pub_gene_id":"SMARCA1"}
+ATGAAAA--------------------TGCAGACACAGGGGACACAGGAGACA-ATTCGAATGGATCT---------TCGGCCGAGACCACG-TCGTCCCGAGAAGGACAAGGCTGGGAGTCC--------------CTTAAAGATAA-AAGCTGGGAGACCCAGAAAACAGCCGGAGACCCAAGTGAAATTCGAT
+>13037_0:000dd7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"13037_0","organism_name":"Danaus plexippus","pub_gene_id":"SMARCA5","description":"Cytochrome P450"}
+ATGTC------TCA-AGCTGAAGAACCTATGGAAGCAGCAGATGCTGGCGATA-ATTCTAATGGCTCT---------TCAAGTGATACACCG-TCATCTAGA--GGCAAAGAAGGCGATTTTG-------------------AAAGCA-AAATTG----AAACTGATCGTG--CGAAGAGATTCGATTTTTTGTTA
+>130686_0:001224 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130686_0","organism_name":"Bombus consobrinus","pub_gene_id":"ENSBCSG00000000589.1"}
+ATTAAAATGTCGAA-GCCAGATGAAAATGCAGACACAGGAGACACAGGAGACA-ATTCGAATGGATCT---------TCGGCCGAGACCACA-TCGTCCCGA--GGT------GGTGACTTCG-------------------AAACAA-AACTTG----AAACCGATCGTA--GTAAACGATTCGATTATTTACTA
+>130708_0:0002e6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"130708_0","organism_name":"Bombus polaris","pub_gene_id":"ENSBPOG00000018657.1"}
+ATTAAAATGTCGAA-GGCAGATGAAAATGCAGACACAGGGGACACAGGAGACA-ATTCGAATGGATCT---------TCGGCCGAGACCACG-TCGTCCCGA--GGT------GGTGACTTCG-------------------AAACGA-AACTTG----AAACCGATCGTA--GTAAACGATTCGATTATTTACTA

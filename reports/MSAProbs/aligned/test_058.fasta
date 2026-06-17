@@ -1,0 +1,72 @@
+>1109041_0:0001f8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R11016","description":"SMCA1 protein"}
+--CTGA--GCA------T-GA---------TGG-A-----ATGGATAGAGCCTCCAA-AA
+CGA---GAA-CG-----------CAAAGCT---AAC-----TAT-----GCAGTT-----
+--GATGC--GTATTTCAGA-GAAGCTCT-ACGTGTTAGTGAACCAAAA---GTCCCAAA-
+GG-----------C-TCCACGACCTCCAAAACAACCAA--ATATT-----CA---GG-A-
+-TTTC
+>1109041_0:000664 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R09760","description":"SMCA5 regulator"}
+--CAGGA-GTGTTTTGAT-GA-TGCC-TC-ACC-AGGAAAACAA-AAAGAAATCCA----
+-----------------------GGAAGCA---GAT-C--CTACATA-TGAAG---A-G-
+AAAATGC--AAACAGACAGGGCA-------------AA--------CA---GA-TTTGA-
+GTAT--CTGTT-GA-AGCAGACTGAG--CTGTTTGC------TCATT-T-CA--TTC-A-
+-GCCT
+>1109041_0:000dad {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R03896","description":"ATRX regulator"}
+--CCAG--------------A-CTTT-GT-------------TG------TTT--GTGAT
+GAA---GGA-CACATACTGAAAAATGAAGC---ATC-----TGC-----T----------
+--GTTT---CTAAGGCAATGAATTCTAT---------TCGGTCTAGGAGAAGAATAATC-
+CTTA--C--AG--G-AACA-CCACTGCAAAATAATCTTATAGAAT--AT-CA-CTGC-A-
+TGGTT
+>1109041_0:001517 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R15577","description":"EP400 protein"}
+--ATGA--TCC------T-AA-CTTT-GG-TTC-A-----GCAGCAAGAATCTCTAA-AA
+GATGTTGTT-AA-----------CAGGGCT---CTC-----TTC-----GT---------
+--ATTGC--CAGCTGCAGTTGCTGCTCCCCCATGTTTGTA-------T---GTAGCAA--
+-------------A-TCCTCCCCCTTCATA-TAGTCAT--AGATTGAAA-CT---CC-T-
+-TAAG
+>1109041_0:001fb7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R11939","description":"SMCA4 protein"}
+--AAATT--TA------ATGTTCTTT------T-A-----ACTACTTATGAGTACAT-AA
+TAA---AAGACA-----------AACATATCCTTGC-----TAA-----GA---------
+--TTCGA--TGGAAATACATGATAGTA------GATGAAGGCCAT-CG---AATGAAGAA
+CCAT--C--ACTGCAAGCTGACTCAG--GTCTTGA-------ACAC--TC--------A-
+-CTAT
+>1109041_0:001fb8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R15648","description":"SMCA2 protein"}
+--GGCACAACA------AAAT-CAGA-GG-ATCGA-----GCTG-CTCTGTTG-----AA
+GAA---GTT-CAA-TGAA-----CCTGGGT---CACAGTACTTC-----A----------
+--TTTTC--TTGCTGAG-TACCAGG--------GCTGGAGGACTA------GGCTTAAA-
+TCTG--C--AG-GC-TGCTGACACTG--TTATAATCTT--TGATAG--------------
+-TGAC
+>1109041_0:001fb9 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R11938","description":"SMCA2 protein"}
+--ATGCG-TCG------T-GA-CACA-AC--GC-TGGAG-ACAGCACTGAACTCCAA-AG
+CCT---ACA-AA-----------CGAAGCA---AGC-G--CCAGACTTTGAGGGAGGCCA
+GGATGAC--AGAAAAACTTGAGA-------------AA--------CA---GCAGAAAA-
+TAG----AACA-GG-AGAGAAAGCGT--AG------------GCAGAAG-CA--------
+-TCAG
+>110931_0:003584 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110931_0","organism_name":"Cynocephalus volans","pub_gene_id":"GCA_027409185.1:g13701.t1"}
+--ATGTCGTCC------GCGG-CCGA-GC-CTC-C-----GCCACCCCCGCCT-----CC
+CGA---GAG-CGCGCCTT-----CCAAGCC---CGCAG--CCTC-----G----------
+--GCCGC--CAGCGGCGGGAGCAAC--------AAAGGCGGCCCCGAG---GGCGTCGC-
+GGCT--C--AG-GC-GGCTCCCTCTG--CGGCCAGC-----GCCGG--------------
+-TCCC
+>110931_0:003f08 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110931_0","organism_name":"Cynocephalus volans","pub_gene_id":"GCA_027409185.1:g16136.t1"}
+--ATGG--------------C-CACT-GGGGAA-T-----GCCGCA----CCC-----CC
+AGG---GAA-CACTCCA------CTGGGCA---GTC-----ACC-----A----------
+--GAGGCTGCAGGGGCGCTGGATTGGAT---------GTGTCCAA----CCGAGCAAGC-
+CAGTCCC--TG--G-AACG-CCAA-GCAAGATG-TCGA--TGATGACTA-CA-GTGTGT-
+TCCAG
+>110931_0:005904 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110931_0","organism_name":"Cynocephalus volans","pub_gene_id":"GCA_027409185.1:g22788.t1"}
+--ATGGA-GCC------G-GA-CACC-GC-CGC-A-GTG-GCAGC------CACCGT-GG
+CA----GCC-GC-----------TGATGCG---ACC-G--CCACGCT-CGTGG---TCGT
+AGAGGAC--GAGCAACCGGGGCC-------------GT--------CC---ACCTCTAA-
+GGA----GGAG-GG-AGCGGCCGCCG--CGGCC---------ACCGAAG-CCACCGC-GG
+CCACG
+>111125_0:000282 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS465979"}
+AACATG--------------A-AGTTTAA---T-T-----ACTGTA----TTC--TAGAC
+GAG---GGT-CACGTCATTAAGAATGGGAA---GAC-----AAA-----A----------
+--TTGT---CAAAAGCTGTTAAGCAAAT--------ATCGG-CAAATTATAGAATTATC-
+CTGT--C--TG--G-AACA-CCAATTCAGAACAATGTGTTGG-----AG-CT-CT-----
+---GG
+>111125_0:000343 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"111125_0","organism_name":"Ranitomeya imitator","pub_gene_id":"RIMI_LOCUS651898"}
+--ATGAGGACC------CAGTTCCCT------G-A-----CCTGCGCCT-CATCCAG-TA
+TGA---CTG-CG-----------GAAAGCTACAGAC-----CAT-----GG---------
+--ATCGC--CTGCTGCGTCAGCTGAAA------TCTGGTGGCCAT-CG---GGTGCTCA-
+TATT--C--AC-GC-AGATGACACGG--ATGTTAG-------A-TG--TCCT---GG-A-
+-GCAG

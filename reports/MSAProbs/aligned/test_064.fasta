@@ -1,0 +1,60 @@
+>1118524_0:00332f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118524_0","organism_name":"Ciccaba nigrolineata","pub_gene_id":"CICNIG_R12794","description":"SMCA2 protein"}
+-A-----TGCGTCG-----T-GACACAACACTAG--AGAC---AGCACTA--AACTC---
+----CAAAGCCTAC-AAG-AGAAG-CA-A-GCGCC---AGACTC--TGAGG---------
+--------------GAG--GCCCGTA----TGAC---AG---A-AAAGC-----TTG---
+-AGAAACAGC---AGAAGATAGAACAG--GAGAG-AAAGCG--TAGACAGAAGCAT-CAG
+>1118560_0:000200 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R15291","description":"EP400 protein"}
+-A-----TGATC-C-----T-GA-----GTTTG----GTTAAGCAACAAG--AATC----
+---------TCTAAAGGA-TGTTG-TT----AACA---GGGCTCTCTTCGTG------TT
+GCCAGCTGCAGTTGCTG--CTCCTCCA---TGT---TTG-TAT-GTAGCA----------
+--AATCCTCCC--C-CTTCC--TAT-AGTC---A-CAGACT--GAAACTC---CTT-AAG
+>1118560_0:0016dd {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R01662","description":"CHD2 protein"}
+-A-----TAC---G-----T-GA-----ATATGA-----G-----TGGAT--CCATT---
+----CTCAGTCTAAAAGGTTGAAA-TTTA--ATGCACTTATCAC--AACAT---------
+--------AT----GAG--ATCCTCC----TCAA---AG---A-TAAGACTGTTTTGGGA
+-AGTATCAAC---T-GGGCC-TTTCTAGGTGTGGATGAAGC-----CCAT-CGGTTGAAA
+>1118560_0:001d9f {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R00643","description":"SMCA5 regulator"}
+CA-----GGAGTCTTTTGAT-GATGCATCTCTGG--CAA----AGCAAAAAGAAATCCAG
+GAAACAGATCCTAC-ATA-TGAAG-AG-AAAATGC---AAAC------------------
+----------------A--GACCGA-------GC---AA---A-CAGAT-----TTG---
+-AGTATCTGT---TGAAGCA--GACTGAGCTCTT-TGCTCA--T---TTCATTCAG-CCT
+>1118560_0:00263d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R13836","description":"ATRX regulator"}
+-C-----------C-----T-GA-----CTTTGT--GGTT---TGTGATG--AAGGA---
+----CACATTCTGAAAAA-TGAAG-CA-T--CTGC---TGTCTC--TAAGG---------
+--------CA----ATGA-ATTCTATTCGGTCTA---GG---A-GAAGAATAATTCTTAC
+-AGGAACACC---A-CTGCA--AAATAATCTTAT-AGAATA-----TCAC-TGCATGGTT
+>1118560_0:002a50 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R05780","description":"SMCA4 protein"}
+-A-----TGCGGCG-----G-GACACGGCGCTGG--AGAC---GGCGCTC--AACGC---
+----CAAGGCCTAC-AAG-CGCAG-CA-A-GCGGC---AGTCGC--TGCGC---------
+--------------GAG--GCCCGCA----TCAC---CG---A-GAAGC-----TGG---
+-AGAAGCAGC---AGAAGATCGAGCAG--GAGCG-CAAGCG--GCGCCAGAAGCAC-CAG
+>1118560_0:0032e4 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R03523","description":"SMCA1 protein"}
+-C-----TGAGC-A-----T-GA--------TG----GAA---TGGATTG--AACC----
+---------TCCAAAAAG-AG----AA----CGCA---AAGCTA--ATTATGCAGTTGAT
+GCTTATTTCA----GAGAAGCCCTACG---TGTC---AG---T-GAACCAAAAGTCCCA-
+--AAGGCTCCACGA-CCTCC--AAA--------A-CAACCAAATATTCAG--G-AT-TTT
+>1118560_0:0032e6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118560_0","organism_name":"Formicarius rufipectus","pub_gene_id":"FORRUF_R15007","description":"SMCA1 protein"}
+-A-----CTCGC-C-----T-AC--------TG----GAT----ATTTTG--GAAG----
+---------ACTATTGCA-TG-----T----GGCG---TGGCTA--TGAGTA------CT
+GCAGACTTGATGGACAG--ACACCACA---TGAAGAAAGGGAG-GAAGCAATAGACACAT
+TTAATGCTCCC-AA-CAGC---AGT--------A-AATTCA--TTTTCAT--GCTG-AGT
+>1118748_0:000667 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R02889","description":"SMCA2 protein"}
+-A-----TGCGTCG-----T-GACACAACACTAG--AGAC---AGCACTA--AACTC---
+----CAAAGCCTAC-AAG-AGAAG-CA-A-GCGCC---AGACTC--TGAGA---------
+--------------GAG--GCCCGTA----TGAC---AG---A-AAAGC-----TTG---
+-AGAAACAGC---AGAAGATAGAACAA--GAGAG-GAAACG--TAGACAGAAACAC-CAG
+>1118748_0:00069d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R03885","description":"CHD2 protein"}
+-A-----TAC---G-----T-GA-----ATATGA-----G-----TGGAT--CCATT---
+----CTCAGTCTAAAAGGTTGAAA-TTCA--ATGCACTTATCAC--AACGT---------
+------------ACGAG--ATCCTCC----TCAA---GG---A-TAAGGCTGTTTTGGGA
+-AGTATTAAC---T-GGGCC-TTTCTAGGCGTGGATGAAGC-----CCAT-CGGTTGAAA
+>1118748_0:0010f6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R08281","description":"SMCA4 protein"}
+-A-----------A-----A-TT-----CAATGTCTTGCT---CACTACG--TACGA---
+----ATATATCATCAAAG-ATAAG-CA-C--ATCC---TGGCCA--AGATC---------
+--------CG----CTGG-AA-GTACATGATCGT---GG---ACGAGGGCCACCGCATGA
+-AGAACCACC---A-CTGCA--AGCTCACCCAGG-TCCTCA-----ACAC--GCAC-TAC
+>1118748_0:0010f7 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1118748_0","organism_name":"Mesembrinibis cayennensis","pub_gene_id":"MESCAY_R15200","description":"SMCA4 protein"}
+-CTTGCAGGAAC-C-----ACGA-----AAGCG----GAGGACCGGGGCA--TGTT----
+---------GCTAAAGAC-TTTCAATG----AGCC---GGGCTC--CGAGTA------CT
+TCAT---TTTTTTGCTG--AGCACTCG---GGCTGGCGG-GCT-GGGGCT----------
+--GAACCTCCA-GT-CTGCC--GAT--------A-CCGTCA--TTATC-----TTT-GAC

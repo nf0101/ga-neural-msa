@@ -1,0 +1,72 @@
+>1094192_0:003b4d {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1094192_0","organism_name":"Motacilla alba alba","pub_gene_id":"119696247","description":"chromodomain-helicase-DNA-binding protein 8-like"}
+ATGTTA-----CC------------TGTC---ACTCAC-C---T----GT-GCCTCACCT
+GTCTCACCTGT-----CCCCA----GCCCCG----C----C---CCCAG-GCCGG-----
+---C-------G---CC-TG----------GAAGA--AGC-------TGGAGGCGTCGCA
+--CGAGTACAAGAA---------CCACAACCAGC----TGCGGGAGTACCAGCTGG--AG
+GG---------------CGTCAACTGGCTG
+>1094192_0:003c85 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1094192_0","organism_name":"Motacilla alba alba","pub_gene_id":"119696678","description":"helicase SRCAP-like"}
+ATGGAGGAGCTCC------------TGCA---GCGCTA-C---CGCG-GC-GCCTTCGCC
+GACT--CC-GA-----CTGCG----ACTCCG----C----C---CCCGGCGCCAG-----
+---CAGCACCCG---CT-CA----------GACTC--ACC-------TGGCGGCGACA-G
+--CGAGGACGAGGA---------GGACGA--GGA----CGAGGAGG----AGGAGG--AG
+GA---------------CGACG------AC
+>109461_0:000768 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109461_0","organism_name":"Varroa destructor","pub_gene_id":"111243998","description":"DNA excision repair protein ERCC-6-like"}
+ATGGA--------------------CTAC---ACGGAGCTGA-AAAGGAA-GGG---TCG
+GAAGCTACTGG-----AGGCTGGGGAACTCG----A----AAAATGCT--ACCAG-ATGT
+TTGAAGAA-GCG---TT-AAGATTA-----AACCC-ATCCGAT--GTTC------GGATA
+-----CGCCAAAA----------GGTTGA--AACGT-----TA----------CG---C-
+GA---------------AGCTT------TA
+>109461_0:000b68 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109461_0","organism_name":"Varroa destructor","pub_gene_id":"111244877","description":"Chromatin-remodeling complex ATPase chain Iswi"}
+ATGAG--------------------TGCC---GAGGAAGAACCCATGGAT-GTG---GGG
+GAACGTGCT-G-----AAGCG----AGTCCG----G----A---ACAG--CCGGC-ATCG
+--GAAAAG-TCG------------------GGCGA---------AGATGGTGGTGACGTT
+GAGGAAAGCCAGGAGAACACTAAGGATGA--GG----ACGAGG---------CTG---AA
+GG---------------TGTAG------AT
+>109475_0:000cfb {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109475_0","organism_name":"Suncus etruscus","pub_gene_id":"126003684","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGGA--------------------GGA------TGTATT---TGATGAT-GCATCTCCT
+GGA-------------AAGCAAAAAGAGA-T----C----C---AAGA--ACCAG-----
+-----A---TCC---AACCTATGAAGAAAAAATGC-AAACT--------GA-C-C----G
+-----AGCAAAT-----------AGATT---TGA----GTATTTAT-TAAAGCAGA--CA
+GAACTGTTTGCACATTTTATTC------AG
+>109475_0:004cbc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109475_0","organism_name":"Suncus etruscus","pub_gene_id":"125998617","description":"probable global transcription activator SNF2L1"}
+ATGGAG-----TC------------AGAC---ACCGATGC---GGTGGCA-GCC---ACC
+GTGGC------------AGCCC-TTGATAAGGGTGCCCCGA---TCGT--GGCGGTG---
+--GAGG---ACGATCAGCCGGGG-CC---G---TC-CAGCGTCCAGGAGGAGGGAGCG-A
+----CCGCCGA--------------------GGC----CCCGG------GGGCTC---CC
+GA---------------GAAGG------GC
+>109478_0:001799 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109478_0","organism_name":"Myotis brandtii","pub_gene_id":"102245305","description":"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5"}
+ATGATT-----TTTCCCTCCTACCAGGA------AGTATT---TGATGAT-GCATCTCCT
+GGA-------------AAGCAAAAAGAAA-T----C----C---AAGA--ACCAG-----
+-----A---TCC---AACCTATGAAGAAAAAATGC-AAACT--------GA-C-A----G
+-----AGCAAAT-----------AGATT---TGA----GTATTTAT-TAAAGCAGA--CA
+GAGCTGTT---------------------T
+>109478_0:002ad8 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109478_0","organism_name":"Myotis brandtii","pub_gene_id":"102252215","description":"probable global transcription activator SNF2L1"}
+ATGGAG-----CA------------GGAC---ACCGCCGC---AGTGGCA-GCC---GCC
+GTGGC------------AGCCT-CGGATGCGACCTCCACAG---TCGT--GGTCGTA---
+--GAGG---ACG---AGCAGGGG-CC---G---TC-CACCTTTAAGGAGGGGGGAGGG-G
+-----TGCCAG--------------------TGG----TTGGG------AGGCAGAGGAC
+GA-------------T-CGGGG------AG
+>1096077_0:004191 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1096077_0","organism_name":"Pherbina coryleti","pub_gene_id":"RYBP"}
+ATGGA--------------------TAAATGTTTGGAAAAAA-AAATTTA-TGA---CCG
+GCAAGTTAA-G-----AAGCAAGGCATGTCG----G---------------ACAGAGTGG
+TTGATGAATGCA---ATCCAGATGC-----ACACC-TATCTAT--GAAA------G-ACG
+-----TTACAAAT----------CTTTGC--TACGA--CTATG---------ATA---CG
+GA---------------TAATG------AA
+>1096077_0:0041aa {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1096077_0","organism_name":"Pherbina coryleti","pub_gene_id":"SMARCA1"}
+ATGTC--------------------TAAG---GAAGAAGAAAAAAACGAT-GCT---TTG
+GAAGGCACA-G-----AAGAA----AATTCG----A----A---TGAA--ACCAC-TTCG
+--GAGGAA-ACA------------------ACCTC-ATCCGCTGAGAAGGAGGTAGAGTT
+-----CGACAATAA---------AATCGA--AACTGATCGCGG---------TAG---AC
+GT-------------TTTGATT------TC
+>1096077_0:004d78 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1096077_0","organism_name":"Pherbina coryleti","pub_gene_id":"BRAKERPITG00005018658.1"}
+ATGTC--------------------GGAC---AGAGTGGT---TGATGAATGCA-ATCCA
+GATGCAC-ACCTATCTATGAAAGACGTTACA----A----A---TCTT--TGCTACGACT
+--ATGA---TAC---GGATAATGAAC---ATTCTCTCACAG-----AATTTCA-A----A
+-----AACCAAT-----------C---GA--TTC----CTATACTG-ATA--C-------
+-----------------TATTA------TT
+>109671_0:00394b {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"109671_0","organism_name":"Physella acuta","pub_gene_id":"131951079","description":"LOW QUALITY PROTEIN: SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 5-like"}
+ATGTC--------------------TGAC---TCTGAGTT---AGATGGA-------CTT
+GATGATA-TA------GAGCAAGAGGATTCG----C----C---TCCA--GCCAGTGTCA
+--GTGG---ACC---ATCCATTTTACTCAAGTCTC-CACCT-----A--GACC-A----G
+-----GGCCTAA-----------AGATGA--AGC----CTATGAAG-AAAAACTGG--AA
+AA---------------AGACA------GA

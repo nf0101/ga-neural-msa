@@ -1,0 +1,60 @@
+>110368_1:000cbc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110368_1","organism_name":"Bicyclus anynana","pub_gene_id":"112055968","description":"chromatin-remodeling complex ATPase chain Iswi isoform X1"}
+ATGT-C--ACAA---GCAGA----AGATCCGA---TGGA----TACAGC----AGAT-GT
+CGGCGATAATT-CTAATG------CTTCG-TCAAGTGACACG-----CCGTCGTCCCGG-
+----GGTA---AAGAAGGAGA-CT--------TCG--AAAGTAAAATTGA-A-A----CC
+GATCGGTCCAAGAGGT-TTGATTTCTT---ACTG
+>110676_0:0009fc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110676_0","organism_name":"Cochlearius cochlearius","pub_gene_id":"COCCOC_R07134","description":"SMCA4 protein"}
+ATGA-G--GCGAGACACGG-CCTTGGAGACGGCCCTGAACGCCA----A-GGCCTACAAG
+CGCAGCAAGCGGCAGTCC------CTGC----GCGAGGCT-C-----GCATCACCGAGA-
+----AGCT---GGAGAAGCAG-CA----------G--AAGA-----TCGA-G-C----AG
+GAGCGGAA---GCGCA-GGCAGAAGCA---CCAG
+>110676_0:0009fe {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110676_0","organism_name":"Cochlearius cochlearius","pub_gene_id":"COCCOC_R15116","description":"SMCA4 protein"}
+GGGACCACTAAA---GCGGA----G-GACCGG---GGGA----TGTTGT-----------
+------TAAAGACTTTCA------ATGA----GCCAGGCT-CCGAGTACTTCATTTTTTT
+GCTGAGCACTCGGGCGGGCGGGCT----GGGTCTG--AACC-----TCCA-G-T----CT
+G-CCGACA---CCGTCATTATCTTCGACAGCGAC
+>110676_0:000bcc {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110676_0","organism_name":"Cochlearius cochlearius","pub_gene_id":"COCCOC_R02960","description":"CHD8 protein"}
+ATGG-G--TTTGGG-TAAGACCATCCAATCCA---TCGC-CT-TCTTGCAAGAGGTC-T-
+-ACAAC-GT----C--G---------GCATCCGAGGTCCATT------TTTGGTCATC--
+-----GCT---CCCCTTTCCA-CCATCACCAACTGGGAACGGGAGTTCAA-CAC----CT
+GGACGGAG---ATGAA-CA-------G---CATC
+>110676_0:001c6c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110676_0","organism_name":"Cochlearius cochlearius","pub_gene_id":"COCCOC_R09775","description":"SMCA5 regulator"}
+CAAC-A--GCAA---ACAGACAGAGCAAACAGATTTGAGTATCTGTTGA-AGCAGAC-TG
+AGCTGTTTGCT-CATTTC------ATTC--------AGCC-T-----GCTGCTCAGAAA-
+-----ACT---CCAACTTCAC-CT--------TTG--AAAA-----TGAA-G-C----CT
+GGACGTCC---ACGAA-TAAAGAAGGATGAGAAA
+>110676_0:002726 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110676_0","organism_name":"Cochlearius cochlearius","pub_gene_id":"COCCOC_R13715","description":"CHD2 protein"}
+ATAC-G--TGAA---TATGA--GTGGATCCAC---TCTC----AGTC-------TAA--A
+AGGTTGAAATT-C-AATGCACTTATTACA-ACATATGAG---------ATTCTCCTCAA-
+----GGAT------AAGGCTGTTT--------TGG--GAAGTATTAACTGGG-CCTTTCT
+AGGCGTGG---ATGAA-GCTCATCGGT-T-GAAA
+>110791_0:00060c {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110791_0","organism_name":"Iphiclides podalirius","pub_gene_id":"SMARCA1"}
+ATGG-C--TAAC---ACCGA----GGAAGCAA---TGGA----TGCTGC----AGAA-GT
+GGGAGAGAATT-CCAACG------GGTCA-TCCAGTGATACT-----ACTTCTTCGAGG-
+----GGTA---AAGAAGGAGA-TT--------TTG--AAAGTAAAATCGA-A-A----CT
+GATAGATCTAAACGAT-TCGAGTTTTT---GCTG
+>110799_0:001c46 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"110799_0","organism_name":"Parnassius apollo","pub_gene_id":"PAPOLLO_LOCUS7278","description":"Helicase superfamily 1/2, ATP-binding domain"}
+ATGT-C--TAAC---ACGGA----AGAAGCTA---TAGA----TGTTGC----AGAT-GT
+GGGAGAAAATT-CAAACG------AGTCG-TCAAGTGATACA-----ACTTCTTCTAGA-
+----GGTA---AAGAGGGCGA-TT--------TTG--AAAGTAAAATTGA-A-A----CC
+GATCGTTCCAAACGAT-TTGAGTTTTT---ATTA
+>1108569_0:000cb6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1108569_0","organism_name":"Synanthedon andrenaeformis","pub_gene_id":"SMARCA1"}
+ATGT-C--ACAA---CCTGA----AGAAGCAG---TGGA----TGTTGC-ACCAGAT-GC
+TGGTGAAAATT-CCAATG------GTTCT-TCAAGCGACACT-----ACATCGTCGCGG-
+----GGCA---AGGAAGGCGA-CT--------TTG--AAAGTAAAATCGA-A-A----CG
+GATCGATCTAAACGAT-TTGATTTC------TTA
+>1108570_0:000db1 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1108570_0","organism_name":"Synanthedon myopaeformis","pub_gene_id":"SMARCA1"}
+ATGT-C--ACAA---CCAGA----AGAAGCAG---CGGA----TGTTGC-ACCAGAT-GC
+TGGTGAAAATT-CCAATG------GTTCT-TCCAGCGACACT-----ACATCGTCGCGG-
+----GGCA---AGGAAGGCGA-CT--------TTG--AAAGTAAAATCGA-A-A----CG
+GATCGATCTAAACGAT-TTGATTTC------TTA
+>1109041_0:000198 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R03055","description":"CHD2 protein"}
+ATAC-G--TGAA---TATGA--GTGGATCCAC---TCCC----AGTC-------TAA--A
+AGACTGAAATT-C-AATGCACTTATCACA-ACCTATGAG---------ATCCTTCTCAA-
+----GGAT------AAGGCTGTTT--------TGG--GAAGTATTAACTGGG-CCTTTCT
+AGGCGTGG---ACGAA-GCCCATCGCT-T-GAAA
+>1109041_0:0001d6 {"pub_og_id":"100041at33208","og_name":"helicase","level_taxid":33208,"organism_taxid":"1109041_0","organism_name":"Galbula dea","pub_gene_id":"GALDEA_R11003","description":"SMCA1 protein"}
+G----G--TCTTGG-TAAGACTCTGCAAACAA---TAGC-AT-TATTA--GGCTATC-T-
+-GAAGC-ATTA-CCGAA---------ACATTCCTGGGCCACA------TATGGTCCTG--
+-----GTT---CCGAAATCAA-CTTTGCACAATTGGATGAATGAATTCAA-ACG----CT
+GGGTTCCG---TCGTT-GC-------G---TGCT

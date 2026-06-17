@@ -12,8 +12,8 @@ from tqdm import tqdm
 from pathlib import Path
 import config
 from DPAMSA.env import Environment
-from NSGA_II.nsga2 import NSGA2_GA
-from NSGA_II.nsga2_dcnn import NSGA2_DCNN_GA
+#from NSGA_II.nsga2 import NSGA2_GA
+#from NSGA_II.nsga2_dcnn import NSGA2_DCNN_GA
 """
 DPAMSA Utility Functions
 
@@ -804,7 +804,7 @@ def run_ga_dpamsa_inference(mode, dataset:FastaDataset, model_path):
 
 # new GA NSGA-II
 def run_nsga_inference(dataset: FastaDataset, model_name):
-
+    from NSGA_II.nsga2 import NSGA2_GA
     results = []
 
     report_dir = config.NSGA_REPORTS_PATH
@@ -854,6 +854,7 @@ def run_nsga_dcnn_inference(dataset: FastaDataset, model_name):
     """
     Run inference using NSGA-II + DCNN_BDDQN and return the results CSV file path.
     """
+    from NSGA_II.nsga2_dcnn import NSGA2_DCNN_GA
     # Implementation for NSGA-II + DCNN_BDDQN inference
     results = []
 
