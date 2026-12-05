@@ -190,4 +190,4 @@ datasets/fasta_files/orthodb_v12
 datasets/orthodb_preparation/dumps
 datasets/orthodb_preparation/global_base_probs.json
 datasets/orthodb_preparation/ogs.txt
-
+weights/_*/

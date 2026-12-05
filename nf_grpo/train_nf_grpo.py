@@ -256,7 +256,7 @@ def main():
     )
     total_params = sum(p.numel() for p in agent.actor.parameters())
     logger.info(f"Actor parameters: {total_params:,}")
-
+    agent.actor.eval()
     # Build the vectorized environment (reward computation on GPU).
     # We use our own env instead of the sibling-package VectorizedEnvironment,
     # because the original scoring silently ignores all-gap columns, which
