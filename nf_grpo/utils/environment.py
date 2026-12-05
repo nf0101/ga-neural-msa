@@ -70,6 +70,12 @@ class NFGRPOEnvironment(VectorizedEnvironment):
             `VectorizedEnvironment.evaluate_batch`.
         """
         aligned = self.reconstruct_alignment(raw_seqs, gap_counts)
+        residue = (aligned != self.gap_token) & (aligned != self.pad_token)
+        occupied = residue.any(dim=1)  # (B, L)
+        idx = torch.arange(aligned.shape[2], device=aligned.device)
+        last = torch.where(occupied, idx, torch.full_like(idx, -1)).max(dim=1).values
+        beyond = idx.unsqueeze(0) > last.unsqueeze(1)  # (B, L)
+        aligned = aligned.masked_fill(beyond.unsqueeze(1), self.pad_token)
 
         sp_scores = compute_sp_score(
             aligned,
@@ -82,18 +88,21 @@ class NFGRPOEnvironment(VectorizedEnvironment):
             all_gap_column_penalty=self.all_gap_column_penalty,
         )
 
-        cs_scores = compute_cs_score(
+        width = (last + 1).clamp(min=1).float()  # (B,) larghezza per board
+        cs_canvas = compute_cs_score(
             aligned,
             gap_token=self.gap_token,
             pad_token=self.pad_token,
-        )
+        )  # % sulla larghezza del canvas
+        em_scores = torch.round(cs_canvas * aligned.shape[2] / 100.0)  # colonne conservate
+        cs_scores = em_scores / width * 100.0  # % sulla larghezza della board
 
         with torch.no_grad():
             metrics = {
                 "SP": float(sp_scores.mean().item()),
                 "CS": float(cs_scores.mean().item()),
-                "AL": float(aligned.shape[2]),
-                "EM": 0.0,   # kept for API compatibility
+                "AL": float(width.mean().item()),
+                "EM": float(em_scores.mean().item()),
             }
 
         return sp_scores, metrics

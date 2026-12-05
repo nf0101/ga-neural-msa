@@ -131,6 +131,7 @@ class GAEnvironment:
         evolve_freq: int = 200,
         mode: str = "sp",
         rng_seed: int = 42,
+        stall_patience: int = 20,
         sub_extraction: str = "worst"
     ):
         if population_size <= 0:
@@ -151,7 +152,10 @@ class GAEnvironment:
             src = self.rng.choice(seed_boards)
             self.population.append([list(row) for row in src])
         self._cached_scores = [_board_sp_score(b) for b in self.population]
-
+        self._baseline_scores = list(self._cached_scores)
+        self.stall_patience = int(stall_patience)
+        self._picks_since_gain = [0] * len(self.population)
+        self._n_reseeded = 0
         self._seed_pool = seed_boards
         self._step_count = 0
         self.sub_extraction = sub_extraction
@@ -161,7 +165,10 @@ class GAEnvironment:
 
     # ------------------------------------------------------------------ #
     def _pick_parents(self, n: int) -> list[int]:
-        return [self.rng.randrange(len(self.population)) for _ in range(n)]
+        N = len(self.population)
+        if n <= N:
+            return self.rng.sample(range(N), n)  # senza ripetizioni
+        return [self.rng.randrange(N) for _ in range(n)]
 
     def _extract_worst_subboard(
         self, parent_idx: int
@@ -203,28 +210,18 @@ class GAEnvironment:
         canvas.scatter_(2, final_idx, raw_seqs)
         return canvas
 
-    def _splice_subboard_inplace(
-        self,
-        parent: list[list[int]],
-        worst_range: tuple[int, int, int, int],
-        new_subblock: list[list[int]],
-    ) -> None:
-        """Mutate `parent` in place by writing the new sub-board."""
+    def _splice_subboard_inplace(self, parent, worst_range, new_subblock):
         from_row, to_row, from_col, to_col = worst_range
-        target_w = to_col - from_col
-
-        trimmed = []
-        for r_seq in new_subblock:
-            if len(r_seq) > target_w:
-                r_seq = r_seq[:target_w]
-            elif len(r_seq) < target_w:
-                r_seq = r_seq + [GAP_TOKEN] * (target_w - len(r_seq))
-            trimmed.append(r_seq)
-
         rows_in_range = list(range(from_row, min(to_row, len(parent))))
-        for k, r_idx in enumerate(rows_in_range):
-            if k < len(trimmed):
-                parent[r_idx][from_col:to_col] = trimmed[k]
+        new_w = max([to_col - from_col] + [len(r) for r in new_subblock])
+        for r_idx in range(len(parent)):
+            k = r_idx - from_row
+            if r_idx in rows_in_range and k < len(new_subblock):
+                block = list(new_subblock[k])
+            else:
+                block = parent[r_idx][from_col:to_col]
+            block = block + [GAP_TOKEN] * (new_w - len(block))
+            parent[r_idx] = parent[r_idx][:from_col] + block + parent[r_idx][to_col:]
 
     def _extract_random_subboard(self, parent: list[list[int]]) -> tuple:
         """
@@ -258,11 +255,15 @@ class GAEnvironment:
         self._pending_parents = self._pick_parents(batch_size)
 
         # Anti-saturation: replace saturated parents BEFORE extracting state.
-        for i, pid in enumerate(self._pending_parents):
-            if self._cached_scores[pid] >= 350:
+        self._n_reseeded = 0
+        for pid in self._pending_parents:
+            if self._picks_since_gain[pid] >= self.stall_patience:
                 seed = self.rng.choice(self._seed_pool)
                 self.population[pid] = [list(row) for row in seed]
                 self._cached_scores[pid] = _board_sp_score(self.population[pid])
+                self._baseline_scores[pid] = self._cached_scores[pid]
+                self._picks_since_gain[pid] = 0
+                self._n_reseeded += 1
 
         self._pending_ranges = []
         self._pending_sp_before = []
@@ -372,15 +373,16 @@ class GAEnvironment:
         # Commit ONLY improvements, ONLY the best of each group.
         n_committed = 0
         for pending_idx in range(n_pending):
+            pid = self._pending_parents[pending_idx]
             best_parent = best_parent_per_pending[pending_idx]
             best_delta = best_delta_per_pending[pending_idx]
             if best_parent is not None and best_delta > 0:
-                pid = self._pending_parents[pending_idx]
                 self.population[pid] = best_parent
-                self._cached_scores[pid] = (
-                    self._pending_sp_before[pending_idx] + best_delta
-                )
+                self._cached_scores[pid] = self._pending_sp_before[pending_idx] + best_delta
+                self._picks_since_gain[pid] = 0
                 n_committed += 1
+            else:
+                self._picks_since_gain[pid] += 1
 
         if self._step_count < 3:
             print(f"[DBG-POST] step={self._step_count} "
@@ -398,6 +400,9 @@ class GAEnvironment:
         n_flat = max(1, len(flat_deltas))
 
         metrics = {
+            "population_gain_mean": float(np.mean(
+                [c - b for c, b in zip(self._cached_scores, self._baseline_scores)])),
+            "reseeds_per_step": float(self._n_reseeded),
             "delta_sp_mean": float(np.mean(flat_deltas)) if flat_deltas else 0.0,
             "delta_sp_max": float(np.max(flat_deltas)) if flat_deltas else 0.0,
             "delta_sp_min": float(np.min(flat_deltas)) if flat_deltas else 0.0,
@@ -419,28 +424,25 @@ class GAEnvironment:
     def _evolve_population(self) -> None:
         N = len(self.population)
         keep = N // 2
-        order = sorted(range(N), key=lambda i: -self._cached_scores[i])
+        gain = [self._cached_scores[i] - self._baseline_scores[i] for i in range(N)]
+        order = sorted(range(N), key=lambda i: -gain[i])
         new_pop = [self.population[i] for i in order[:keep]]
         new_scores = [self._cached_scores[i] for i in order[:keep]]
+        new_base = [self._baseline_scores[i] for i in order[:keep]]
+        new_stall = [self._picks_since_gain[i] for i in order[:keep]]
 
         while len(new_pop) < N:
-            a = self.rng.choice(new_pop)
-            b = self.rng.choice(new_pop)
-            child = self._crossover(a, b)
-            # Diversity injection: reject children that are too similar.
-            is_dup = any(
-                sum(1 for r1, r2 in zip(child, p) if r1 == r2) >= len(child) - 1
-                for p in new_pop
-            )
-            if is_dup:
-                # Inject a fresh seed instead.
-                seed = self.rng.choice(self._seed_pool)
-                child = [list(row) for row in seed]
-            new_pop.append(child)
-            new_scores.append(_board_sp_score(child))
+            seed = self.rng.choice(self._seed_pool)
+            new_pop.append([list(row) for row in seed])
+            sp = _board_sp_score(new_pop[-1])
+            new_scores.append(sp)
+            new_base.append(sp)
+            new_stall.append(0)
 
         self.population = new_pop
         self._cached_scores = new_scores
+        self._baseline_scores = new_base
+        self._picks_since_gain = new_stall
 
     def _crossover(
         self,

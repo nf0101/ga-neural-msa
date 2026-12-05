@@ -192,6 +192,8 @@ def parse_args() -> argparse.Namespace:
                    help="Expected number of rows per board (auto from HDF5).")
     p.add_argument("--window-len", type=int, default=None,
                    help="Expected sequence length (auto from HDF5).")
+    p.add_argument("--keep-zero-gap", action="store_true",
+                   help="Tieni anche le board in cui MUSCLE non inserisce gap.")
     return p.parse_args()
 
 
@@ -244,7 +246,8 @@ def main():
         # supervised signal to learn from.
         if not any("-" in s for s in aligned):
             n_zero_gap += 1
-            continue
+            if not args.keep_zero_gap:
+                continue
 
         # Convert alignments to gap_counts targets.
         target = np.zeros((R, L), dtype=np.int8)

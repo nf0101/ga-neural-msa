@@ -32,7 +32,7 @@ class SupervisedConfig:
     label_smoothing: float = 0.1
     grad_clip_norm: float = 1.0
     weight_decay: float = 0.0
-
+    gap_class_weight: float = 1.0
 
 class SupervisedWarmStartTrainer:
     """
@@ -103,10 +103,12 @@ class SupervisedWarmStartTrainer:
         valid_logits = logits_flat[mask_flat]
         valid_target = target_flat[mask_flat]
 
-        loss = F.cross_entropy(
-            valid_logits, valid_target,
-            label_smoothing=self.config.label_smoothing,
-        )
+        weight = None
+        if self.config.gap_class_weight != 1.0:
+            weight = torch.ones(C, device=self.device)
+            weight[1:] = self.config.gap_class_weight
+        loss = F.cross_entropy(valid_logits, valid_target, weight=weight,
+                               label_smoothing=self.config.label_smoothing)
 
         self.optimizer.zero_grad(set_to_none=True)
         loss.backward()
@@ -122,12 +124,13 @@ class SupervisedWarmStartTrainer:
             accuracy = (preds == valid_target).float().mean().item()
             ce_nosmooth = F.cross_entropy(valid_logits, valid_target)
             perplexity = torch.exp(ce_nosmooth).item()
+            nz = valid_target > 0
+            nz_recall = (preds[nz] == valid_target[nz]).float().mean().item() if nz.any() else 0.0
+            fp_rate = (preds[~nz] > 0).float().mean().item() if (~nz).any() else 0.0
 
-        return {
-            "loss": float(loss.item()),
-            "accuracy": float(accuracy),
-            "perplexity": float(perplexity),
-        }
+        return {"loss": float(loss.item()), "accuracy": float(accuracy),
+                "perplexity": float(perplexity),
+                "nz_recall": nz_recall, "fp_rate": fp_rate}
 
     # ------------------------------------------------------------------ #
     # Validation (no update)                                              #

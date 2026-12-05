@@ -144,7 +144,7 @@ def parse_args() -> argparse.Namespace:
                         "(for debugging or if a warmstart ckpt exists).")
     p.add_argument("--resume-warmstart", type=str, default=None,
                    help="Path to a warmstart checkpoint; skip phase 1.")
-
+    p.add_argument("--gap-class-weight", type=float, default=1.0)
     return p.parse_args()
 
 
@@ -183,6 +183,7 @@ def run_supervised_phase(
         config=SupervisedConfig(
             lr=args.supervised_lr,
             label_smoothing=args.label_smoothing,
+            gap_class_weight=args.gap_class_weight
         ),
         device=args.device,
     )
@@ -193,7 +194,7 @@ def run_supervised_phase(
 
     for epoch in range(args.supervised_epochs):
         epoch_start = time.time()
-        running = {"loss": 0.0, "accuracy": 0.0, "perplexity": 0.0}
+        running = {"loss": 0.0, "accuracy": 0.0, "perplexity": 0.0, "nz_recall": 0.0, "fp_rate": 0.0}
         n_batches = 0
 
         for state, target in loader:
@@ -210,6 +211,7 @@ def run_supervised_phase(
             f"loss={avg['loss']:.4f}  "
             f"acc={avg['accuracy']:.3f}  "
             f"ppx={avg['perplexity']:.2f}"
+            f"nz_rec={avg['nz_recall']:.3f}  fp={avg['fp_rate']:.4f}"
         )
 
     # Save the actor state_dict (no optimizer — GRPO builds its own).
@@ -270,7 +272,7 @@ def run_grpo_phase(
     agent.optimizer = torch.optim.Adam(
         agent.actor.parameters(), lr=args.lr,
     )
-
+    agent.actor.eval()
     # Snapshot the warm-started actor as a FROZEN teacher. This is
     # passed to the GRPO trainer as an anchor against catastrophic
     # forgetting: the policy will be penalized for drifting too far
@@ -301,6 +303,7 @@ def run_grpo_phase(
         grad_clip_norm=args.grad_clip_norm,
     )
     logger.info(f"GRPO config: {vars(grpo_cfg)}")
+
     trainer = GRPOTrainerCanonical(
         agent=agent,
         reward_fn=env.evaluate_batch,

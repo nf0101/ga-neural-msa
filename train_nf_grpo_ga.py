@@ -102,6 +102,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--resume", type=str, default=None)
     p.add_argument("--no-tensorboard", action="store_true")
+    p.add_argument("--stall-patience", type=int, default=20)
     return p.parse_args()
 
 
@@ -165,8 +166,7 @@ def main():
         )
         logger.info(f"  loaded backbone. missing={len(missing)} "
                     f"unexpected={len(unexpected)}")
-
-
+    agent.actor.eval()
     # ---- Build trainer. ----
     grpo_cfg = GRPOConfig(
         group_size=args.group_size,
@@ -257,6 +257,8 @@ def main():
                 src = ga_env.rng.choice(ga_env._seed_pool)
                 ga_env.population.append([list(row) for row in src])
             ga_env._cached_scores = [_board_sp_score(b) for b in ga_env.population]
+            ga_env._baseline_scores = list(ga_env._cached_scores)
+            ga_env._picks_since_gain = [0] * len(ga_env.population)
             logger.info(f"Population reset at epoch {epoch}")
 
         epoch_start = time.time()
