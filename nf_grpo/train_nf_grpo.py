@@ -95,7 +95,8 @@ def parse_args() -> argparse.Namespace:
                    default=getattr(project_config, "BATCH_SIZE", 64))
     p.add_argument("--num-workers", type=int, default=0,
                    help="DataLoader workers. Keep 0 for HDF5 safety.")
-
+    p.add_argument("--all-gap-penalty", type=float, default=None,
+                   help="Penalità per colonna tutta-gap. None = gap_open_penalty.")
     # Training schedule.
     p.add_argument("--max-epoch", type=int,
                    default=getattr(project_config, "MAX_EPOCH", 100))
@@ -261,7 +262,8 @@ def main():
     # because the original scoring silently ignores all-gap columns, which
     # makes the policy collapse on degenerate constant actions. See the
     # docstring of `nf_grpo.utils.scoring` for details.
-    env = NFGRPOEnvironment(project_config, device=args.device)
+    env = NFGRPOEnvironment(project_config, device=args.device,
+                            all_gap_column_penalty=args.all_gap_penalty)
 
     # Build the trainer.
     grpo_config = GRPOConfig(
