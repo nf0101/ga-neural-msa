@@ -192,4 +192,4 @@ datasets/orthodb_preparation/global_base_probs.json
 datasets/orthodb_preparation/ogs.txt
 weights/_*/
 !datasets/fasta_files/orthodb_v12/hdf5_3x30_metazoa_test.h5
-!datasets/fasta_files/orthodb_v12/hdf5_3x30_metazoa_test_warmstart.h5
+!datasets/fasta_files/orthodb_v12/hdf5_3x30_metazoa_test_warmstart.h5muscle-*
