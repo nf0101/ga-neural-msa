@@ -30,12 +30,15 @@ from __future__ import annotations
 import argparse
 import logging
 import os
+import random
 import sys
 import time
 from pathlib import Path
 
+import h5py
+import numpy as np
 import torch
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, Dataset, Subset
 
 import config as project_config
 
@@ -88,6 +91,28 @@ def _metrics_to_dict(metrics) -> dict:
             if not k.startswith("_") and not callable(getattr(metrics, k))}
 
 
+def set_seed(seed: int) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+
+class _NontrivialWarmStartBoards(Dataset):
+    def __init__(self, warmstart_h5_path: str):
+        with h5py.File(warmstart_h5_path, "r") as hf:
+            targets = hf["targets"][...]
+            has_gap = (targets > 0).any(axis=(1, 2))
+            self._states = hf["states"][has_gap]
+
+    def __len__(self) -> int:
+        return int(self._states.shape[0])
+
+    def __getitem__(self, idx: int):
+        return [row.tolist() for row in self._states[idx]]
+
+
 # --------------------------------------------------------------------- #
 # CLI                                                                   #
 # --------------------------------------------------------------------- #
@@ -132,6 +157,15 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--ref-update-freq", type=int, default=1000)
     p.add_argument("--grad-clip-norm", type=float, default=1.0)
 
+    p.add_argument("--sp-mode", type=str, default="env", choices=("env", "official"))
+    p.add_argument("--sp-coef", type=float, default=1.0)
+    p.add_argument("--em-coef", type=float, default=0.0)
+    p.add_argument("--soft-em-coef", type=float, default=0.0)
+    p.add_argument("--cs-coef", type=float, default=0.0)
+    p.add_argument("--seed", type=int, default=None)
+    p.add_argument("--save-freq", type=int, default=10)
+    p.add_argument("--train-subset", type=str, default="all", choices=("all", "nontrivial"))
+
     # General.
     p.add_argument("--device", type=str,
                    default="cuda" if torch.cuda.is_available() else "cpu")
@@ -171,11 +205,17 @@ def run_supervised_phase(
         f"Warm-start dataset: {len(dataset)} boards "
         f"(shape {dataset.board_shape})"
     )
+    loader_generator = None
+    if args.seed is not None:
+        loader_generator = torch.Generator()
+        loader_generator.manual_seed(args.seed)
+
     loader = DataLoader(
         dataset,
         batch_size=args.supervised_batch_size,
         shuffle=True,
         num_workers=0,
+        generator=loader_generator,
     )
 
     trainer = SupervisedWarmStartTrainer(
@@ -239,6 +279,9 @@ def run_grpo_phase(
     logger.info("PHASE 2: GRPO fine-tuning")
     logger.info("=" * 60)
 
+    if args.seed is not None:
+        set_seed(args.seed)
+
     # Dataset + loader
     try:
         from dataset_module import MSADataset
@@ -246,11 +289,30 @@ def run_grpo_phase(
         logger.error("Cannot import dataset_module.MSADataset.")
         sys.exit(1)
 
-    dataset = MSADataset(args.dataset_path)
-    logger.info(f"Full dataset: {len(dataset)} boards from {args.dataset_path}")
+    full_dataset = MSADataset(args.dataset_path)
+    if args.train_subset == "nontrivial":
+        with h5py.File(args.warmstart_dataset, "r") as hf:
+            has_gap = (hf["targets"][...] > 0).any(axis=(1, 2))
+        if len(has_gap) == len(full_dataset):
+            indices = [int(i) for i in np.flatnonzero(has_gap)]
+            dataset = Subset(full_dataset, indices)
+        else:
+            dataset = _NontrivialWarmStartBoards(args.warmstart_dataset)
+        logger.info(
+            f"Nontrivial subset: {len(dataset)} boards "
+            f"(targets from {args.warmstart_dataset})"
+        )
+    else:
+        dataset = full_dataset
+        logger.info(f"Full dataset: {len(dataset)} boards from {args.dataset_path}")
 
     def identity_collate(batch):
         return batch
+
+    loader_generator = None
+    if args.seed is not None:
+        loader_generator = torch.Generator()
+        loader_generator.manual_seed(args.seed)
 
     loader = DataLoader(
         dataset,
@@ -258,10 +320,24 @@ def run_grpo_phase(
         shuffle=True,
         num_workers=0,
         collate_fn=identity_collate,
+        generator=loader_generator,
     )
 
     # Env + preprocessor (use our fixed scoring env).
-    env = NFGRPOEnvironment(project_config, device=args.device)
+    env = NFGRPOEnvironment(
+        project_config,
+        device=args.device,
+        sp_mode=args.sp_mode,
+        sp_coef=args.sp_coef,
+        em_coef=args.em_coef,
+        soft_em_coef=args.soft_em_coef,
+        cs_coef=args.cs_coef,
+        group_size=args.group_size,
+    )
+    logger.info(
+        f"Reward config: sp_mode={args.sp_mode}  sp_coef={args.sp_coef}  "
+        f"em_coef={args.em_coef}  soft_em_coef={args.soft_em_coef}  cs_coef={args.cs_coef}"
+    )
     preprocessor = IntegerStatePreprocessor(project_config, device=args.device)
 
     # Fresh GRPO trainer (fresh AdamW momentum).
@@ -346,6 +422,16 @@ def run_grpo_phase(
     # Training loop.
     ckpt_dir = Path(args.checkpoint_dir)
     ckpt_dir.mkdir(parents=True, exist_ok=True)
+    extra_meta = {
+        "phase": "grpo",
+        "seed": args.seed,
+        "sp_mode": args.sp_mode,
+        "sp_coef": args.sp_coef,
+        "em_coef": args.em_coef,
+        "soft_em_coef": args.soft_em_coef,
+        "cs_coef": args.cs_coef,
+        "train_subset": args.train_subset,
+    }
 
     for epoch in range(args.grpo_max_epoch):
         epoch_start = time.time()
@@ -354,6 +440,7 @@ def run_grpo_phase(
             "kl_loss_warmstart": 0.0,
             "avg_reward": 0.0, "clip_fraction": 0.0, "approx_kl": 0.0,
         }
+        env_running: dict[str, float] = {}
         n_batches = 0
 
         for batch in loader:
@@ -363,6 +450,10 @@ def run_grpo_phase(
             for k in list(running.keys()):
                 if k in metrics_dict:
                     running[k] += float(metrics_dict[k])
+            last_env_metrics = getattr(env, "last_metrics", None)
+            if last_env_metrics:
+                for k, v in last_env_metrics.items():
+                    env_running[k] = env_running.get(k, 0.0) + float(v)
             n_batches += 1
 
         if n_batches > 0:
@@ -379,6 +470,16 @@ def run_grpo_phase(
                 f"clip_frac={avgs['clip_fraction']:.3f}  "
                 f"approx_kl={avgs['approx_kl']:.4f}"
             )
+            if env_running:
+                env_avgs = {k: v / n_batches for k, v in env_running.items()}
+                logger.info(
+                    f"[ENV  ep{epoch + 1:>2d}/{args.grpo_max_epoch}]  "
+                    f"SP={env_avgs.get('SP', 0.0):+.2f} (std={env_avgs.get('SP_std', 0.0):.2f})  "
+                    f"EM={env_avgs.get('EM', 0.0):.2f} (std={env_avgs.get('EM_std', 0.0):.2f})  "
+                    f"softEM={env_avgs.get('softEM', 0.0):.2f} (std={env_avgs.get('softEM_std', 0.0):.2f})  "
+                    f"CS={env_avgs.get('CS', 0.0):.3f} (std={env_avgs.get('CS_std', 0.0):.3f})  "
+                    f"AL={env_avgs.get('AL', 0.0):.2f}"
+                )
 
         # Diagnostic dump.
         if (
@@ -391,8 +492,8 @@ def run_grpo_phase(
             except Exception as e:
                 logger.warning(f"Diagnostic dump failed: {e}")
 
-        # Periodic checkpoint every 10 epochs.
-        if (epoch + 1) % 10 == 0:
+        # Periodic checkpoint every --save-freq epochs.
+        if args.save_freq > 0 and (epoch + 1) % args.save_freq == 0:
             ckpt = ckpt_dir / f"grpo_ep{epoch + 1}.pt"
             save_training_checkpoint(
                 path=str(ckpt),
@@ -401,7 +502,7 @@ def run_grpo_phase(
                 step_count=trainer._step_count,
                 epoch=epoch + 1,
                 grpo_config=grpo_cfg,
-                extra={"phase": "grpo"},
+                extra=extra_meta,
             )
             logger.info(f"Saved GRPO checkpoint: {ckpt}")
 
@@ -414,7 +515,7 @@ def run_grpo_phase(
         step_count=trainer._step_count,
         epoch=args.grpo_max_epoch,
         grpo_config=grpo_cfg,
-        extra={"phase": "grpo"},
+        extra=extra_meta,
     )
     logger.info(f"Training complete. Final checkpoint: {final}")
 
@@ -425,6 +526,10 @@ def run_grpo_phase(
 def main():
     args = parse_args()
     logger = build_logger()
+
+    if args.seed is not None:
+        set_seed(args.seed)
+        logger.info(f"Random seed fixed to: {args.seed}")
 
     logger.info(f"Device: {args.device}")
     logger.info(f"Checkpoint dir: {args.checkpoint_dir}")
