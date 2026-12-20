@@ -185,3 +185,79 @@ def compute_cs_score(
     conserved = all_identical & ~has_gap & ~has_pad
     n_conserved = conserved.float().sum(dim=1)
     return (n_conserved / (L + 1e-8)) * 100.0
+
+
+def compute_em(
+    aligned_seqs: torch.Tensor,
+    *,
+    gap_token: int,
+    pad_token: int,
+) -> torch.Tensor:
+    ref_row = aligned_seqs[:, 0:1, :]
+    all_identical = (aligned_seqs == ref_row).all(dim=1)
+    has_gap = (aligned_seqs == gap_token).any(dim=1)
+    has_pad = (aligned_seqs == pad_token).any(dim=1)
+    conserved = all_identical & ~has_gap & ~has_pad
+    return conserved.float().sum(dim=1)
+
+
+def compute_official_sp(
+    aligned_seqs: torch.Tensor,
+    *,
+    gap_token: int,
+    pad_token: int,
+    match_reward: float = 4.0,
+    mismatch_penalty: float = -4.0,
+    gap_penalty: float = -4.0,
+) -> torch.Tensor:
+    B, R, L = aligned_seqs.shape
+    device = aligned_seqs.device
+    if R == 0 or L == 0:
+        return torch.zeros(B, dtype=torch.float32, device=device)
+
+    cleaned = aligned_seqs.clone()
+    cleaned[cleaned == pad_token] = gap_token
+    occupied = (cleaned != gap_token).any(dim=1)
+    idx = torch.arange(L, device=device)
+    last = torch.where(occupied, idx, torch.full_like(idx, -1)).max(dim=1).values
+    in_bounds = idx.unsqueeze(0) <= last.unsqueeze(1)
+
+    seqs_i = cleaned.unsqueeze(2)
+    seqs_j = cleaned.unsqueeze(1)
+    gaps_or = (seqs_i == gap_token) | (seqs_j == gap_token)
+    matches = (seqs_i == seqs_j) & ~gaps_or
+    mismatches = (seqs_i != seqs_j) & ~gaps_or
+
+    scores = (
+        matches.float() * match_reward
+        + mismatches.float() * mismatch_penalty
+        + gaps_or.float() * gap_penalty
+    ) * in_bounds.unsqueeze(1).unsqueeze(2).float()
+
+    pair_matrix = scores.sum(dim=3)
+    triu = torch.ones((R, R), device=device).triu(diagonal=1)
+    pair_totals = (pair_matrix * triu).sum(dim=(1, 2))
+    return pair_totals
+
+
+def compute_soft_em(
+    aligned_seqs: torch.Tensor,
+    *,
+    gap_token: int,
+    pad_token: int,
+) -> torch.Tensor:
+    B, R, L = aligned_seqs.shape
+    device = aligned_seqs.device
+    if R == 0 or L == 0:
+        return torch.zeros(B, dtype=torch.float32, device=device)
+
+    is_res = (aligned_seqs != gap_token) & (aligned_seqs != pad_token)
+    same_res = (
+        (aligned_seqs.unsqueeze(2) == aligned_seqs.unsqueeze(1))
+        & is_res.unsqueeze(2)
+        & is_res.unsqueeze(1)
+    )
+    max_count = same_res.sum(dim=2).max(dim=1).values.float()
+    purity = max_count / float(R)
+    bonus = torch.clamp(purity - 0.5, min=0.0)
+    return bonus.sum(dim=1)
