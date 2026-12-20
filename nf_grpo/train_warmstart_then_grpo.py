@@ -128,13 +128,13 @@ def parse_args() -> argparse.Namespace:
                    help="Warm-start HDF5 built by build_warmstart_dataset.py.")
 
     # Phase 1 (supervised) hyperparameters.
-    p.add_argument("--supervised-epochs", type=int, default=10,
+    p.add_argument("--supervised-epochs", type=int, default=5,
                    help="Number of epochs for the supervised warm-start phase.")
     p.add_argument("--supervised-lr", type=float, default=1e-4,
                    help="Learning rate for the supervised phase.")
     p.add_argument("--supervised-batch-size", type=int, default=64,
                    help="Batch size for the supervised phase.")
-    p.add_argument("--label-smoothing", type=float, default=0.1,
+    p.add_argument("--label-smoothing", type=float, default=0.0,
                    help="Cross-entropy label smoothing.")
 
     # Phase 2 (GRPO) hyperparameters.
@@ -142,11 +142,11 @@ def parse_args() -> argparse.Namespace:
                    help="Number of epochs for the GRPO phase.")
     p.add_argument("--batch-size", type=int, default=16,
                    help="Batch size for GRPO.")
-    p.add_argument("--group-size", type=int, default=16,
+    p.add_argument("--group-size", type=int, default=64,
                    help="Group size (rollouts per prompt) for GRPO.")
     p.add_argument("--grpo-epochs", type=int, default=2,
                    help="PPO-style inner epochs per GRPO train_step.")
-    p.add_argument("--lr", type=float, default=1e-5,
+    p.add_argument("--lr", type=float, default=3e-4,
                    help="Learning rate for GRPO phase.")
     p.add_argument("--clip-eps", type=float, default=0.2)
     p.add_argument("--kl-coef", type=float, default=0.1)
@@ -250,7 +250,7 @@ def run_supervised_phase(
             f"[{dt:5.1f}s | {n_batches} batches]  "
             f"loss={avg['loss']:.4f}  "
             f"acc={avg['accuracy']:.3f}  "
-            f"ppx={avg['perplexity']:.2f}"
+            f"ppx={avg['perplexity']:.2f} "
             f"nz_rec={avg['nz_recall']:.3f}  fp={avg['fp_rate']:.4f}"
         )
 
@@ -297,11 +297,12 @@ def run_grpo_phase(
             indices = [int(i) for i in np.flatnonzero(has_gap)]
             dataset = Subset(full_dataset, indices)
         else:
+            logger.warning(
+                f"Warm-start ({len(has_gap)} board) e dataset "
+                f"({len(full_dataset)} board) hanno lunghezze diverse: "
+                f"uso gli stati del file di warm-start."
+            )
             dataset = _NontrivialWarmStartBoards(args.warmstart_dataset)
-        logger.info(
-            f"Nontrivial subset: {len(dataset)} boards "
-            f"(targets from {args.warmstart_dataset})"
-        )
     else:
         dataset = full_dataset
         logger.info(f"Full dataset: {len(dataset)} boards from {args.dataset_path}")
@@ -541,7 +542,7 @@ def main():
 
     # Phase 1: Supervised warm-start (unless skipped).
     if args.resume_warmstart:
-        ckpt = torch.load(args.resume_warmstart, map_location=args.device)
+        ckpt = torch.load(args.resume_warmstart, map_location=args.device, weights_only=True)
         agent.actor.load_state_dict(ckpt["actor_state_dict"])
         logger.info(f"Resumed warmstart from: {args.resume_warmstart}")
     elif args.skip_supervised:
